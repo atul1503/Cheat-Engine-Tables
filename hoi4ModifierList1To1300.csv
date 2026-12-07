@@ -1,0 +1,1501 @@
+id,name
+1,Air Detection: G+10000000.0%!
+2,Max Air Speed: G+10000000%!
+3,Ground Bombing Targeting: G+10000000.0%!
+4,Strategic bombing visibility: R+10000000%!
+5,Air Range: G+10000000%!
+6,Air Wing Experience loss when killed: R+10000000%!
+7,Ace generation chance: G+10000000.00%!
+8,Interception Detection: G+10000000.00%!
+9,Fighter Detection: G+10000000.00%!
+10,Strategic Bombing: G+10000000.0%!
+11,Air Superiority Mission Efficiency: G+10000000%!
+12,Escort Efficiency: G+10000000%!
+13,Interception Mission Efficiency: G+10000000%!
+14,Airborne Invasion Preparation Time: R+10000000.0%!
+15,Air Support Mission Efficiency: G+10000000%!
+16,Naval Mission Efficiency: G+10000000%!
+17,Air Mission Efficiency: G+10000000.0%!
+18,Air manpower requirement : R+10000000.00%!
+19,Close Air Support organization damage: G+10000000%!
+20,Air Advisor Cost: R+10000000%!
+21,Naval Strike: G+10000000%!
+22,Naval Bombing: G+10000000%!
+23,Naval Targeting: G+10000000%!
+24,Naval Agility: G+10000000%!
+25,Fleet Coordination: G+10000000%!
+26,Invasion Preparation Time: R+10000000.0%!
+27,Invasion Defense: G+10000000%!
+28,Invasion Penalty: R+10000000%!
+29,Navy Advisor Cost: R+10000000%!
+30,Troop convoy requirements: R+10000000%!
+31,Naval Invasion Capacity: G+100000!
+32,Division Capacity Per Naval Invasion: G+100000!
+33,Naval Commando Raid Distance: G+10000000%!
+34,Carrier Traffic: G+10000000%!
+35,Carrier Night Traffic: G+10000000.00%!
+36,Sortie efficiency: G+10000000%!
+37,Daily Political Power Gain: G+100000.00!
+38,Daily Political Power Cost: R+100000.00!
+39,Political Power Gain: G+10000000%!
+40,Naval Hit Chance: G+10000000%!
+41,Naval Speed: G+10000000%!
+42,Naval Detection: G+10000000%!
+43,Divisions speed: G+10000000.00%!
+44,Armor speed: G+10000000.0%!
+45,Leader Experience Gain: G+10000000.0%!
+46,Army Experience Gain: G+100000.00! daily
+47,Army Experience Gain: G+10000000.0%!
+48,Division Experience Gain: G+10000000.0%!
+49,Division Experience Gain: G+100000.0! daily
+50,Naval Experience Gain: G+100000.00! daily
+51,Naval Experience Gain: G+10000000.0%!
+52,Ship Experience Gain: G+10000000.0%!
+53,Ship Experience Gain: G+100000.0! daily
+54,Air Experience Gain: G+100000.00! daily
+55,Air Experience Gain: G+10000000.0%!
+56,Submarine Attack: G+100000.0!
+57,Local Resources: G+10000000%!
+58,Resource Gain Efficiency: G+10000000.00%!
+59,Local Manpower: G+10000000%!
+60,Local Non-core Manpower: G+10000000.00%!
+61,Non-core Manpower: G+10000000.00%!
+62,Weekly Manpower: G+100000!
+63,Mobilization speed: G+10000000.00%!
+64,Local Supplies: G+10000000%!
+65,Local Factories: G+10000000%!
+66,Division training time: Y+100000.0!
+67,Division training time: Y+10000000.0%!
+68,Division Organization: G+100000.0!
+69,Division Organization: G+10000000.0%!
+70,Navy Organization: G+100000.0!
+71,Navy Organization: G+10000000.0%!
+72,Monthly Population: G+10000000.0%!
+73,Recruitable Population: Y10000000.00%!
+74,Recruitable Population Factor: G10000000%!
+75,Intel to Enemies: R+10000000%!
+76,Chance to Sabotage Constructions: R+10000000%!
+77,Org Loss when Moving: R+10000000.0%!
+78,Organization loss when below 25%: R+10000000.00%!
+79,Division Attrition: R+10000000.0%!
+80,Winter Attrition: R+10000000.0%!
+81,Winter Attrition: R+10000000.0%!
+82,Heat Attrition: R+10000000.0%!
+83,Heat Attrition: R+10000000.00%!
+84,Unit Upkeep: R+10000000%!
+85,Spotting Speed: G+10000000%!
+86,Number of ships in the first contact: Y+10000000%!
+87,Retreat Decision Chance: G+10000000%!
+88,Retreat chance after initial stage: : G+10000000%!
+89,Retreat Speed after initial stage: : G+10000000%!
+90,Enemy defending positioning in initial attack: : G+10000000%!
+91,Fleet speed while retreating: G+10000000.0%!
+92,Submarine speed while retreating: G+10000000%!
+93,Convoy speed while retreating: G+10000000%!
+94,Non-Combat Out of Supply Penalties: R+10000000.0%!
+95,Attack: G+10000000.00%!
+96,Defense: G+10000000.00%!
+97,Supply Consumption: R+10000000.0%!
+98,Reconnaissance: G+10000000.0%!
+99,Air Wing Training Experience Gain: G+10000000%!
+100,Air Accidents Chance: R+10000000.0%!
+101,Air Accidents Chance: R+10000000.0%!
+102,Consumer Goods Factories factor: Y10000000.0%!
+103,Expected number of factories put on Consumer Goods: Y10000000.0%!
+104,Civilian Factory Use: R100000!
+105,Allows HNuclear Bomb!: GYes!
+106,Allows HThermonuclear Bomb!: GYes!
+107,HNuclear Bomb! Production Rate: G+10000000%!
+108,HThermonuclear Bomb! Production Rate: G+10000000%!
+109,Foreign subversive activities efficiency: R+10000000%!
+110,Subversive activities cost: R+10000000%!
+111,Air Attack: G+10000000%!
+112,Air Defense: G+10000000%!
+113,Agility: G+10000000%!
+114,Air aces bonuses: G+10000000%!
+115,Untrained pilots penalty for new Air Wings: R+10000000%!
+116,Air home defence factor: G+10000000%!
+117,Air power projection factor: G+10000000%!
+118,Bomber defense: G+10000000.00%!
+119,Division Recovery Rate: G+10000000.0%!
+120,Division Recovery Rate: G+100000.0!
+121,Military Leader Cost: R+10000000.0%!
+122,Army Leader Cost: R+10000000.0%!
+123,Navy Leader Cost: R+10000000.0%!
+124,Starting level of new army leaders: G+100000!
+125,Starting level of new navy leaders: G+100000!
+126,Ship Recovery Rate: G+100000.0!
+127,Ship Recovery Rate: G+10000000.0%!
+128,Organization Regain: G+10000000.00%!
+129,Army Organization Regain: G+10000000.00%!
+130,HP: G+10000000.00%!
+131,Entrenchment speed: G+100000!
+132,Entrenchment speed: G+10000000.0%!
+133,Air Superiority: G+10000000.00%!
+134,Enemy Air Support: R+10000000.00%!
+135,Ground support: G+10000000.00%!
+136,Naval AA attack: G+100000.0!
+137,Naval AA attack: G+10000000.00%!
+138,Naval max range: G+100000.0!
+139,Naval Max Range Factor: G+10000000.00%!
+140,Amphibious Invasion Speed: G+10000000.0%!
+141,Stability: G+10000000.00%!
+142,Weekly Stability: G+10000000.00%!
+143,Weekly Stability Gain: G+10000000.00%!
+144,Party Popularity Stability Modifier: G+10000000.00%!
+145,War Penalty Stability Modifier: G+10000000.00%!
+146,Surrender Limit: G+10000000.00%!
+147,Surrender Limit: G+10000000.00%!
+148,Minimum Surrender Limit: G+10000000.00%!
+149,War Support: G+10000000.00%!
+150,Weekly War Support: G+10000000.00%!
+151,Weekly War Support Gain: G+10000000.00%!
+152,Daily Balance of Power Change: Y+10000000.00%!
+153,Weekly Balance of Power Change: Y+10000000.00%!
+154,Improve relations opinion: G+100000.0!
+155,Improve relations opinion: G+10000000.00%!
+156,Same ideology monthly opinion: G+100000.0!
+157,Same ideology monthly opinion: G+10000000.00%!
+158,Improve relations maintain cost: R+10000000%!
+159,Military to Civilian Factory conversion cost: R+10000000.00%!
+160,Civilian to Military Factory conversion cost: R+10000000.00%!
+161,Max Factories in a State: G+100000!
+162,Max Factories in a State: G+10000000%!
+163,Max Factories in State: G+100000!
+164,Max Factories in State: G+10000000%!
+165,Production Efficiency Retention: G+10000000.00%!
+166,Construction Speed: G+10000000.00%!
+167,Powered Construction Speed: G+10000000.00%!
+168,Reduces the penalties from lack of power: G+10000000.00%!
+169,prod_eff_cap Production Efficiency Cap: G+10000000.00%!
+170,prod_eff Production Efficiency growth: G+10000000.00%!
+171,Production Efficiency Base: G+10000000.00%!
+172,Lack of Resources Penalty: R+10000000.00%!
+173,Division Attack: G+10000000.0%!
+174,Division Defense: G+10000000.0%!
+175,Division Attack on core territory: G+10000000.0%!
+176,Division Defense on core territory: G+10000000.0%!
+177,Division Attack on claimed territory: G+10000000.0%!
+178,Division Defense on claimed territory: G+10000000.0%!
+179,Infantry Division Attack: G+10000000.0%!
+180,Infantry Division Defense: G+10000000.0%!
+181,Armor Division Attack: G+10000000.0%!
+182,Armor Division Defense: G+10000000.0%!
+183,Artillery Attack: G+10000000.0%!
+184,Artillery Defense: G+10000000.0%!
+185,Special forces Attack: G+10000000.0%!
+186,Special forces Defense: G+10000000.0%!
+187,Motorized Attack: G+10000000.0%!
+188,Rocket Damage: G+10000000.0%!
+189,Motorized Defense: G+10000000.0%!
+190,Cavalry Attack: G+10000000.0%!
+191,Cavalry Defense: G+10000000.0%!
+192,Submarine Attack: G+10000000.00%!
+193,Submarine Defense: G+10000000.00%!
+194,Capital Ship Attack: G+10000000.00%!
+195,Capital Ship Armor: G+10000000.00%!
+196,Screen Attack: G+10000000.00%!
+197,Screen Defense: G+10000000.00%!
+198,Submarine Detection: G+10000000.00%!
+199,Naval Air Attacks from Carriers: G+10000000.00%!
+200,Naval Air Targeting from Carriers: G+10000000.00%!
+201,Naval Air Agility from Carriers: G+10000000.00%!
+202,Convoy Raiding Efficiency: G+10000000.00%!
+203,Research Speed: G+10000000.00%!
+204,Technology sharing bonus: G+10000000.00%!
+205,Technology sharing bonus: G+10000000.00%!
+206,Encryption: G+100000.00!
+207,Encryption: G+10000000.00%!
+208,Decryption: G+100000.00!
+209,Decryption: G+10000000.00%!
+210,Factory Output: G+10000000.00%!
+211,Powered Factory Output: G+10000000.00%!
+212,Dockyard Output: G+10000000.00%!
+213,Powered Dockyard Output: G+10000000.00%!
+214,Anti-Air Bombing Damage Reduction: R+10000000.00%!
+215,Factory Bomb Vulnerability: R+10000000.00%!
+216,Factory Repair Speed: G+10000000.00%!
+217,Free repair: G+10000000.00%!
+218,Equipment Conversion Speed: G+10000000%!
+219,Synthetic Oil: G+10000000.00%!
+220,Max training: G+10000000.00%!
+221,Training time: R+10000000.00%!
+222,Resources to Market: Y+10000000%!
+223,Trade deal opinion factor: Y+10000000.00%!
+224,Ground attack: G+100000.0!
+225,Ground attack factor: G+10000000.0%!
+226,Puppet cost: R+10000000.0%!
+227,Annex cost: R+10000000.0%!
+228,Experienced soldier losses: R+10000000.0%!
+229,Equipment Capture Ratio: G+10000000.0%!
+230,Equipment Capture Ratio Gain for state controller: G+10000000.0%!
+231,Generate war goal tension limit: Y+10000000.0%!
+232,Generate war goal tension limit against country: Y+10000000.0%!
+233,Join faction tension limit: R+10000000.0%!
+234,Lend-lease tension limit: R+10000000.0%!
+235,Lend-lease tension limit from puppet: R+10000000.0%!
+236,Lend-lease request tension limit: R+10000000.0%!
+237,Send volunteers tension limit: R+10000000.0%!
+238,Guarantee tension limit: R+10000000.0%!
+239,Guarantee Cost: R+10000000%!
+240,Max volunteer force divisions: G+100000!
+241,Max volunteer force divisions: G+10000000.0%!
+242,Divisions required for sending volunteer force: R+10000000.0%!
+243,Air volunteer cap: G+100000!
+244,Justify war goal time: R+10000000.0%!
+245,Justify war goal time when at war with a major: R+10000000.0%!
+246,Justify war goal time on us: G+10000000.0%!
+247,Declare war tension on us: G+10000000.0%!
+248,Faction trade deal opinion factor: Y+10000000.00%!
+249,Reinforce Rate: G+10000000.0%!
+250,Ideology drift defense: G+10000000.0%!
+251,Master Ideology Drift: G+100000.00!
+252,Planning Speed: G+10000000.0%!
+253,Max planning: G+10000000.0%!
+254,Max planning factor: G+10000000.0%!
+255,Max Entrenchment: G+100000.0!
+256,Max Entrenchment: G+10000000.0%!
+257,Land Night Attack: G+10000000.0%!
+258,Night-time strategic bombing penalty: R+10000000.00%!
+259,Night Operations Penalty: R+10000000.00%!
+260,Bad Weather Penalty: R+10000000.00%!
+261,Night-time Attack: G+10000000.0%!
+262,Night-time Spotting: G+10000000.0%!
+263,Encirclement penalty: R+10000000.0%!
+264,Supply Grace: G+100000.0! Hour(s)
+265,Port strikes: G+10000000.0%!
+266,Carrier overcrowding: R+10000000.0%!
+267,Carrier night penalty reduction: G+10000000.00%!
+268,Escort efficiency: G+10000000.0%!
+269,Own Combat Width: R+10000000.0%!
+270,Minimum training level: R+10000000%!
+271,Subject manpower requirement: Y+10000000.00%!
+272,Extra trade to overlord: G+10000000.00%!
+273,Overlord trade cost: R+10000000.00%!
+274,Civilian industry to overlord: G+10000000.00%!
+275,Military industry to overlord: G+10000000.00%!
+276,Freedom gain by trade: G+100000.00! daily
+277,Freedom gain by trade: G+10000000.00%!
+278,Freedom gain by lend lease to overlord: G+100000.00!
+279,Freedom gain by lend lease to overlord: G+10000000.00%!
+280,Freedom gain by subject from lend lease from overlord: G+100000.00!
+281,Freedom gain by subject from lend lease from overlord: G+10000000.00%!
+282,Freedom gain by war score: G+100000.00!
+283,Freedom gain by war score: G+10000000.00%!
+284,Daily autonomy progress gain: G+100000.0!
+285,All autonomy gain: G+10000000.0%!
+286,License cost between subject and master: R+10000000.00%!
+287,Subject Autonomy Gain: G+100000.00!
+288,Master can build constructions on the subject's territory: GYes!
+289,Autonomy from building: GYes!
+290,Industrial Factory Donations: G+100000!
+291,Military Factory Donations: G+100000!
+292,Dockyard Donations: G+100000!
+293,Civil war involvement tension: R+10000000.0%!
+294,License purchase cost: R+10000000%!
+295,Air license purchase cost: R+10000000%!
+296,Infantry license purchase cost: R+10000000%!
+297,Armor license purchase cost: R+10000000%!
+298,Naval license purchase cost: R+10000000%!
+299,License production speed from technology difference: G+10000000%!
+300,License production speed: G+10000000%!
+301,License production speed from technology difference for Infantry Equipment: G+10000000%!
+302,License production speed from technology difference for Artillery Equipment: G+10000000%!
+303,License production speed from technology difference for Light Tank Equipment: G+10000000%!
+304,License production speed from technology difference for Anti-Tank Equipment: G+10000000%!
+305,License production speed for Infantry Equipment: G+10000000%!
+306,License production speed for Artillery Equipment: G+10000000%!
+307,License production speed for Light Tank Equipment: G+10000000%!
+308,License production speed for Anti-Tank Equipment: G+10000000%!
+309,License purchase cost for Infantry Equipment: R+10000000%!
+310,License purchase cost for Artillery Equipment: R+10000000%!
+311,License purchase cost for Light Tank Equipment: R+10000000%!
+312,License purchase cost for Anti-Tank Equipment: R+10000000%!
+313,AI Modifier: Call Ally Desire: Y+100000!
+314,AI Modifier: Join Ally Desire: Y+100000!
+315,AI Modifier: Desire to be in or expand a faction: Y+100000!
+316,AI Modifier: Focus on Defense: Y+10000000.0%!
+317,AI Modifier: Focus on Offense: Y+10000000.0%!
+318,AI Modifier: Focus on War Production: Y+10000000.0%!
+319,AI Modifier: Focus on Military Advancements: Y+10000000.0%!
+320,AI Modifier: Focus on Peace: Y+10000000.0%!
+321,AI Modifier: Focus on Navy: Y+10000000.0%!
+322,AI Modifier: Focus on Naval Air: Y+10000000.0%!
+323,AI Modifier: Focus on Aviation: Y+10000000.0%!
+324,AI Modifier: Threat receptivity: Y10000000.0%!
+325,AI Modifier: Focus on Military Equipment: Y+10000000.0%!
+326,AI Modifier: Desired Divisions Factor: Y10000000.0%!
+327,Acceptance when requesting to buy license: Y+100000!
+328,Daily Command Power Gain: G+100000.00!
+329,Maximum Command Power Increase: G+100000!
+330,Daily Command Power Gain Multiplier: G+10000000%!
+331,Maximum Command Power Increase Multiplier: G+10000000%!
+332,Commander Abilities Cost: R+10000000.00%!
+333,Cold acclimatization gain factor: G+10000000.0%!
+334,Hot acclimatization gain factor: G+10000000.0%!
+335,Army Advisor Cost: R+10000000%!
+336,Starting Attack skill level of new army leaders: G+100000!
+337,Starting Defense skill level of new army leaders: G+100000!
+338,Starting Logistics skill level of new army leaders: G+100000!
+339,Starting Planning skill level of new army leaders: G+100000!
+340,Starting Attack skill level of new navy leaders: G+100000!
+341,Starting Defense skill level of new navy leaders: G+100000!
+342,Starting Maneuvering skill level of new navy leaders: G+100000!
+343,Starting Coordination skill level of new navy leaders: G+100000!
+344,Attack bonus against country: G+10000000.0%!
+345,Attack on their core territory: G+10000000.0%!
+346,Defense bonus against country: G+10000000.0%!
+347,Mechanized Attack: G+10000000.0%!
+348,Mechanized Defense: G+10000000.0%!
+349,General Max Army Size: G+100000!
+350,General Max Army Group Size: G+100000!
+351,Terrain Penalty Reduction: G+10000000.0%!
+352,Extra Paratrooper Supply Grace: G+100000.0! Hour(s)
+353,Extra Marine Supply Grace: G+100000.0! Hour(s)
+354,Damage Reduction Against CAS: G+10000000.0%!
+355,Air Superiority Bonus in Combat: G+10000000.0%!
+356,Shore Bombardment Bonus: G+10000000.0%!
+357,Recon Bonus While Entrenched: G+10000000.0%!
+358,Leader Skill Bonuses: G+10000000.0%!
+359,Cannot Use Combat Abilities: RYes!
+360,Promotion Cost: R+10000000.0%!
+361,Chance to Get Sick: R+10000000.00%!
+362,River Crossing Speed Penalty: R+10000000.00%!
+363,River crossing speed penalty against country: R+10000000.00%!
+364,No Entrenchment Lose On Attack: GYes!
+365,Special Forces Capacity Multiplier: G+10000000.0%!
+366,Special Forces Minimum Capacity: G+100000!
+367,Paratrooper Transport Space Factor: R+10000000.0%!
+368,Organization After Paradropping: G+10000000.0%!
+369,Paratrooper Anti Air Defense: G+10000000.0%!
+370,Fort Damage from Combat: G+10000000.0%!
+371,Fort Combat Damage Chance: G+10000000.0%!
+372,Civilian industry to target country: R+10000000.00%!
+373,Military industry to target country: R+10000000.00%!
+374,Extra trade to target: G+10000000.00%!
+375,Target country trade cost: R+10000000.00%!
+376,Trade extra resource per factory: G+100000!
+377,Offensive War Penalty Stability Modifier: G+10000000.00%!
+378,Defensive War Penalty Stability Modifier: G+10000000.00%!
+379,Special Forces Division training time: R+10000000.0%!
+380,Special Forces Supply Grace: G+100000.0! Hour(s)
+381,Special Forces Non-Combat Out of Supply: R+10000000.00%!
+382,Chance to get wounded in combat: R+10000000.0%!
+383,Army reassignment duration: R+10000000.0%!
+384,Invasion Preparation Speed: G+10000000.0%!
+385,Naval Invasion Plan Capacity: G+100000!
+386,Naval Invasion Preparation Time: R+100000!
+387,Airborne Invasion Preparation Time: G+10000000.0%!
+388,Division Capacity Per Airborne Invasion: G+100000!
+389,Airborne Invasion Plan Capacity: R+100000!
+390,Equipment Capture Ratio Factor: G+10000000.0%!
+391,Equipment Capture Ratio Modifier for state controller: G+10000000.0%!
+392,Static Anti Air damage factor: G+10000000.00%!
+393,Static Anti Air hit chance factor: G+10000000.00%!
+394,Chance to Receive Critical Hit: R+10000000.0%!
+395,Local Factories Energy Consumption: R+10000000%!
+396,Factory Energy Consumption: R+10000000.00%!
+397,Trade impact on factory energy usage: R+10000000.00%!
+398,Energy gain per coal: G+10000000.00%!
+399,Fuel gain per oil: G+10000000.00%!
+400,Fuel gain from refineries: G+10000000.00%!
+401,Fuel gain from refineries: G+100000.00!
+402,Fuel gain per oil: G+100000.00!
+403,Fuel Capacity: G+10000000.00%!
+404,Fuel Capacity (K): G+100000.00!
+405,Fuel Capacity (K): G+100000.00!
+406,Fuel Gain: G+100000!
+407,Base Fuel Gain: G+10000000.00%!
+408,Fuel Cost: R+100000!
+409,Army Fuel Capacity: G+10000000.00%!
+410,Army Fuel Consumption: R+10000000.00%!
+411,Navy Fuel Consumption: R+10000000.00%!
+412,Air Fuel Consumption: R+10000000.00%!
+413,Visibility: R+10000000.00%!
+414,Casualties factor on hit: R+10000000.00%!
+415,Casualties on sink: R+10000000.00%!
+416,Attrition: R+10000000.00%!
+417,Naval minelaying efficiency: G+10000000%!
+418,Naval minesweeping efficiency: G+10000000%!
+419,Aerial minelaying efficiency: G+10000000%!
+420,Aerial minesweeping efficiency: G+10000000%!
+421,Naval mines avoidance: G+10000000%!
+422,Naval mines damage: G+10000000%!
+423,Accident chance: R+10000000.00%!
+424,Chance to hit naval mine: R+10000000.00%!
+425,Exiled Divisions Attack: G+10000000.00%!
+426,Own Exiled Divisions Attack: G+10000000.00%!
+427,Exiled Divisions Defense: G+10000000.00%!
+428,Own Exiled Divisions Defense: G+10000000.00%!
+429,Daily Legitimacy Gain: G+100000.00!
+430,Daily Legitimacy Gain: G+100000.00!
+431,Screening Efficiency: G+10000000.0%!
+432,Positioning: G+10000000.0%!
+433,Screening bonus when using only capital ships: G+10000000.0%!
+434,Daily Exile Manpower: G+10000000.00%!
+435,Air Wing Mission Experience Gain: G+10000000%!
+436,Fighters sortie efficiency: G+10000000%!
+437,Naval Damage: G+10000000.00%!
+438,Naval Defense: G+10000000.00%!
+439,Enemy retreat chance: R+10000000.00%!
+440,Chance to score Critical Hit: G+10000000.00%!
+441,Effects of sustained Critical Hits: R+10000000.00%!
+442,Torpedo reveal chance: R+10000000.00%!
+443,Torpedo screen penetration: G+10000000.00%!
+444,Torpedo cooldown: R+10000000.00%!
+445,Torpedo hit chance: G+10000000.00%!
+446,Light Gun hit chance: G+10000000.00%!
+447,Heavy Gun hit chance: G+10000000.00%!
+448,Enemy Torpedo critical chance: R+10000000.00%!
+449,Enemy Torpedo damage reduction: G+10000000.00%!
+450,Naval Supply Consumption: R+10000000.0%!
+451,Spotting Chance Against a Country: G+10000000%!
+452,Amphibious Invasion Against a Country: G+10000000.0%!
+453,Naval Hit Chance Against a Country: G+10000000%!
+454,Capital Ship Attack Against a Country: G+10000000.00%!
+455,Capital Ship Defense Against a Country: G+10000000.00%!
+456,Screen Ship Attack Against a Country: G+10000000.00%!
+457,Screen Ship Defense Against a Country: G+10000000.00%!
+458,Submarine Attack Against a Country: G+10000000.00%!
+459,Submarine Defense Against a Country: G+10000000.00%!
+460,Naval Invasion Preparation Against a Country: R+10000000.0%!
+461,Carrier Air Wing sortie delay (hours): G+100000!
+462,Enemy fleet size penalty: G+10000000.00%!
+463,Attack when in combat alongside the YPride of the Fleet!: G+10000000.00%!
+464,Defense when in combat alongside the YPride of the Fleet!: G+10000000.00%!
+465,Naval Critical Score Chance Against a Country: G+10000000.00%!
+466,Strike Force Org loss: R+10000000.00%!
+467,Ship Refitting Speed: G+10000000%!
+468,Ship Refitting Cost: R+10000000%!
+469,Equipment Experience Cost: R+10000000%!
+470,Naval Equipment Experience Cost: R+10000000%!
+471,Land Equipment Experience Cost: R+10000000%!
+472,Air Equipment Experience Cost: R+10000000%!
+473,Ship Repair Speed: G+10000000%!
+474,Armor: G+10000000.00%!
+475,Breakthrough: G+10000000.00%!
+476,Resistance Target: R+10000000%!
+477,Resistance Target in our states occupied by the enemy: G+10000000%!
+478,Resistance Decay Speed: G+10000000%!
+479,Resistance Growth Speed: R+10000000%!
+480,Resistance Decay Speed in our states occupied by the enemy: R+10000000%!
+481,Resistance Growth Speed in our states occupied by the enemy: G+10000000%!
+482,Starting Compliance: G+10000000%!
+483,Compliance Growth Speed: G+10000000%!
+484,Compliance Growth Speed in our states occupied by the enemy: R+10000000%!
+485,Divisions speed: G+10000000.00%!
+486,Enemy Divisions speed: R+10000000.00%!
+487,Attacking divisions speed: G+10000000.00%!
+488,Strategic Redeployment Disabled: RYes!
+489,Strategic Redeployment Disabled: RYes!
+490,Local Supplies: G+10000000%!
+491,Enemy Local Supplies: R+10000000%!
+492,Division Attrition: R+10000000.0%!
+493,Enemy Division Attrition: G+10000000.0%!
+494,Garrison Penetration Chance: R+10000000.00%!
+495,Damage to Garrisons: R+10000000.00%!
+496,Damage to Enemy Garrisons in our states occupied by the enemy: G+10000000.00%!
+497,Required Garrisons: R+10000000%!
+498,Daily Compliance Gain: G+100000.00%!
+499,No Compliance Gain: RYes!
+500,Enemy Spy Negative Status [wip]: G+100000!
+501,Additional Recruitable Population: G+10000000.00%!
+502,Recruitable Population: G+10000000.00%!
+503,Resistance Activity Chance: R+10000000.0%!
+504,Legitimacy Gain: G+10000000%!
+505,Civilian Intelligence: G+10000000%!
+506,Army Intelligence: G+10000000%!
+507,Navy Intelligence: G+10000000%!
+508,Air Intelligence: G+10000000%!
+509,Counter intelligence: G+100000.00!
+510,Root Out Resistance mission effects: G+10000000%!
+511,Impact of enemy HCounter Intelligence! on HSteal Blueprints! operation: R+100000.0!
+512,Intelligence gained from Operatives and Infiltrated Assets: G+10000000%!
+513,Targeted Sabotage efficiency: G+10000000%!
+514,Strengthen Resistance efficiency: G+10000000%!
+515,Death chance of our Operative on capture: G+10000000%!
+516,Enemy nationality recruit chance: G+10000000%!
+517,Occupied friendly nationality recruit chance: G+10000000%!
+518,Operative recruitment choices: G+100000!
+519,Operative slots: G+100000!
+520,Chance of recruiting an Operative with the HCommando! trait: G+10000000%!
+521,Control Trade mission effects: G+10000000%!
+522,Diplomatic Pressure mission effects: G+10000000%!
+523,Propaganda mission effects: G+10000000%!
+524,Boost Ideology mission effects: G+10000000%!
+525,crypto Decryption Power: G+100000!
+526,crypto_defense Cryptology Level: G+100000!
+527,Unlock Cryptology Department: GYes!
+528,Intel network strength gain: G+100000.0!
+529,Intel network strength gain factor: G+10000000%!
+530,Enemy intel network strength gain: R+10000000%!
+531,Own operative detection chance offset: R+100000.00%!
+532,Enemy operative detection chance offset: G+100000.00%!
+533,Enemy operative detection chance offset: G+100000.00%!
+534,Own operative detection chance factor: R+10000000%!
+535,Enemy operative detection chance factor: G+10000000%!
+536,Enemy operative detection chance factor: G+10000000%!
+537,Own operative capture chance: R+10000000%!
+538,Enemy operative capture chance: G+10000000%!
+539,Forced into hiding time: R+10000000%!
+540,Enemies forced into hiding time: G+10000000%!
+541,Harmed time: R+10000000%!
+542,Enemies harmed time: G+10000000%!
+543,Intel extraction rate: R+10000000%!
+544,Enemy operative intel extraction rate: G+10000000%!
+545,Local Available Resources: G+10000000%!
+546,Local Construction Speed: G+10000000%!
+547,Civilian intelligence to others: R+100000.0%!
+548,Army intelligence to others: R+100000.0%!
+549,Navy intelligence to others: R+100000.0%!
+550,Air Force intelligence to others: R+100000.0%!
+551,Breakthrough bonus against country: G+10000000.0%!
+552,Cannot Assign Ministers & Laws: RYes!
+553,Agency upgrade time: R+10000000.0%!
+554,Decrypted Civilian Cipher Bonus: : G+100000%!
+555,Decrypted Army Cipher Bonus: : G+100000%!
+556,Decrypted Navy Cipher Bonus: : G+100000%!
+557,Decrypted Airforce Cipher Bonus: : G+100000%!
+558,crypto Decryption Power Factor: G+10000000%!
+559,Added Female Operative Chance: : Y+10000000%!
+560,Added Female Scientist Chance: : Y+10000000%!
+561,Added Female Army Leader Chance: : Y+10000000%!
+562,Added Female Admiral Chance: : Y+10000000%!
+563,Added Female Country Leader Chance: : Y+10000000%!
+564,Supply Efficiency: G+10000000%!
+565,Supply Range: G+10000000%!
+566,Supply Truck Attrition: R+10000000.00%!
+567,Supply Truck Attrition: R+10000000%!
+568,Enemy Supply Truck Attrition: G+10000000%!
+569,Floating Harbor Supply: G+10000000%!
+570,Floating Harbor Range: G+10000000%!
+571,Floating Harbor Duration: G+10000000%!
+572,Attack against major countries: G+10000000.0%!
+573,Breakthrough against major countries: G+10000000.0%!
+574,Defense against major countries: G+10000000.0%!
+575,Attack against minor countries: G+10000000.0%!
+576,Defense against minor countries: G+10000000.0%!
+577,Breakthrough against minor countries: G+10000000.0%!
+578,Air Doctrine Cost: R+10000000.00%!
+579,Land Doctrine Cost: R+10000000.00%!
+580,Naval Doctrine Cost: R+10000000.00%!
+581,Special Forces Doctrine Cost: R+10000000.00%!
+582,Bad Weather Penalty: R+10000000.00%!
+583,Assign Army Leader Cost (command_power ): : R+100000!
+584,Assign Navy Leader Cost (command_power ): : R+100000!
+585,Intelligence gained from Combat: G+10000000.00%!
+586,Weekly Exiled Government Manpower: G+100000!
+587,Preferred Tactics Selection Cost: R+100000!
+588,Railway Gun Bombardment: G+10000000%!
+589,Commander as Advisor Cost: R+10000000.0%!
+590,Initiative: G+10000000.0%!
+591,Naval Invasion Planning: G+10000000%!
+592,Terrain traits XP Gain: G+10000000.00%!
+593,Supply Combat Penalties on Core Territory: R+10000000.0%!
+594,Coordination: G+10000000.0%!
+595,Embargo Cost Modifier: R+10000000.0%!
+596,Embargo Tension Limit: R+10000000.0%!
+597,Weekly War Support (Combat Casualties): G+10000000.00%!
+598,Weekly War Support (Sunk Convoys): G+10000000.00%!
+599,Weekly War Support (Enemy Bombing): G+10000000.00%!
+600,Ace Effectiveness: G+10000000.0%!
+601,Local Supply Impact: R+10000000%!
+602,Local Non-Core Supply Impact: R+10000000%!
+603,Grant Medal Cost: R+10000000.0%!
+604,Field Officer Division Penalty: R+10000000%!
+605,Female Divisional Commander Chance: Y+10000000%!
+606,Paratrooper Special Forces Cap Contribution: R+10000000%!
+607,Marine Special Forces Cap Contribution: R+10000000%!
+608,Mountaineer Special Forces Cap Contribution: R+10000000%!
+609,Rangers Special Forces Cap Contribution: R+10000000%!
+610,Brigade Size: G+100000!
+611,Peace score transferred to player(s): R+100.00%!
+612,Peace Score transferred to Overlord: R+100.00%!
+613,Military Industrial Organization Research Bonus: G+10000000%!
+614,Design Team Assign Cost: R+10000000%!
+615,Design Team Change Cost: R+10000000%!
+616,Industrial Manufacturer Assign Cost: R+10000000%!
+617,Task Capacity: G+100000!
+618,Requirement for Size Up: R+10000000%!
+619,Funds Gain: G+10000000%!
+620,Policy Cost: R+10000000%!
+621,Policy Cooldown: R+10000000%!
+622,Base construction line speed boost: G10000000.0%!
+623,Market construction boost multiplier: G10000000.0%!
+624,Land Fort effectiveness: G+10000000%!
+625,Coastal Fort effectiveness: G+10000000%!
+626,Special Forces Cap: G+100000!
+627,Local construction speed of facility: G+10000000.00%!
+628,Facility construction speed: G+10000000.00%!
+629,Special Project Speed: G+10000000.00%!
+630,Facility Supply Consumption: R+10000000.00%!
+631,Scientist XP Gain: G+10000000.00%!
+632,Research bonus: G+10000000.00%!
+633,Breakthrough bonus: G+10000000.00%!
+634,Underway Replenishment Range: G+10000000.00%!
+635,Underway Replenishment Convoy Usage: R+10000000.00%!
+636,Max organisation: G+10000000%!
+637,Ship Recovery Chance: G+10000000%!
+638,Ship Recovery Chance factor: G+10000000%!
+639,Resources to overlord: G+10000000.00%!
+640,War Score Influence Gain: G+10000000.00%!
+641,Contribution Influence Gain: G+10000000.00%!
+642,Naval Mission Experience Factor: G+10000000.00%!
+643,Annex Subject Cost Factor: R+10000000.00%!
+644,Retreating Divisions Speed: G+10000000.00%!
+645,Plan Preparation Decay Rate: R+10000000.00%!
+646,Subject contribution reduction: Y+10000000.00%!
+647,Experience Gain from Naval Headquarters: G+10000000.00%!
+648,Automatic Free Medal Chance: G+10000000%!
+649,Unit Medal Effectiveness: G+10000000%!
+650,Shore Bombardment Collateral Damage: G+10000000.00%!
+651,Army Experience from Volunteers: G+10000000.0%!
+652,Manpower Requirement from Subjects: Y+10000000.00%!
+653,Intelligence Operation Speed Factor: G+10000000%!
+654,Can guarantee other ideologies: RYes!
+655,Factory Energy Req. Per Infrastructure: R+10000000.00%!
+656,Resource Gain Per Infrastructure: G+10000000.00%!
+657,: R+100000!
+658,Operation effectiveness: G+10000000%!
+659,Operation cost: R+10000000%!
+660,Infiltration effectiveness: G+10000000%!
+661,Army Command Spirit Cost: R+10000000%!
+662,Navy Command Spirit Cost: R+10000000%!
+663,Air Force Command Spirit Cost: R+10000000%!
+664,hidden_ideas_cost_factor: R+10000000%!
+665,country_cost_factor: R+10000000%!
+666,Conscription Laws Cost: R+10000000%!
+667,Trade Laws Cost: R+10000000%!
+668,Economy Laws Cost: R+10000000%!
+669,Political Advisor Cost: R+10000000%!
+670,Tank YMilitary Industrial Organization! cost: R+10000000%!
+671,Naval YMilitary Industrial Organization! cost: R+10000000%!
+672,Aircraft YMilitary Industrial Organization! cost: R+10000000%!
+673,Materiel YMilitary Industrial Organization! cost: R+10000000%!
+674,Industrial Concern Cost: R+10000000%!
+675,Theorist Cost: R+10000000%!
+676,Army Chief Cost: R+10000000%!
+677,Navy Chief Cost: R+10000000%!
+678,Air Chief Cost: R+10000000%!
+679,High Command Cost: R+10000000%!
+680,academy_spirit_cost_factor: R+10000000%!
+681,army_spirit_cost_factor: R+10000000%!
+682,division_command_spirit_cost_factor: R+10000000%!
+683,naval_academy_spirit_cost_factor: R+10000000%!
+684,navy_spirit_cost_factor: R+10000000%!
+685,naval_command_spirit_cost_factor: R+10000000%!
+686,air_force_academy_spirit_cost_factor: R+10000000%!
+687,air_force_spirit_cost_factor: R+10000000%!
+688,air_force_command_spirit_cost_factor: R+10000000%!
+689,Bouncing Bomb Research Speed: G+10000000%!
+690,Earthshaker Bomb Research Speed: G+10000000%!
+691,Intercontinental Bomber Research Speed: G+10000000%!
+692,Mothership Aircraft Research Speed: G+10000000%!
+693,Jet Engine Research Speed: G+10000000%!
+694,sp_air_axial_jet_engine_speed_factor: G+10000000%!
+695,Supersonic Jet Research Speed: G+10000000%!
+696,Helicopter Research Speed: G+10000000%!
+697,Flamethrower Tank Research Speed: G+10000000%!
+698,Military Engineering Vehicles Research Speed: G+10000000%!
+699,Land Cruiser Research Speed: G+10000000%!
+700,Super-Heavy Howitzer Research Speed: G+10000000%!
+701,Self-Propelled Super-Heavy Howitzer Research Speed: G+10000000%!
+702,Super-Heavy Railway Gun Research Speed: G+10000000%!
+703,Multi-Charge Large Caliber Gun Research Speed: G+10000000%!
+704,Stronghold Network Research Speed: G+10000000%!
+705,Large Caliber Kinetic Energy Sabot Research Speed: G+10000000%!
+706,Cruiser Submarine Research Speed: G+10000000%!
+707,Fleet Submarine Research Speed: G+10000000%!
+708,Nuclear Submarine Research Speed: G+10000000%!
+709,Missile launching Submarine Research Speed: G+10000000%!
+710,Nuclear Missile Submarine Research Speed: G+10000000%!
+711,sp_naval_nuclear_torpedo_speed_factor: G+10000000%!
+712,Midget Submarine Research Speed: G+10000000%!
+713,Air-Independent Propulsion Engine Research Speed: G+10000000%!
+714,Anechoic Tiles Research Speed: G+10000000%!
+715,sp_naval_submarine_carrier_speed_factor: G+10000000%!
+716,Torpedo Cruiser Research Speed: G+10000000%!
+717,Super Heavy Battleship Research Speed: G+10000000%!
+718,Modern Battleship Research Speed: G+10000000%!
+719,Modern Carrier Research Speed: G+10000000%!
+720,Ice Aircraft Carrier Research Speed: G+10000000%!
+721,Underway Replenishment Research Speed: G+10000000%!
+722,Proximity Fuze Research Speed: G+10000000%!
+723,sp_naval_support_ships_speed_factor: G+10000000%!
+724,sp_naval_escort_carrier_speed_factor: G+10000000%!
+725,Nuclear Reactor Research Speed: G+10000000%!
+726,Commercial Nuclear Reactor Research Speed: G+10000000%!
+727,Nuclear Engines Research Speed: G+10000000%!
+728,Nuclear Bomb Project Research Speed: G+10000000%!
+729,Thermo Nuclear Bomb Research Speed: G+10000000%!
+730,Nuclear Warheads Research Speed: G+10000000%!
+731,sp_air_radar_speed_factor: G+10000000%!
+732,Flying Bomb Research Speed: G+10000000%!
+733,Ballistic Missile Research Speed: G+10000000%!
+734,Medium Range Ballistic Missile Research Speed: G+10000000%!
+735,Long Range Ballistic Missile Research Speed: G+10000000%!
+736,Ground to Air Missiles Research Speed: G+10000000%!
+737,sp_rocket_interceptor_speed_factor: G+10000000%!
+738,Tank Special Projects Speed: G+10000000%!
+739,Artillery Special Projects Speed: G+10000000%!
+740,Surface Ship Special Projects Speed: G+10000000%!
+741,Submarine Special Projects Speed: G+10000000%!
+742,Nuclear Warfare Special Projects Speed: G+10000000%!
+743,Nuclear Power Special Projects Speed: G+10000000%!
+744,Aircraft Special Projects Speed: G+10000000%!
+745,Rocket Projects Speed: G+10000000%!
+746,Helicopter Special Projects Speed: G+10000000%!
+747,Jet Special Projects Speed: G+10000000%!
+748,Bomb Special Projects Speed: G+10000000%!
+749,Guided Bomb Special Projects Speed: G+10000000%!
+750,Radar Special Projects Speed: G+10000000%!
+751,Nuclear Research Special Projects Speed: G+10000000%!
+752,Naval Engineering Special Projects Speed: G+10000000%!
+753,Aerodynamics and Avionics Special Projects Speed: G+10000000%!
+754,Land Warfare Special Projects Speed: G+10000000%!
+755,Cavalry Attack: G+10000000.00%!
+756,Cavalry Defence: G+10000000.00%!
+757,Cavalry Speed: G+10000000.00%!
+758,Camelry Attack: G+10000000.00%!
+759,Camelry Defense: G+10000000.00%!
+760,Camelry Speed: G+10000000.00%!
+761,Infantry Attack: G+10000000.00%!
+762,Infantry Defense: G+10000000.00%!
+763,Infantry Speed: G+10000000.00%!
+764,Marines Attack: G+10000000.00%!
+765,Marines Defense: G+10000000.00%!
+766,Marines Speed: G+10000000.00%!
+767,Marines Organization: G+10000000.00%!
+768,Mountaineers Attack: G+10000000.00%!
+769,Mountaineers Defense: G+10000000.00%!
+770,Mountaineers Speed: G+10000000.00%!
+771,Mountaineers Organization: G+10000000.00%!
+772,Paratroopers Attack: G+10000000.00%!
+773,Paratroopers Defense: G+10000000.00%!
+774,Paratroopers Speed: G+10000000.00%!
+775,Paratroopers Organization: G+10000000.00%!
+776,Armored Car Attack: G+10000000.00%!
+777,Armored Car Defense: G+10000000.00%!
+778,Armored Car Speed: G+10000000.00%!
+779,Armored Car Organization: G+10000000.00%!
+780,Armored Recon Company Attack: G+10000000.00%!
+781,Armored Recon Company Defense: G+10000000.00%!
+782,Armored Recon Company Speed: G+10000000.00%!
+783,Armored Recon Company Organization: G+10000000.00%!
+784,Armored Recon Company Attack: G+10000000.00%!
+785,Armored Recon Company Defense: G+10000000.00%!
+786,Armored Recon Company Speed: G+10000000.00%!
+787,Armored Recon Company Organization: G+10000000.00%!
+788,Irregular Infantry Attack: G+10000000.00%!
+789,Irregular Infantry Defense: G+10000000.00%!
+790,Irregular Infantry Speed: G+10000000.00%!
+791,Irregular Infantry Organization: G+10000000.00%!
+792,Militia Attack: G+10000000.00%!
+793,Militia Defense: G+10000000.00%!
+794,Militia Speed: G+10000000.00%!
+795,Militia Organization: G+10000000.00%!
+796,Militia Organization Recovery Cap: G+10000000.00%!
+797,Blackshirt Assault Battalion Attack: G+10000000.00%!
+798,Blackshirt Assault Battalion Defense: G+10000000.00%!
+799,Blackshirt Assault Battalion Speed: G+10000000.00%!
+800,Blackshirt Assault Battalion Organization: G+10000000.00%!
+801,Military Police Attack: G+10000000.00%!
+802,Military Police Defense: G+10000000.00%!
+803,Military Police Speed: G+10000000.00%!
+804,Military Police Organization: G+10000000.00%!
+805,Long-Range Patrol Attack: G+10000000.00%!
+806,Long-Range Patrol Defense: G+10000000.00%!
+807,Special Forces Organization: G+10000000.00%!
+808,All Rocket Artillery Attack: G+10000000.00%!
+809,Daily Democracy Support: G+100000.00!
+810,Acceptance of Democratic Diplomacy: G+100000!
+811,Foreign Democracy Growth from Guarantees: G+100000.00!
+812,Daily Communism Support: G+100000.00!
+813,Acceptance of Communist Diplomacy: G+100000!
+814,Foreign Communism Growth from Guarantees: G+100000.00!
+815,Daily Fascism Support: G+100000.00!
+816,Acceptance of Fascist Diplomacy: G+100000!
+817,Foreign Fascism Growth from Guarantees: G+100000.00!
+818,Daily Support for Unaligned: G+100000.00!
+819,Acceptance of Unaligned Diplomacy: G+100000!
+820,Foreign Unaligned Growth from Guarantees: G+100000.00!
+821,Oil: G+100000!
+822,Local Available resources_strip|1 Oil: G+10000000%!
+823,Oil: G+100000!
+824,Oil Consumption: R+100000!
+825,Oil: G+100000!
+826,Oil Consumption: R+100000!
+827,Oil Gain Efficiency: G+10000000%!
+828,Aluminum: G+100000!
+829,Local Available resources_strip|2 Aluminum: G+10000000%!
+830,Aluminum: G+100000!
+831,Aluminum Consumption: R+100000!
+832,Aluminum: G+100000!
+833,Aluminum Consumption: R+100000!
+834,Aluminum Gain Efficiency: G+10000000%!
+835,Rubber: G+100000!
+836,Local Available resources_strip|3 Rubber: G+10000000%!
+837,Rubber: G+100000!
+838,Rubber Consumption: R+100000!
+839,Rubber: G+100000!
+840,Rubber Consumption: R+100000!
+841,Rubber Gain Efficiency: G+10000000%!
+842,Tungsten: G+100000!
+843,Local Available resources_strip|4 Tungsten: G+10000000%!
+844,Tungsten: G+100000!
+845,Tungsten Consumption: R+100000!
+846,Tungsten: G+100000!
+847,Tungsten Consumption: R+100000!
+848,Tungsten Gain Efficiency: G+10000000%!
+849,Steel: G+100000!
+850,Local Available resources_strip|5 Steel: G+10000000%!
+851,Steel: G+100000!
+852,Steel Consumption: R+100000!
+853,Steel: G+100000!
+854,Steel Consumption: R+100000!
+855,Steel Gain Efficiency: G+10000000%!
+856,Chromium: G+100000!
+857,Local Available resources_strip|6 Chromium: G+10000000%!
+858,Chromium: G+100000!
+859,Chromium Consumption: R+100000!
+860,Chromium: G+100000!
+861,Chromium Consumption: R+100000!
+862,Chromium Gain Efficiency: G+10000000%!
+863,Coal: G+100000!
+864,state_resources_coal_factor: G+10000000%!
+865,Coal: G+100000!
+866,state_resource_cost_coal: R+100000!
+867,Coal: G+100000!
+868,country_resource_cost_coal: R+100000!
+869,Coal Gain Efficiency: G+10000000%!
+870,modifier_module_engine_1_1x_design_cost_factor: R+10000000.00%!
+871,modifier_module_engine_1_2x_design_cost_factor: R+10000000.00%!
+872,modifier_module_engine_1_3x_design_cost_factor: R+10000000.00%!
+873,modifier_module_engine_1_4x_design_cost_factor: R+10000000.00%!
+874,modifier_module_engine_1_6x_design_cost_factor: R+10000000.00%!
+875,modifier_module_engine_2_1x_design_cost_factor: R+10000000.00%!
+876,modifier_module_engine_2_2x_design_cost_factor: R+10000000.00%!
+877,modifier_module_engine_2_3x_design_cost_factor: R+10000000.00%!
+878,modifier_module_engine_2_4x_design_cost_factor: R+10000000.00%!
+879,modifier_module_engine_2_6x_design_cost_factor: R+10000000.00%!
+880,modifier_module_engine_3_1x_design_cost_factor: R+10000000.00%!
+881,modifier_module_engine_3_2x_design_cost_factor: R+10000000.00%!
+882,modifier_module_engine_3_3x_design_cost_factor: R+10000000.00%!
+883,modifier_module_engine_3_4x_design_cost_factor: R+10000000.00%!
+884,modifier_module_engine_3_6x_design_cost_factor: R+10000000.00%!
+885,modifier_module_engine_4_1x_design_cost_factor: R+10000000.00%!
+886,modifier_module_engine_4_2x_design_cost_factor: R+10000000.00%!
+887,modifier_module_engine_4_3x_design_cost_factor: R+10000000.00%!
+888,modifier_module_engine_4_4x_design_cost_factor: R+10000000.00%!
+889,modifier_module_engine_4_6x_design_cost_factor: R+10000000.00%!
+890,modifier_module_jet_engine_1x_design_cost_factor: R+10000000.00%!
+891,modifier_module_jet_engine_2x_design_cost_factor: R+10000000.00%!
+892,modifier_module_jet_engine_3x_design_cost_factor: R+10000000.00%!
+893,modifier_module_jet_engine_4x_design_cost_factor: R+10000000.00%!
+894,modifier_module_jet_engine_6x_design_cost_factor: R+10000000.00%!
+895,modifier_module_jet_engine_axial_1x_design_cost_factor: R+10000000.00%!
+896,modifier_module_jet_engine_axial_2x_design_cost_factor: R+10000000.00%!
+897,modifier_module_jet_engine_axial_3x_design_cost_factor: R+10000000.00%!
+898,modifier_module_jet_engine_axial_4x_design_cost_factor: R+10000000.00%!
+899,modifier_module_jet_engine_axial_6x_design_cost_factor: R+10000000.00%!
+900,modifier_module_rocket_engine_1_design_cost_factor: R+10000000.00%!
+901,modifier_module_rocket_engine_2_design_cost_factor: R+10000000.00%!
+902,modifier_module_rocket_engine_3_design_cost_factor: R+10000000.00%!
+903,modifier_module_light_mg_2x_design_cost_factor: R+10000000.00%!
+904,modifier_module_light_mg_4x_design_cost_factor: R+10000000.00%!
+905,modifier_module_heavy_mg_2x_design_cost_factor: R+10000000.00%!
+906,modifier_module_heavy_mg_4x_design_cost_factor: R+10000000.00%!
+907,modifier_module_aircraft_cannon_1_1x_design_cost_factor: R+10000000.00%!
+908,modifier_module_aircraft_cannon_1_2x_design_cost_factor: R+10000000.00%!
+909,modifier_module_aircraft_cannon_2_1x_design_cost_factor: R+10000000.00%!
+910,modifier_module_aircraft_cannon_2_2x_design_cost_factor: R+10000000.00%!
+911,modifier_module_large_aircraft_cannon_1x_design_cost_factor: R+10000000.00%!
+912,modifier_module_large_aircraft_cannon_2x_design_cost_factor: R+10000000.00%!
+913,modifier_module_bomb_locks_design_cost_factor: R+10000000.00%!
+914,modifier_module_heavy_bomb_locks_design_cost_factor: R+10000000.00%!
+915,modifier_module_armor_piercing_bomb_locks_design_cost_factor: R+10000000.00%!
+916,modifier_module_rocket_rails_design_cost_factor: R+10000000.00%!
+917,modifier_module_small_bomb_bay_design_cost_factor: R+10000000.00%!
+918,modifier_module_medium_bomb_bay_design_cost_factor: R+10000000.00%!
+919,modifier_module_large_bomb_bay_design_cost_factor: R+10000000.00%!
+920,modifier_module_tank_buster_1_design_cost_factor: R+10000000.00%!
+921,modifier_module_tank_buster_2_design_cost_factor: R+10000000.00%!
+922,modifier_module_torpedo_mounting_design_cost_factor: R+10000000.00%!
+923,modifier_module_torpedo_mounting_2_design_cost_factor: R+10000000.00%!
+924,modifier_module_torpedo_mounting_3_design_cost_factor: R+10000000.00%!
+925,modifier_module_recon_camera_design_cost_factor: R+10000000.00%!
+926,modifier_module_airdropped_mines_design_cost_factor: R+10000000.00%!
+927,modifier_module_guided_anti_ship_missile_design_cost_factor: R+10000000.00%!
+928,modifier_module_fixed_explosive_charge_design_cost_factor: R+10000000.00%!
+929,modifier_module_earthshaker_bomb_release_design_cost_factor: R+10000000.00%!
+930,modifier_module_rocket_propelled_bombs_design_cost_factor: R+10000000.00%!
+931,modifier_module_improved_rocket_propelled_bombs_design_cost_factor: R+10000000.00%!
+932,modifier_module_armor_plate_small_design_cost_factor: R+10000000.00%!
+933,modifier_module_fuel_tanks_small_design_cost_factor: R+10000000.00%!
+934,modifier_module_self_sealing_fuel_tanks_small_design_cost_factor: R+10000000.00%!
+935,modifier_module_non_strategic_materials_small_design_cost_factor: R+10000000.00%!
+936,modifier_module_drop_tanks_design_cost_factor: R+10000000.00%!
+937,modifier_module_dive_brakes_small_design_cost_factor: R+10000000.00%!
+938,modifier_module_floats_design_cost_factor: R+10000000.00%!
+939,modifier_module_armor_plate_medium_design_cost_factor: R+10000000.00%!
+940,modifier_module_fuel_tanks_medium_design_cost_factor: R+10000000.00%!
+941,modifier_module_self_sealing_fuel_tanks_medium_design_cost_factor: R+10000000.00%!
+942,modifier_module_non_strategic_materials_medium_design_cost_factor: R+10000000.00%!
+943,modifier_module_flying_boat_medium_design_cost_factor: R+10000000.00%!
+944,modifier_module_demining_coil_design_cost_factor: R+10000000.00%!
+945,modifier_module_armor_plate_large_design_cost_factor: R+10000000.00%!
+946,modifier_module_fuel_tanks_large_design_cost_factor: R+10000000.00%!
+947,modifier_module_self_sealing_fuel_tanks_large_design_cost_factor: R+10000000.00%!
+948,modifier_module_non_strategic_materials_large_design_cost_factor: R+10000000.00%!
+949,modifier_module_flying_boat_large_design_cost_factor: R+10000000.00%!
+950,modifier_module_bomb_sights_1_design_cost_factor: R+10000000.00%!
+951,modifier_module_bomb_sights_2_design_cost_factor: R+10000000.00%!
+952,modifier_module_radio_navigation_1_design_cost_factor: R+10000000.00%!
+953,modifier_module_radio_navigation_2_design_cost_factor: R+10000000.00%!
+954,modifier_module_air_ground_radar_1_design_cost_factor: R+10000000.00%!
+955,modifier_module_air_ground_radar_2_design_cost_factor: R+10000000.00%!
+956,modifier_module_air_air_radar_1_design_cost_factor: R+10000000.00%!
+957,modifier_module_air_air_radar_2_design_cost_factor: R+10000000.00%!
+958,modifier_module_lmg_defense_turret_design_cost_factor: R+10000000.00%!
+959,modifier_module_lmg_defense_turret_2x_design_cost_factor: R+10000000.00%!
+960,modifier_module_hmg_defense_turret_design_cost_factor: R+10000000.00%!
+961,modifier_module_hmg_defense_turret_2x_design_cost_factor: R+10000000.00%!
+962,modifier_module_cannon_defense_turret_design_cost_factor: R+10000000.00%!
+963,modifier_module_cannon_defense_turret_2x_design_cost_factor: R+10000000.00%!
+964,Ship 85 mm RF. Cannon Design Cost: R+10000000.00%!
+965,Ship 105 mm RF. Cannon Design Cost: R+10000000.00%!
+966,Ship 127 mm RF. Cannon Design Cost: R+10000000.00%!
+967,Ship 130 mm RF. Cannon Design Cost: R+10000000.00%!
+968,modifier_module_dp_light_battery_1_design_cost_factor: R+10000000.00%!
+969,modifier_module_dp_light_battery_2_design_cost_factor: R+10000000.00%!
+970,modifier_module_dp_light_battery_3_design_cost_factor: R+10000000.00%!
+971,modifier_module_dp_light_battery_4_design_cost_factor: R+10000000.00%!
+972,Ship 28 cm Cannon Design Cost: R+10000000.00%!
+973,Ship 30.5 cm Cannon Design Cost: R+10000000.00%!
+974,Ship 38 cm Cannon Design Cost: R+10000000.00%!
+975,Ship 40.6 cm Cannon Design Cost: R+10000000.00%!
+976,Ship 46 cm Cannon Design Cost: R+10000000.00%!
+977,Ship 17 cm Cannon Design Cost: R+10000000.00%!
+978,Ship 19 cm Cannon Design Cost: R+10000000.00%!
+979,Ship 20.3 cm Cannon Design Cost: R+10000000.00%!
+980,Ship 20.3 cm Auto-Loading Cannon Design Cost: R+10000000.00%!
+981,Ship 14.5 cm Cannon Design Cost: R+10000000.00%!
+982,Ship 15 cm Cannon Design Cost: R+10000000.00%!
+983,Ship 15.5 cm Cannon Design Cost: R+10000000.00%!
+984,Ship 15.5 cm Auto-Loading Cannon Design Cost: R+10000000.00%!
+985,modifier_module_dp_ship_medium_1_design_cost_factor: R+10000000.00%!
+986,Ship 75mm RF. Cannon Design Cost: R+10000000.00%!
+987,Ship 120mm RF. Cannon Design Cost: R+10000000.00%!
+988,modifier_module_dp_ship_secondaries_1_design_cost_factor: R+10000000.00%!
+989,modifier_module_dp_ship_secondaries_2_design_cost_factor: R+10000000.00%!
+990,modifier_module_dp_ship_secondaries_3_design_cost_factor: R+10000000.00%!
+991,modifier_module_dp_ship_secondaries_4_design_cost_factor: R+10000000.00%!
+992,Ship .50 cal. MG Design Cost: R+10000000.00%!
+993,Ship 20mm AA Design Cost: R+10000000.00%!
+994,Ship 37mm AA Design Cost: R+10000000.00%!
+995,Ship 40mm Quad AA Design Cost: R+10000000.00%!
+996,Ship Central Rangefinding Design Cost: R+10000000.00%!
+997,Ship Director Fire Design Cost: R+10000000.00%!
+998,Ship Mechanical Rangekeeper Design Cost: R+10000000.00%!
+999,Ship Ballistic Computer Design Cost: R+10000000.00%!
+1000,Ship Decimetric Naval Search Radar Design Cost: R+10000000.00%!
+1001,Ship Improved Decimetric Naval Search Radar Design Cost: R+10000000.00%!
+1002,Ship Centrimetric Gunnery Radar Design Cost: R+10000000.00%!
+1003,Ship Integrated Fire Control Radar Design Cost: R+10000000.00%!
+1004,"Ship 35,000 Shp Engine Design Cost: R+10000000.00%!"
+1005,"Ship 40,000 Shp Engine Design Cost: R+10000000.00%!"
+1006,"Ship 45,000 Shp Engine Design Cost: R+10000000.00%!"
+1007,"Ship 50,000 Shp Engine Design Cost: R+10000000.00%!"
+1008,"Ship 1,000 Shp Engine Design Cost: R+10000000.00%!"
+1009,"Ship 2,000 Shp Engine Design Cost: R+10000000.00%!"
+1010,"Ship 3,000 Shp Engine Design Cost: R+10000000.00%!"
+1011,"Ship 4,000 Shp Engine Design Cost: R+10000000.00%!"
+1012,modifier_module_ship_engine_sub_aip_1_design_cost_factor: R+10000000.00%!
+1013,modifier_module_ship_engine_sub_aip_2_design_cost_factor: R+10000000.00%!
+1014,modifier_module_ship_engine_sub_aip_3_design_cost_factor: R+10000000.00%!
+1015,modifier_module_sub_ship_nuclear_engine_1_design_cost_factor: R+10000000.00%!
+1016,"Ship 60,000 Shp Engine Design Cost: R+10000000.00%!"
+1017,"Ship 70,000 Shp Engine Design Cost: R+10000000.00%!"
+1018,"Ship 80,000 Shp Engine Design Cost: R+10000000.00%!"
+1019,"Ship 90,000 Shp Engine Design Cost: R+10000000.00%!"
+1020,"Ship 30,000 Shp Engine Design Cost: R+10000000.00%!"
+1021,"Ship 90,000 Shp Engine Design Cost: R+10000000.00%!"
+1022,"Ship 150,000 Shp Engine Design Cost: R+10000000.00%!"
+1023,"Ship 210,000 Shp Engine Design Cost: R+10000000.00%!"
+1024,modifier_module_heavy_ship_nuclear_engine_1_design_cost_factor: R+10000000.00%!
+1025,"Ship 50,000 Shp Engine Design Cost: R+10000000.00%!"
+1026,"Ship 120,000 Shp Engine Design Cost: R+10000000.00%!"
+1027,"Ship 150,000 Shp Engine Design Cost: R+10000000.00%!"
+1028,"Ship 210,000 Shp Engine Design Cost: R+10000000.00%!"
+1029,modifier_module_carrier_ship_nuclear_engine_1_design_cost_factor: R+10000000.00%!
+1030,Ship 3x 450mm Torpedo Launcher Design Cost: R+10000000.00%!
+1031,Ship 4x 450mm Torpedo Launcher Design Cost: R+10000000.00%!
+1032,Ship 3x 533mm Torpedo Launcher Design Cost: R+10000000.00%!
+1033,Ship 4x 533mm Torpedo Launcher Design Cost: R+10000000.00%!
+1034,Ship 4x 450mm Torpedo Tubes Design Cost: R+10000000.00%!
+1035,Ship 6x 450mm Torpedo Tubes Design Cost: R+10000000.00%!
+1036,Ship 4x 533mm Torpedo Tubes Design Cost: R+10000000.00%!
+1037,Ship 6x 533mm Torpedo Tubes Design Cost: R+10000000.00%!
+1038,modifier_module_ship_torpedo_sub_nuclear_design_cost_factor: R+10000000.00%!
+1039,Ship Minelaying Rails Design Cost: R+10000000.00%!
+1040,Ship Minelaying Tubes Design Cost: R+10000000.00%!
+1041,Ship Minesweeping Gear Design Cost: R+10000000.00%!
+1042,Ship Depth Charge Rails Design Cost: R+10000000.00%!
+1043,Ship Depth Charge Thrower Design Cost: R+10000000.00%!
+1044,Ship Anti-submarine Mortar Design Cost: R+10000000.00%!
+1045,Ship Advanced Anti-submarine Mortar Design Cost: R+10000000.00%!
+1046,Ship Basic Schnorkel Design Cost: R+10000000.00%!
+1047,Ship Improved Schnorkel Design Cost: R+10000000.00%!
+1048,modifier_module_ship_anechoic_tile_design_cost_factor: R+10000000.00%!
+1049,modifier_module_ship_light_battery_sub_design_cost_factor: R+10000000.00%!
+1050,Ship Floatplane Catapult Design Cost: R+10000000.00%!
+1051,Ship Improved Floatplane Catapult Design Cost: R+10000000.00%!
+1052,modifier_module_ship_seaplane_tender_1_design_cost_factor: R+10000000.00%!
+1053,modifier_module_ship_seaplane_tender_2_design_cost_factor: R+10000000.00%!
+1054,Ship Hangar Space Design Cost: R+10000000.00%!
+1055,modifier_module_big_ship_deck_space_design_cost_factor: R+10000000.00%!
+1056,modifier_module_ship_escort_deck_space_design_cost_factor: R+10000000.00%!
+1057,modifier_module_ship_submarine_deck_space_design_cost_factor: R+10000000.00%!
+1058,modifier_module_sub_missile_launcher_design_cost_factor: R+10000000.00%!
+1059,modifier_module_slbm_launcher_design_cost_factor: R+10000000.00%!
+1060,Ship Extra Fuel Tanks Design Cost: R+10000000.00%!
+1061,Ship Hydrophones Design Cost: R+10000000.00%!
+1062,Ship Active Sonar Design Cost: R+10000000.00%!
+1063,modifier_module_ship_sonar_3_design_cost_factor: R+10000000.00%!
+1064,modifier_module_ship_sonar_4_design_cost_factor: R+10000000.00%!
+1065,Ship 200mm Belt/40mm Deck Design Cost: R+10000000.00%!
+1066,Ship 150mm Belt/25mm Deck Design Cost: R+10000000.00%!
+1067,Ship 350mm Belt/150mm Deck Design Cost: R+10000000.00%!
+1068,Ship 305mm Belt/100mm Deck Design Cost: R+10000000.00%!
+1069,Ship 380mm Belt/155mm Deck Design Cost: R+10000000.00%!
+1070,Ship 330mm Belt/130mm Deck Design Cost: R+10000000.00%!
+1071,Ship 450mm Belt/210mm Deck Design Cost: R+10000000.00%!
+1072,Ship 50mm Belt/40mm Deck Design Cost: R+10000000.00%!
+1073,Ship 100mm Belt/30mm Deck Design Cost: R+10000000.00%!
+1074,Ship 120mm Belt/50mm Deck Design Cost: R+10000000.00%!
+1075,Ship 150mm Belt/60mm Deck Design Cost: R+10000000.00%!
+1076,Ship 90mm Deck Design Cost: R+10000000.00%!
+1077,modifier_module_ship_armor_ice_carrier_deck_1_design_cost_factor: R+10000000.00%!
+1078,modifier_module_ship_armor_ice_carrier_deck_2_design_cost_factor: R+10000000.00%!
+1079,modifier_module_ship_armor_ice_carrier_deck_3_design_cost_factor: R+10000000.00%!
+1080,Tank Gasoline Engine Design Cost: R+10000000.00%!
+1081,Tank Diesel Engine Design Cost: R+10000000.00%!
+1082,Tank Petrol-Electric Engine Design Cost: R+10000000.00%!
+1083,Tank Gas Turbine Design Cost: R+10000000.00%!
+1084,Tank Riveted Armor Design Cost: R+10000000.00%!
+1085,Tank Cast Armor Design Cost: R+10000000.00%!
+1086,Tank Welded Armor Design Cost: R+10000000.00%!
+1087,modifier_module_NOR_tank_rikstanken_armor_design_cost_factor: R+10000000.00%!
+1088,Tank Torsion Bar Design Cost: R+10000000.00%!
+1089,Tank Christie Suspension Design Cost: R+10000000.00%!
+1090,Tank Bogie Suspension Design Cost: R+10000000.00%!
+1091,Tank Interleaved Roadwheels Design Cost: R+10000000.00%!
+1092,modifier_module_tank_wheeled_suspension_design_cost_factor: R+10000000.00%!
+1093,modifier_module_tank_half_track_suspension_design_cost_factor: R+10000000.00%!
+1094,Tank Light One Man Turret Design Cost: R+10000000.00%!
+1095,Tank Light Two Man Turret Design Cost: R+10000000.00%!
+1096,Tank Light Three Man Turret Design Cost: R+10000000.00%!
+1097,Tank Light Fixed Superstructure Design Cost: R+10000000.00%!
+1098,Tank Medium One Man Turret Design Cost: R+10000000.00%!
+1099,Tank Medium Two Man Turret Design Cost: R+10000000.00%!
+1100,Tank Medium Three Man Turret Design Cost: R+10000000.00%!
+1101,Tank Medium Fixed Superstructure Design Cost: R+10000000.00%!
+1102,Tank Heavy Two Man Turret Design Cost: R+10000000.00%!
+1103,Tank Heavy Three Man Turret Design Cost: R+10000000.00%!
+1104,Tank Heavy Fixed Superstructure Design Cost: R+10000000.00%!
+1105,Tank Super Heavy Three Man Turret Design Cost: R+10000000.00%!
+1106,Tank Super Heavy Four Man Turret Design Cost: R+10000000.00%!
+1107,Tank Modern Turret Design Cost: R+10000000.00%!
+1108,Tank Heavy Machine Gun Design Cost: R+10000000.00%!
+1109,modifier_module_flamethrower_design_cost_factor: R+10000000.00%!
+1110,modifier_module_advanced_flamethrower_design_cost_factor: R+10000000.00%!
+1111,Tank Automatic Cannon Design Cost: R+10000000.00%!
+1112,Tank Improved Automatic Cannon Design Cost: R+10000000.00%!
+1113,Tank Basic Anti-Air Gun Design Cost: R+10000000.00%!
+1114,Tank Improved Anti-Air Gun Design Cost: R+10000000.00%!
+1115,Tank Advanced Anti-Air Gun Design Cost: R+10000000.00%!
+1116,Tank Small Cannon Design Cost: R+10000000.00%!
+1117,Tank Improved Small Cannon Design Cost: R+10000000.00%!
+1118,Tank Close Support Gun Design Cost: R+10000000.00%!
+1119,Tank Medium Cannon Design Cost: R+10000000.00%!
+1120,Tank Improved Medium Cannon Design Cost: R+10000000.00%!
+1121,Tank Medium Howitzer Design Cost: R+10000000.00%!
+1122,Tank Improved Medium Howitzer Design Cost: R+10000000.00%!
+1123,modifier_module_tank_rocket_launcher_design_cost_factor: R+10000000.00%!
+1124,modifier_module_tank_rocket_launcher_2_design_cost_factor: R+10000000.00%!
+1125,Tank Basic High-Velocity Cannon Design Cost: R+10000000.00%!
+1126,Tank Improved High-Velocity Cannon Design Cost: R+10000000.00%!
+1127,Tank Advanced High-Velocity Cannon Design Cost: R+10000000.00%!
+1128,Tank Basic Heavy Cannon Design Cost: R+10000000.00%!
+1129,Tank Improved Heavy Cannon Design Cost: R+10000000.00%!
+1130,Tank Improved Heavy Cannon Design Cost: R+10000000.00%!
+1131,Tank Heavy Howitzer Design Cost: R+10000000.00%!
+1132,Tank Super-Heavy Cannon Design Cost: R+10000000.00%!
+1133,modifier_module_NOR_rikstanken_turret_design_cost_factor: R+10000000.00%!
+1134,Tank Basic Radio Design Cost: R+10000000.00%!
+1135,Tank Improved Radio Design Cost: R+10000000.00%!
+1136,Tank Advanced Radio Design Cost: R+10000000.00%!
+1137,Tank Amphibious Drive Design Cost: R+10000000.00%!
+1138,Tank Secondary Turret - HMG Design Cost: R+10000000.00%!
+1139,Tank Secondary Turret - Small Cannon Design Cost: R+10000000.00%!
+1140,Tank Sloped Armor Design Cost: R+10000000.00%!
+1141,Tank Stabilizer Design Cost: R+10000000.00%!
+1142,Tank Smoke Launchers Design Cost: R+10000000.00%!
+1143,Tank Extra Ammunition Storage Design Cost: R+10000000.00%!
+1144,Tank Wet Ammunition Storage Design Cost: R+10000000.00%!
+1145,modifier_module_squeezebore_adaptor_design_cost_factor: R+10000000.00%!
+1146,modifier_module_armor_skirts_design_cost_factor: R+10000000.00%!
+1147,modifier_module_dozer_blade_design_cost_factor: R+10000000.00%!
+1148,modifier_module_auto_loader_design_cost_factor: R+10000000.00%!
+1149,modifier_module_easy_maintenance_design_cost_factor: R+10000000.00%!
+1150,modifier_module_additional_machine_guns_design_cost_factor: R+10000000.00%!
+1151,modifier_module_expanded_fuel_tank_design_cost_factor: R+10000000.00%!
+1152,modifier_module_lc_heavy_naval_guns_design_cost_factor: R+10000000.00%!
+1153,modifier_module_lc_super_heavy_railway_gun_design_cost_factor: R+10000000.00%!
+1154,modifier_module_lc_high_impact_obliterator_cannon_design_cost_factor: R+10000000.00%!
+1155,modifier_module_lc_heavy_anti_air_platform_design_cost_factor: R+10000000.00%!
+1156,modifier_module_lc_medium_naval_guns_design_cost_factor: R+10000000.00%!
+1157,modifier_module_lc_hull_mounted_railway_gun_design_cost_factor: R+10000000.00%!
+1158,modifier_module_lc_super_heavy_howitzer_design_cost_factor: R+10000000.00%!
+1159,modifier_module_lc_heavy_high_velocity_cannons_design_cost_factor: R+10000000.00%!
+1160,modifier_module_lc_heavy_anti_air_battery_design_cost_factor: R+10000000.00%!
+1161,modifier_module_lc_medium_cannon_turret_design_cost_factor: R+10000000.00%!
+1162,modifier_module_lc_assault_gun_design_cost_factor: R+10000000.00%!
+1163,modifier_module_lc_high_velocity_cannon_turret_design_cost_factor: R+10000000.00%!
+1164,modifier_module_lc_light_anti_air_battery_design_cost_factor: R+10000000.00%!
+1165,modifier_module_lc_flamethrower_turret_design_cost_factor: R+10000000.00%!
+1166,modifier_module_lc_rocket_launcher_design_cost_factor: R+10000000.00%!
+1167,modifier_module_lc_radio_1_design_cost_factor: R+10000000.00%!
+1168,modifier_module_lc_radio_2_design_cost_factor: R+10000000.00%!
+1169,modifier_module_lc_radio_3_design_cost_factor: R+10000000.00%!
+1170,modifier_module_lc_command_center_design_cost_factor: R+10000000.00%!
+1171,modifier_module_lc_aircraft_catapult_design_cost_factor: R+10000000.00%!
+1172,modifier_module_lc_helipad_design_cost_factor: R+10000000.00%!
+1173,modifier_module_lc_armored_skirts_design_cost_factor: R+10000000.00%!
+1174,modifier_module_lc_smoke_generators_design_cost_factor: R+10000000.00%!
+1175,modifier_module_lc_obstacle_clearance_gear_design_cost_factor: R+10000000.00%!
+1176,modifier_module_lc_radar_design_cost_factor: R+10000000.00%!
+1177,modifier_module_lc_internal_fuel_tanks_design_cost_factor: R+10000000.00%!
+1178,modifier_module_lc_internal_ammunition_compartments_design_cost_factor: R+10000000.00%!
+1179,modifier_module_lc_wet_ammunition_storage_design_cost_factor: R+10000000.00%!
+1180,modifier_module_lc_bunker_emplacement_design_cost_factor: R+10000000.00%!
+1181,modifier_module_lc_stabilizers_design_cost_factor: R+10000000.00%!
+1182,amphibious_mechanized_equipment_design_cost_factor: R+10000000%!
+1183,anti_air_equipment_design_cost_factor: R+10000000%!
+1184,anti_tank_equipment_design_cost_factor: R+10000000%!
+1185,armored_car_equipment_design_cost_factor: R+10000000%!
+1186,artillery_equipment_design_cost_factor: R+10000000%!
+1187,rocket_artillery_equipment_design_cost_factor: R+10000000%!
+1188,motorized_rocket_equipment_design_cost_factor: R+10000000%!
+1189,super_heavy_artillery_equipment_design_cost_factor: R+10000000%!
+1190,self_propelled_super_heavy_artillery_equipment_design_cost_factor: R+10000000%!
+1191,ballistic_missile_equipment_design_cost_factor: R+10000000%!
+1192,modifier_production_cost_max_convoy: Y100000!
+1193,convoy_design_cost_factor: R+10000000%!
+1194,explosive_ammo_equipment_design_cost_factor: R+10000000%!
+1195,modifier_production_cost_max_floating_harbor_equipment: Y100000!
+1196,floating_harbor_equipment_design_cost_factor: R+10000000%!
+1197,guided_missile_equipment_design_cost_factor: R+10000000%!
+1198,helicopter_equipment_design_cost_factor: R+10000000%!
+1199,infantry_equipment_design_cost_factor: R+10000000%!
+1200,strat_bomber_intercontinental_equipment_design_cost_factor: R+10000000%!
+1201,mechanized_equipment_design_cost_factor: R+10000000%!
+1202,mothership_equipment_design_cost_factor: R+10000000%!
+1203,motorized_equipment_design_cost_factor: R+10000000%!
+1204,motorbike_equipment_design_cost_factor: R+10000000%!
+1205,nuclear_missile_equipment_design_cost_factor: R+10000000%!
+1206,small_plane_airframe_design_cost_factor: R+10000000%!
+1207,cv_small_plane_airframe_design_cost_factor: R+10000000%!
+1208,Medium Airframe Design Cost: R+10000000%!
+1209,Large Plane Design Cost: R+10000000%!
+1210,transport_plane_equipment_design_cost_factor: R+10000000%!
+1211,railway_gun_equipment_design_cost_factor: R+10000000%!
+1212,modifier_production_cost_max_repair_ship_hull: Y100000!
+1213,repair_ship_hull_design_cost_factor: R+10000000%!
+1214,Repair Ships - Maximum Repair Effect : G+10000000%!
+1215,Repair Ships - Repair Value : G+10000000%!
+1216,sam_missile_equipment_design_cost_factor: R+10000000%!
+1217,Carrier Max Cost: Y100000!
+1218,Carrier Design Cost: R+10000000%!
+1219,Cruiser Max Cost: Y100000!
+1220,Cruiser Design Cost: R+10000000%!
+1221,Heavy Ship Max Cost: Y100000!
+1222,Heavy Ship Design Cost: R+10000000%!
+1223,modifier_production_cost_max_ship_hull_light: Y100000!
+1224,Light Ship Design Cost: R+10000000%!
+1225,modifier_production_cost_max_ship_hull_submarine: Y100000!
+1226,Submarine Design Cost: R+10000000%!
+1227,armored_support_vehicle_design_cost_factor: R+10000000%!
+1228,super_heavy_railway_gun_equipment_design_cost_factor: R+10000000%!
+1229,support_equipment_design_cost_factor: R+10000000%!
+1230,modifier_production_cost_max_support_ship_hull: Y100000!
+1231,support_ship_hull_design_cost_factor: R+10000000%!
+1232,Support Ships - Maximum Support Effect : G+10000000%!
+1233,Support Ships - Support Value : G+10000000%!
+1234,light_tank_chassis_design_cost_factor: R+10000000%!
+1235,medium_tank_chassis_design_cost_factor: R+10000000%!
+1236,heavy_tank_chassis_design_cost_factor: R+10000000%!
+1237,modern_tank_chassis_design_cost_factor: R+10000000%!
+1238,super_heavy_tank_chassis_design_cost_factor: R+10000000%!
+1239,amphibious_tank_chassis_design_cost_factor: R+10000000%!
+1240,land_cruiser_chassis_design_cost_factor: R+10000000%!
+1241,train_equipment_design_cost_factor: R+10000000%!
+1242,Small CAS Airframe Design Cost: R+10000000%!
+1243,small_plane_cas_airframe_0_design_cost_factor: R+10000000%!
+1244,small_plane_cas_airframe_1_design_cost_factor: R+10000000%!
+1245,small_plane_cas_airframe_2_design_cost_factor: R+10000000%!
+1246,small_plane_cas_airframe_3_design_cost_factor: R+10000000%!
+1247,small_plane_cas_airframe_4_design_cost_factor: R+10000000%!
+1248,small_plane_cas_airframe_5_design_cost_factor: R+10000000%!
+1249,Small CAS Carrier Airframe Design Cost: R+10000000%!
+1250,cv_small_plane_cas_airframe_0_design_cost_factor: R+10000000%!
+1251,cv_small_plane_cas_airframe_1_design_cost_factor: R+10000000%!
+1252,cv_small_plane_cas_airframe_2_design_cost_factor: R+10000000%!
+1253,cv_small_plane_cas_airframe_3_design_cost_factor: R+10000000%!
+1254,cv_small_plane_cas_airframe_4_design_cost_factor: R+10000000%!
+1255,small_plane_naval_bomber_airframe_design_cost_factor: R+10000000%!
+1256,small_plane_naval_bomber_airframe_0_design_cost_factor: R+10000000%!
+1257,small_plane_naval_bomber_airframe_1_design_cost_factor: R+10000000%!
+1258,small_plane_naval_bomber_airframe_2_design_cost_factor: R+10000000%!
+1259,small_plane_naval_bomber_airframe_3_design_cost_factor: R+10000000%!
+1260,small_plane_naval_bomber_airframe_4_design_cost_factor: R+10000000%!
+1261,small_plane_naval_bomber_airframe_5_design_cost_factor: R+10000000%!
+1262,cv_small_plane_naval_bomber_airframe_design_cost_factor: R+10000000%!
+1263,cv_small_plane_naval_bomber_airframe_0_design_cost_factor: R+10000000%!
+1264,cv_small_plane_naval_bomber_airframe_1_design_cost_factor: R+10000000%!
+1265,cv_small_plane_naval_bomber_airframe_2_design_cost_factor: R+10000000%!
+1266,cv_small_plane_naval_bomber_airframe_3_design_cost_factor: R+10000000%!
+1267,cv_small_plane_naval_bomber_airframe_4_design_cost_factor: R+10000000%!
+1268,small_plane_suicide_airframe_design_cost_factor: R+10000000%!
+1269,small_plane_suicide_airframe_0_design_cost_factor: R+10000000%!
+1270,small_plane_suicide_airframe_1_design_cost_factor: R+10000000%!
+1271,small_plane_suicide_airframe_2_design_cost_factor: R+10000000%!
+1272,small_plane_suicide_airframe_3_design_cost_factor: R+10000000%!
+1273,small_plane_suicide_airframe_4_design_cost_factor: R+10000000%!
+1274,small_plane_suicide_airframe_5_design_cost_factor: R+10000000%!
+1275,cv_small_plane_suicide_airframe_design_cost_factor: R+10000000%!
+1276,cv_small_plane_suicide_airframe_0_design_cost_factor: R+10000000%!
+1277,cv_small_plane_suicide_airframe_1_design_cost_factor: R+10000000%!
+1278,cv_small_plane_suicide_airframe_2_design_cost_factor: R+10000000%!
+1279,cv_small_plane_suicide_airframe_3_design_cost_factor: R+10000000%!
+1280,cv_small_plane_suicide_airframe_4_design_cost_factor: R+10000000%!
+1281,medium_plane_fighter_airframe_design_cost_factor: R+10000000%!
+1282,medium_plane_fighter_airframe_0_design_cost_factor: R+10000000%!
+1283,medium_plane_fighter_airframe_1_design_cost_factor: R+10000000%!
+1284,medium_plane_fighter_airframe_2_design_cost_factor: R+10000000%!
+1285,medium_plane_fighter_airframe_3_design_cost_factor: R+10000000%!
+1286,medium_plane_fighter_airframe_4_design_cost_factor: R+10000000%!
+1287,medium_plane_scout_plane_airframe_design_cost_factor: R+10000000%!
+1288,medium_plane_scout_plane_airframe_0_design_cost_factor: R+10000000%!
+1289,medium_plane_scout_plane_airframe_1_design_cost_factor: R+10000000%!
+1290,medium_plane_scout_plane_airframe_2_design_cost_factor: R+10000000%!
+1291,medium_plane_scout_plane_airframe_3_design_cost_factor: R+10000000%!
+1292,medium_plane_scout_plane_airframe_4_design_cost_factor: R+10000000%!
+1293,large_plane_maritime_patrol_plane_airframe_design_cost_factor: R+10000000%!
+1294,large_plane_maritime_patrol_plane_airframe_0_design_cost_factor: R+10000000%!
+1295,large_plane_maritime_patrol_plane_airframe_1_design_cost_factor: R+10000000%!
+1296,large_plane_maritime_patrol_plane_airframe_2_design_cost_factor: R+10000000%!
+1297,large_plane_maritime_patrol_plane_airframe_3_design_cost_factor: R+10000000%!
+1298,large_plane_maritime_patrol_plane_airframe_4_design_cost_factor: R+10000000%!
+1299,jet_fighter_equipment_design_cost_factor: R+10000000%!
+1300,rocket_interceptor_equipment_design_cost_factor: R+10000000%!
+1301,Jet Tactical Bomber Design Cost: R+10000000%!
+1302,Jet Strategic Bomber Design Cost: R+10000000%!
+1303,light_tank_aa_chassis_design_cost_factor: R+10000000%!
+1304,light_tank_aa_chassis_0_design_cost_factor: R+10000000%!
+1305,light_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1306,light_tank_aa_chassis_2_design_cost_factor: R+10000000%!
+1307,light_tank_aa_chassis_3_design_cost_factor: R+10000000%!
+1308,light_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1309,light_tank_artillery_chassis_0_design_cost_factor: R+10000000%!
+1310,nance: naval_dominance_texticonY0!
+1311,light_tank_artillery_chassis_2_design_cost_factor: R+10000000%!
+1312,light_tank_artillery_chassis_3_design_cost_factor: R+10000000%!
+1313,light_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1314,light_tank_destroyer_chassis_0_design_cost_factor: R+10000000%!
+1315,light_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1316,light_tank_destroyer_chassis_2_design_cost_factor: R+10000000%!
+1317,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1318,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1319,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1320,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1321,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1322,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1323,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1324,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1325,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1326,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1327,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1328,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1329,rganizations for! YTanks!
+1330,medium_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1331,medium_tank_aa_chassis_2_design_cost_factor: R+10000000%!
+1332,medium_tank_aa_chassis_3_design_cost_factor: R+10000000%!
+1333,medium_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1334,medium_tank_artillery_chassis_0_design_cost_factor: R+10000000%!
+1335,medium_tank_artillery_chassis_1_design_cost_factor: R+10000000%!
+1336,medium_tank_artillery_chassis_2_design_cost_factor: R+10000000%!
+1337,medium_tank_artillery_chassis_3_design_cost_factor: R+10000000%!
+1338,medium_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1339,medium_tank_destroyer_chassis_0_design_cost_factor: R+10000000%!
+1340,medium_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1341,medium_tank_destroyer_chassis_2_design_cost_factor: R+10000000%!
+1342,medium_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1343,medium_tank_amphibious_chassis_design_cost_factor: R+10000000%!
+1344,medium_tank_amphibious_chassis_0_design_cost_factor: R+10000000%!
+1345,medium_tank_amphibious_chassis_1_design_cost_factor: R+10000000%!
+1346,medium_tank_amphibious_chassis_2_design_cost_factor: R+10000000%!
+1347,medium_tank_amphibious_chassis_3_design_cost_factor: R+10000000%!
+1348,medium_tank_flame_chassis_design_cost_factor: R+10000000%!
+1349,medium_tank_flame_chassis_0_design_cost_factor: R+10000000%!
+1350,medium_tank_flame_chassis_1_design_cost_factor: R+10000000%!
+1351,medium_tank_flame_chassis_2_design_cost_factor: R+10000000%!
+1352,medium_tank_flame_chassis_3_design_cost_factor: R+10000000%!
+1353,heavy_tank_aa_chassis_design_cost_factor: R+10000000%!
+1354,heavy_tank_aa_chassis_0_design_cost_factor: R+10000000%!
+1355,heavy_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1356,heavy_tank_aa_chassis_2_design_cost_factor: R+10000000%!
+1357,heavy_tank_aa_chassis_3_design_cost_factor: R+10000000%!
+1358,heavy_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1359,heavy_tank_artillery_chassis_0_design_cost_factor: R+10000000%!
+1360,heavy_tank_artillery_chassis_1_design_cost_factor: R+10000000%!
+1361,heavy_tank_artillery_chassis_2_design_cost_factor: R+10000000%!
+1362,heavy_tank_artillery_chassis_3_design_cost_factor: R+10000000%!
+1363,heavy_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1364,heavy_tank_destroyer_chassis_0_design_cost_factor: R+10000000%!
+1365,heavy_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1366,heavy_tank_destroyer_chassis_2_design_cost_factor: R+10000000%!
+1367,heavy_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1368,heavy_tank_amphibious_chassis_design_cost_factor: R+10000000%!
+1369,heavy_tank_amphibious_chassis_0_design_cost_factor: R+10000000%!
+1370,heavy_tank_amphibious_chassis_1_design_cost_factor: R+10000000%!
+1371,heavy_tank_amphibious_chassis_2_design_cost_factor: R+10000000%!
+1372,heavy_tank_amphibious_chassis_3_design_cost_factor: R+10000000%!
+1373,heavy_tank_flame_chassis_design_cost_factor: R+10000000%!
+1374,heavy_tank_flame_chassis_0_design_cost_factor: R+10000000%!
+1375,heavy_tank_flame_chassis_1_design_cost_factor: R+10000000%!
+1376,heavy_tank_flame_chassis_2_design_cost_factor: R+10000000%!
+1377,heavy_tank_flame_chassis_3_design_cost_factor: R+10000000%!
+1378,super_heavy_tank_aa_chassis_design_cost_factor: R+10000000%!
+1379,super_heavy_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1380,super_heavy_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1381,super_heavy_tank_artillery_chassis_1_design_cost_factor: R+10000000%!
+1382,super_heavy_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1383,super_heavy_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1384,modern_tank_aa_chassis_design_cost_factor: R+10000000%!
+1385,modern_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1386,modern_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1387,modern_tank_artillery_chassis_1_design_cost_factor: R+10000000%!
+1388,modern_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1389,modern_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1390,modifier_experience_gain_fighter_training_factor: G+10000000%!
+1391,modifier_experience_gain_fighter_mission_factor: G+10000000%!
+1392,modifier_experience_gain_fighter_combat_factor: G+10000000%!
+1393,modifier_unit_fighter_design_cost_factor: R+10000000.00%!
+1394,modifier_experience_gain_cv_fighter_training_factor: G+10000000%!
+1395,modifier_experience_gain_cv_fighter_mission_factor: G+10000000%!
+1396,modifier_experience_gain_cv_fighter_combat_factor: G+10000000%!
+1397,modifier_unit_cv_fighter_design_cost_factor: R+10000000.00%!
+1398,modifier_experience_gain_cas_training_factor: G+10000000%!
+1399,modifier_experience_gain_cas_mission_factor: G+10000000%!
+1400,modifier_experience_gain_cas_combat_factor: G+10000000%!
+1401,modifier_unit_cas_design_cost_factor: R+10000000.00%!
+1402,modifier_experience_gain_cv_cas_training_factor: G+10000000%!
+1403,modifier_experience_gain_cv_cas_mission_factor: G+10000000%!
+1404,modifier_experience_gain_cv_cas_combat_factor: G+10000000%!
+1405,modifier_unit_cv_cas_design_cost_factor: R+10000000.00%!
+1406,modifier_experience_gain_nav_bomber_training_factor: G+10000000%!
+1407,modifier_experience_gain_nav_bomber_mission_factor: G+10000000%!
+1408,modifier_experience_gain_nav_bomber_combat_factor: G+10000000%!
+1409,modifier_unit_nav_bomber_design_cost_factor: R+10000000.00%!
+1410,modifier_experience_gain_cv_nav_bomber_training_factor: G+10000000%!
+1411,modifier_experience_gain_cv_nav_bomber_mission_factor: G+10000000%!
+1412,modifier_experience_gain_cv_nav_bomber_combat_factor: G+10000000%!
+1413,modifier_unit_cv_nav_bomber_design_cost_factor: R+10000000.00%!
+1414,modifier_experience_gain_suicide_craft_training_factor: G+10000000%!
+1415,modifier_experience_gain_suicide_craft_mission_factor: G+10000000%!
+1416,modifier_experience_gain_suicide_craft_combat_factor: G+10000000%!
+1417,Yokosuka MXY7 Ohka Unit Design Cost: R+10000000.00%!
+1418,modifier_experience_gain_cv_suicide_craft_training_factor: G+10000000%!
+1419,modifier_experience_gain_cv_suicide_craft_mission_factor: G+10000000%!
+1420,modifier_experience_gain_cv_suicide_craft_combat_factor: G+10000000%!
+1421,modifier_unit_cv_suicide_craft_design_cost_factor: R+10000000.00%!
+1422,modifier_experience_gain_tac_bomber_training_factor: G+10000000%!
+1423,modifier_experience_gain_tac_bomber_mission_factor: G+10000000%!
+1424,modifier_experience_gain_tac_bomber_combat_factor: G+10000000%!
+1425,modifier_unit_tac_bomber_design_cost_factor: R+10000000.00%!
+1426,modifier_experience_gain_heavy_fighter_training_factor: G+10000000%!
+1427,modifier_experience_gain_heavy_fighter_mission_factor: G+10000000%!
+1428,modifier_experience_gain_heavy_fighter_combat_factor: G+10000000%!
+1429,modifier_unit_heavy_fighter_design_cost_factor: R+10000000.00%!
+1430,modifier_experience_gain_scout_plane_training_factor: G+10000000%!
+1431,modifier_experience_gain_scout_plane_mission_factor: G+10000000%!
+1432,modifier_experience_gain_scout_plane_combat_factor: G+10000000%!
+1433,modifier_unit_scout_plane_design_cost_factor: R+10000000.00%!
+1434,modifier_experience_gain_strat_bomber_training_factor: G+10000000%!
+1435,modifier_experience_gain_strat_bomber_mission_factor: G+10000000%!
+1436,modifier_experience_gain_strat_bomber_combat_factor: G+10000000%!
+1437,modifier_unit_strat_bomber_design_cost_factor: R+10000000.00%!
+1438,modifier_experience_gain_maritime_patrol_plane_training_factor: G+10000000%!
+1439,modifier_experience_gain_maritime_patrol_plane_mission_factor: G+10000000%!
+1440,modifier_experience_gain_maritime_patrol_plane_combat_factor: G+10000000%!
+1441,modifier_unit_maritime_patrol_plane_design_cost_factor: R+10000000.00%!
+1442,modifier_experience_gain_jet_fighter_training_factor: G+10000000%!
+1443,modifier_experience_gain_jet_fighter_mission_factor: G+10000000%!
+1444,modifier_experience_gain_jet_fighter_combat_factor: G+10000000%!
+1445,modifier_unit_jet_fighter_design_cost_factor: R+10000000.00%!
+1446,modifier_experience_gain_jet_tac_bomber_training_factor: G+10000000%!
+1447,modifier_experience_gain_jet_tac_bomber_mission_factor: G+10000000%!
+1448,modifier_experience_gain_jet_tac_bomber_combat_factor: G+10000000%!
+1449,modifier_unit_jet_tac_bomber_design_cost_factor: R+10000000.00%!
+1450,modifier_experience_gain_jet_strat_bomber_training_factor: G+10000000%!
+1451,modifier_experience_gain_jet_strat_bomber_mission_factor: G+10000000%!
+1452,modifier_experience_gain_jet_strat_bomber_combat_factor: G+10000000%!
+1453,modifier_unit_jet_strat_bomber_design_cost_factor: R+10000000.00%!
+1454,modifier_experience_gain_rocket_interceptor_training_factor: G+10000000%!
+1455,modifier_experience_gain_rocket_interceptor_mission_factor: G+10000000%!
+1456,modifier_experience_gain_rocket_interceptor_combat_factor: G+10000000%!
+1457,Rocket Interceptor Unit Design Cost: R+10000000.00%!
+1458,modifier_experience_gain_transport_plane_training_factor: G+10000000%!
+1459,modifier_experience_gain_transport_plane_mission_factor: G+10000000%!
+1460,modifier_experience_gain_transport_plane_combat_factor: G+10000000%!
+1461,Transport Unit Design Cost: R+10000000.00%!
+1462,modifier_experience_gain_guided_missile_training_factor: G+10000000%!
+1463,modifier_experience_gain_guided_missile_mission_factor: G+10000000%!
+1464,modifier_experience_gain_guided_missile_combat_factor: G+10000000%!
+1465,Rocket Unit Design Cost: R+10000000.00%!
+1466,modifier_experience_gain_explosive_ammo_training_factor: G+10000000%!
+1467,modifier_experience_gain_explosive_ammo_mission_factor: G+10000000%!
+1468,modifier_experience_gain_explosive_ammo_combat_factor: G+10000000%!
+1469,modifier_unit_explosive_ammo_design_cost_factor: R+10000000.00%!
+1470,modifier_experience_gain_ballistic_missile_training_factor: G+10000000%!
+1471,modifier_experience_gain_ballistic_missile_mission_factor: G+10000000%!
+1472,modifier_experience_gain_ballistic_missile_combat_factor: G+10000000%!
+1473,modifier_unit_ballistic_missile_design_cost_factor: R+10000000.00%!
+1474,modifier_experience_gain_nuclear_missile_training_factor: G+10000000%!
+1475,modifier_experience_gain_nuclear_missile_mission_factor: G+10000000%!
+1476,modifier_experience_gain_nuclear_missile_combat_factor: G+10000000%!
+1477,modifier_unit_nuclear_missile_design_cost_factor: R+10000000.00%!
+1478,modifier_experience_gain_sam_missile_training_factor: G+10000000%!
+1479,modifier_experience_gain_sam_missile_mission_factor: G+10000000%!
+1480,modifier_experience_gain_sam_missile_combat_factor: G+10000000%!
+1481,modifier_unit_sam_missile_design_cost_factor: R+10000000.00%!
+1482,modifier_experience_gain_mothership_training_factor: G+10000000%!
+1483,modifier_experience_gain_mothership_mission_factor: G+10000000%!
+1484,modifier_experience_gain_mothership_combat_factor: G+10000000%!
+1485,modifier_unit_mothership_design_cost_factor: R+10000000.00%!
+1486,modifier_experience_gain_strat_bomber_intercontinental_training_factor: G+10000000%!
+1487,modifier_experience_gain_strat_bomber_intercontinental_mission_factor: G+10000000%!
+1488,modifier_experience_gain_strat_bomber_intercontinental_combat_factor: G+10000000%!
+1489,modifier_unit_strat_bomber_intercontinental_design_cost_factor: R+10000000.00%!
+1490,modifier_experience_gain_amphibious_armor_training_factor: G+10000000%!
+1491,modifier_experience_gain_amphibious_armor_mission_factor: G+10000000%!
+1492,modifier_experience_gain_amphibious_armor_combat_factor: G+10000000%!
+1493,Amphibious Tank Battalion Unit Design Cost: R+10000000.00%!
+1494,modifier_experience_gain_amphibious_light_armor_training_factor: G+10000000%!
+1495,modifier_experience_gain_amphibious_light_armor_mission_factor: G+10000000%!
+1496,modifier_experience_gain_amphibious_light_armor_combat_factor: G+10000000%!
+1497,modifier_unit_amphibious_light_armor_design_cost_factor: R+10000000.00%!
+1498,modifier_experience_gain_amphibious_medium_armor_training_factor: G+10000000%!
+1499,modifier_experience_gain_amphibious_medium_armor_mission_factor: G+10000000%!
+1500,modifier_experience_gain_amphibious_medium_armor_combat_factor: G+10000000%!
