@@ -1,0 +1,2434 @@
+id,name
+1200,strat_bomber_intercontinental_equipment_design_cost_factor: R+10000000%!
+1201,mechanized_equipment_design_cost_factor: R+10000000%!
+1202,mothership_equipment_design_cost_factor: R+10000000%!
+1203,motorized_equipment_design_cost_factor: R+10000000%!
+1204,motorbike_equipment_design_cost_factor: R+10000000%!
+1205,nuclear_missile_equipment_design_cost_factor: R+10000000%!
+1206,small_plane_airframe_design_cost_factor: R+10000000%!
+1207,cv_small_plane_airframe_design_cost_factor: R+10000000%!
+1208,Medium Airframe Design Cost: R+10000000%!
+1209,Large Plane Design Cost: R+10000000%!
+1210,transport_plane_equipment_design_cost_factor: R+10000000%!
+1211,railway_gun_equipment_design_cost_factor: R+10000000%!
+1212,modifier_production_cost_max_repair_ship_hull: Y100000!
+1213,repair_ship_hull_design_cost_factor: R+10000000%!
+1214,Repair Ships - Maximum Repair Effect : G+10000000%!
+1215,Repair Ships - Repair Value : G+10000000%!
+1216,sam_missile_equipment_design_cost_factor: R+10000000%!
+1217,Carrier Max Cost: Y100000!
+1218,Carrier Design Cost: R+10000000%!
+1219,Cruiser Max Cost: Y100000!
+1220,Cruiser Design Cost: R+10000000%!
+1221,Heavy Ship Max Cost: Y100000!
+1222,Heavy Ship Design Cost: R+10000000%!
+1223,modifier_production_cost_max_ship_hull_light: Y100000!
+1224,Light Ship Design Cost: R+10000000%!
+1225,modifier_production_cost_max_ship_hull_submarine: Y100000!
+1226,Submarine Design Cost: R+10000000%!
+1227,armored_support_vehicle_design_cost_factor: R+10000000%!
+1228,super_heavy_railway_gun_equipment_design_cost_factor: R+10000000%!
+1229,support_equipment_design_cost_factor: R+10000000%!
+1230,modifier_production_cost_max_support_ship_hull: Y100000!
+1231,support_ship_hull_design_cost_factor: R+10000000%!
+1232,Support Ships - Maximum Support Effect : G+10000000%!
+1233,Support Ships - Support Value : G+10000000%!
+1234,light_tank_chassis_design_cost_factor: R+10000000%!
+1235,medium_tank_chassis_design_cost_factor: R+10000000%!
+1236,heavy_tank_chassis_design_cost_factor: R+10000000%!
+1237,modern_tank_chassis_design_cost_factor: R+10000000%!
+1238,super_heavy_tank_chassis_design_cost_factor: R+10000000%!
+1239,amphibious_tank_chassis_design_cost_factor: R+10000000%!
+1240,land_cruiser_chassis_design_cost_factor: R+10000000%!
+1241,train_equipment_design_cost_factor: R+10000000%!
+1242,Small CAS Airframe Design Cost: R+10000000%!
+1243,small_plane_cas_airframe_0_design_cost_factor: R+10000000%!
+1244,small_plane_cas_airframe_1_design_cost_factor: R+10000000%!
+1245,small_plane_cas_airframe_2_design_cost_factor: R+10000000%!
+1246,small_plane_cas_airframe_3_design_cost_factor: R+10000000%!
+1247,small_plane_cas_airframe_4_design_cost_factor: R+10000000%!
+1248,small_plane_cas_airframe_5_design_cost_factor: R+10000000%!
+1249,Small CAS Carrier Airframe Design Cost: R+10000000%!
+1250,cv_small_plane_cas_airframe_0_design_cost_factor: R+10000000%!
+1251,cv_small_plane_cas_airframe_1_design_cost_factor: R+10000000%!
+1252,cv_small_plane_cas_airframe_2_design_cost_factor: R+10000000%!
+1253,cv_small_plane_cas_airframe_3_design_cost_factor: R+10000000%!
+1254,cv_small_plane_cas_airframe_4_design_cost_factor: R+10000000%!
+1255,small_plane_naval_bomber_airframe_design_cost_factor: R+10000000%!
+1256,small_plane_naval_bomber_airframe_0_design_cost_factor: R+10000000%!
+1257,small_plane_naval_bomber_airframe_1_design_cost_factor: R+10000000%!
+1258,small_plane_naval_bomber_airframe_2_design_cost_factor: R+10000000%!
+1259,small_plane_naval_bomber_airframe_3_design_cost_factor: R+10000000%!
+1260,small_plane_naval_bomber_airframe_4_design_cost_factor: R+10000000%!
+1261,small_plane_naval_bomber_airframe_5_design_cost_factor: R+10000000%!
+1262,cv_small_plane_naval_bomber_airframe_design_cost_factor: R+10000000%!
+1263,cv_small_plane_naval_bomber_airframe_0_design_cost_factor: R+10000000%!
+1264,cv_small_plane_naval_bomber_airframe_1_design_cost_factor: R+10000000%!
+1265,cv_small_plane_naval_bomber_airframe_2_design_cost_factor: R+10000000%!
+1266,cv_small_plane_naval_bomber_airframe_3_design_cost_factor: R+10000000%!
+1267,cv_small_plane_naval_bomber_airframe_4_design_cost_factor: R+10000000%!
+1268,small_plane_suicide_airframe_design_cost_factor: R+10000000%!
+1269,small_plane_suicide_airframe_0_design_cost_factor: R+10000000%!
+1270,small_plane_suicide_airframe_1_design_cost_factor: R+10000000%!
+1271,small_plane_suicide_airframe_2_design_cost_factor: R+10000000%!
+1272,small_plane_suicide_airframe_3_design_cost_factor: R+10000000%!
+1273,small_plane_suicide_airframe_4_design_cost_factor: R+10000000%!
+1274,small_plane_suicide_airframe_5_design_cost_factor: R+10000000%!
+1275,cv_small_plane_suicide_airframe_design_cost_factor: R+10000000%!
+1276,cv_small_plane_suicide_airframe_0_design_cost_factor: R+10000000%!
+1277,cv_small_plane_suicide_airframe_1_design_cost_factor: R+10000000%!
+1278,cv_small_plane_suicide_airframe_2_design_cost_factor: R+10000000%!
+1279,cv_small_plane_suicide_airframe_3_design_cost_factor: R+10000000%!
+1280,cv_small_plane_suicide_airframe_4_design_cost_factor: R+10000000%!
+1281,medium_plane_fighter_airframe_design_cost_factor: R+10000000%!
+1282,medium_plane_fighter_airframe_0_design_cost_factor: R+10000000%!
+1283,medium_plane_fighter_airframe_1_design_cost_factor: R+10000000%!
+1284,medium_plane_fighter_airframe_2_design_cost_factor: R+10000000%!
+1285,medium_plane_fighter_airframe_3_design_cost_factor: R+10000000%!
+1286,medium_plane_fighter_airframe_4_design_cost_factor: R+10000000%!
+1287,medium_plane_scout_plane_airframe_design_cost_factor: R+10000000%!
+1288,medium_plane_scout_plane_airframe_0_design_cost_factor: R+10000000%!
+1289,medium_plane_scout_plane_airframe_1_design_cost_factor: R+10000000%!
+1290,medium_plane_scout_plane_airframe_2_design_cost_factor: R+10000000%!
+1291,medium_plane_scout_plane_airframe_3_design_cost_factor: R+10000000%!
+1292,medium_plane_scout_plane_airframe_4_design_cost_factor: R+10000000%!
+1293,large_plane_maritime_patrol_plane_airframe_design_cost_factor: R+10000000%!
+1294,large_plane_maritime_patrol_plane_airframe_0_design_cost_factor: R+10000000%!
+1295,large_plane_maritime_patrol_plane_airframe_1_design_cost_factor: R+10000000%!
+1296,large_plane_maritime_patrol_plane_airframe_2_design_cost_factor: R+10000000%!
+1297,large_plane_maritime_patrol_plane_airframe_3_design_cost_factor: R+10000000%!
+1298,large_plane_maritime_patrol_plane_airframe_4_design_cost_factor: R+10000000%!
+1299,jet_fighter_equipment_design_cost_factor: R+10000000%!
+1300,rocket_interceptor_equipment_design_cost_factor: R+10000000%!
+1301,Jet Tactical Bomber Design Cost: R+10000000%!
+1302,Jet Strategic Bomber Design Cost: R+10000000%!
+1303,light_tank_aa_chassis_design_cost_factor: R+10000000%!
+1304,light_tank_aa_chassis_0_design_cost_factor: R+10000000%!
+1305,light_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1306,light_tank_aa_chassis_2_design_cost_factor: R+10000000%!
+1307,light_tank_aa_chassis_3_design_cost_factor: R+10000000%!
+1308,light_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1309,light_tank_artillery_chassis_0_design_cost_factor: R+10000000%!
+1310,light_tank_artillery_chassis_1_design_cost_factor: R+10000000%!
+1311,light_tank_artillery_chassis_2_design_cost_factor: R+10000000%!
+1312,light_tank_artillery_chassis_3_design_cost_factor: R+10000000%!
+1313,light_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1314,light_tank_destroyer_chassis_0_design_cost_factor: R+10000000%!
+1315,light_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1316,light_tank_destroyer_chassis_2_design_cost_factor: R+10000000%!
+1317,light_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1318,light_tank_amphibious_chassis_design_cost_factor: R+10000000%!
+1319,light_tank_amphibious_chassis_0_design_cost_factor: R+10000000%!
+1320,light_tank_amphibious_chassis_1_design_cost_factor: R+10000000%!
+1321,light_tank_amphibious_chassis_2_design_cost_factor: R+10000000%!
+1322,light_tank_amphibious_chassis_3_design_cost_factor: R+10000000%!
+1323,light_tank_flame_chassis_design_cost_factor: R+10000000%!
+1324,light_tank_flame_chassis_0_design_cost_factor: R+10000000%!
+1325,light_tank_flame_chassis_1_design_cost_factor: R+10000000%!
+1326,light_tank_flame_chassis_2_design_cost_factor: R+10000000%!
+1327,light_tank_flame_chassis_3_design_cost_factor: R+10000000%!
+1328,medium_tank_aa_chassis_design_cost_factor: R+10000000%!
+1329,medium_tank_aa_chassis_0_design_cost_factor: R+10000000%!
+1330,medium_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1331,medium_tank_aa_chassis_2_design_cost_factor: R+10000000%!
+1332,medium_tank_aa_chassis_3_design_cost_factor: R+10000000%!
+1333,medium_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1334,medium_tank_artillery_chassis_0_design_cost_factor: R+10000000%!
+1335,medium_tank_artillery_chassis_1_design_cost_factor: R+10000000%!
+1336,medium_tank_artillery_chassis_2_design_cost_factor: R+10000000%!
+1337,medium_tank_artillery_chassis_3_design_cost_factor: R+10000000%!
+1338,medium_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1339,medium_tank_destroyer_chassis_0_design_cost_factor: R+10000000%!
+1340,medium_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1341,medium_tank_destroyer_chassis_2_design_cost_factor: R+10000000%!
+1342,medium_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1343,medium_tank_amphibious_chassis_design_cost_factor: R+10000000%!
+1344,medium_tank_amphibious_chassis_0_design_cost_factor: R+10000000%!
+1345,medium_tank_amphibious_chassis_1_design_cost_factor: R+10000000%!
+1346,medium_tank_amphibious_chassis_2_design_cost_factor: R+10000000%!
+1347,medium_tank_amphibious_chassis_3_design_cost_factor: R+10000000%!
+1348,medium_tank_flame_chassis_design_cost_factor: R+10000000%!
+1349,medium_tank_flame_chassis_0_design_cost_factor: R+10000000%!
+1350,medium_tank_flame_chassis_1_design_cost_factor: R+10000000%!
+1351,medium_tank_flame_chassis_2_design_cost_factor: R+10000000%!
+1352,medium_tank_flame_chassis_3_design_cost_factor: R+10000000%!
+1353,heavy_tank_aa_chassis_design_cost_factor: R+10000000%!
+1354,heavy_tank_aa_chassis_0_design_cost_factor: R+10000000%!
+1355,heavy_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1356,heavy_tank_aa_chassis_2_design_cost_factor: R+10000000%!
+1357,heavy_tank_aa_chassis_3_design_cost_factor: R+10000000%!
+1358,heavy_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1359,heavy_tank_artillery_chassis_0_design_cost_factor: R+10000000%!
+1360,heavy_tank_artillery_chassis_1_design_cost_factor: R+10000000%!
+1361,heavy_tank_artillery_chassis_2_design_cost_factor: R+10000000%!
+1362,heavy_tank_artillery_chassis_3_design_cost_factor: R+10000000%!
+1363,heavy_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1364,heavy_tank_destroyer_chassis_0_design_cost_factor: R+10000000%!
+1365,heavy_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1366,heavy_tank_destroyer_chassis_2_design_cost_factor: R+10000000%!
+1367,heavy_tank_destroyer_chassis_3_design_cost_factor: R+10000000%!
+1368,heavy_tank_amphibious_chassis_design_cost_factor: R+10000000%!
+1369,heavy_tank_amphibious_chassis_0_design_cost_factor: R+10000000%!
+1370,heavy_tank_amphibious_chassis_1_design_cost_factor: R+10000000%!
+1371,heavy_tank_amphibious_chassis_2_design_cost_factor: R+10000000%!
+1372,heavy_tank_amphibious_chassis_3_design_cost_factor: R+10000000%!
+1373,heavy_tank_flame_chassis_design_cost_factor: R+10000000%!
+1374,heavy_tank_flame_chassis_0_design_cost_factor: R+10000000%!
+1375,heavy_tank_flame_chassis_1_design_cost_factor: R+10000000%!
+1376,heavy_tank_flame_chassis_2_design_cost_factor: R+10000000%!
+1377,heavy_tank_flame_chassis_3_design_cost_factor: R+10000000%!
+1378,super_heavy_tank_aa_chassis_design_cost_factor: R+10000000%!
+1379,super_heavy_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1380,super_heavy_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1381,super_heavy_tank_artillery_chassis_1_design_cost_factor: R+10000000%!
+1382,super_heavy_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1383,super_heavy_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1384,modern_tank_aa_chassis_design_cost_factor: R+10000000%!
+1385,modern_tank_aa_chassis_1_design_cost_factor: R+10000000%!
+1386,modern_tank_artillery_chassis_design_cost_factor: R+10000000%!
+1387,modern_tank_artillery_chassis_1_design_cost_factor: R+10000000%!
+1388,modern_tank_destroyer_chassis_design_cost_factor: R+10000000%!
+1389,modern_tank_destroyer_chassis_1_design_cost_factor: R+10000000%!
+1390,modifier_experience_gain_fighter_training_factor: G+10000000%!
+1391,modifier_experience_gain_fighter_mission_factor: G+10000000%!
+1392,modifier_experience_gain_fighter_combat_factor: G+10000000%!
+1393,modifier_unit_fighter_design_cost_factor: R+10000000.00%!
+1394,modifier_experience_gain_cv_fighter_training_factor: G+10000000%!
+1395,modifier_experience_gain_cv_fighter_mission_factor: G+10000000%!
+1396,modifier_experience_gain_cv_fighter_combat_factor: G+10000000%!
+1397,modifier_unit_cv_fighter_design_cost_factor: R+10000000.00%!
+1398,modifier_experience_gain_cas_training_factor: G+10000000%!
+1399,modifier_experience_gain_cas_mission_factor: G+10000000%!
+1400,modifier_experience_gain_cas_combat_factor: G+10000000%!
+1401,modifier_unit_cas_design_cost_factor: R+10000000.00%!
+1402,modifier_experience_gain_cv_cas_training_factor: G+10000000%!
+1403,modifier_experience_gain_cv_cas_mission_factor: G+10000000%!
+1404,modifier_experience_gain_cv_cas_combat_factor: G+10000000%!
+1405,modifier_unit_cv_cas_design_cost_factor: R+10000000.00%!
+1406,modifier_experience_gain_nav_bomber_training_factor: G+10000000%!
+1407,modifier_experience_gain_nav_bomber_mission_factor: G+10000000%!
+1408,modifier_experience_gain_nav_bomber_combat_factor: G+10000000%!
+1409,modifier_unit_nav_bomber_design_cost_factor: R+10000000.00%!
+1410,modifier_experience_gain_cv_nav_bomber_training_factor: G+10000000%!
+1411,modifier_experience_gain_cv_nav_bomber_mission_factor: G+10000000%!
+1412,modifier_experience_gain_cv_nav_bomber_combat_factor: G+10000000%!
+1413,modifier_unit_cv_nav_bomber_design_cost_factor: R+10000000.00%!
+1414,modifier_experience_gain_suicide_craft_training_factor: G+10000000%!
+1415,modifier_experience_gain_suicide_craft_mission_factor: G+10000000%!
+1416,modifier_experience_gain_suicide_craft_combat_factor: G+10000000%!
+1417,Yokosuka MXY7 Ohka Unit Design Cost: R+10000000.00%!
+1418,modifier_experience_gain_cv_suicide_craft_training_factor: G+10000000%!
+1419,modifier_experience_gain_cv_suicide_craft_mission_factor: G+10000000%!
+1420,modifier_experience_gain_cv_suicide_craft_combat_factor: G+10000000%!
+1421,modifier_unit_cv_suicide_craft_design_cost_factor: R+10000000.00%!
+1422,modifier_experience_gain_tac_bomber_training_factor: G+10000000%!
+1423,modifier_experience_gain_tac_bomber_mission_factor: G+10000000%!
+1424,modifier_experience_gain_tac_bomber_combat_factor: G+10000000%!
+1425,modifier_unit_tac_bomber_design_cost_factor: R+10000000.00%!
+1426,modifier_experience_gain_heavy_fighter_training_factor: G+10000000%!
+1427,modifier_experience_gain_heavy_fighter_mission_factor: G+10000000%!
+1428,modifier_experience_gain_heavy_fighter_combat_factor: G+10000000%!
+1429,modifier_unit_heavy_fighter_design_cost_factor: R+10000000.00%!
+1430,modifier_experience_gain_scout_plane_training_factor: G+10000000%!
+1431,modifier_experience_gain_scout_plane_mission_factor: G+10000000%!
+1432,modifier_experience_gain_scout_plane_combat_factor: G+10000000%!
+1433,modifier_unit_scout_plane_design_cost_factor: R+10000000.00%!
+1434,modifier_experience_gain_strat_bomber_training_factor: G+10000000%!
+1435,modifier_experience_gain_strat_bomber_mission_factor: G+10000000%!
+1436,modifier_experience_gain_strat_bomber_combat_factor: G+10000000%!
+1437,modifier_unit_strat_bomber_design_cost_factor: R+10000000.00%!
+1438,modifier_experience_gain_maritime_patrol_plane_training_factor: G+10000000%!
+1439,modifier_experience_gain_maritime_patrol_plane_mission_factor: G+10000000%!
+1440,modifier_experience_gain_maritime_patrol_plane_combat_factor: G+10000000%!
+1441,modifier_unit_maritime_patrol_plane_design_cost_factor: R+10000000.00%!
+1442,modifier_experience_gain_jet_fighter_training_factor: G+10000000%!
+1443,modifier_experience_gain_jet_fighter_mission_factor: G+10000000%!
+1444,modifier_experience_gain_jet_fighter_combat_factor: G+10000000%!
+1445,modifier_unit_jet_fighter_design_cost_factor: R+10000000.00%!
+1446,modifier_experience_gain_jet_tac_bomber_training_factor: G+10000000%!
+1447,modifier_experience_gain_jet_tac_bomber_mission_factor: G+10000000%!
+1448,modifier_experience_gain_jet_tac_bomber_combat_factor: G+10000000%!
+1449,modifier_unit_jet_tac_bomber_design_cost_factor: R+10000000.00%!
+1450,modifier_experience_gain_jet_strat_bomber_training_factor: G+10000000%!
+1451,modifier_experience_gain_jet_strat_bomber_mission_factor: G+10000000%!
+1452,modifier_experience_gain_jet_strat_bomber_combat_factor: G+10000000%!
+1453,modifier_unit_jet_strat_bomber_design_cost_factor: R+10000000.00%!
+1454,modifier_experience_gain_rocket_interceptor_training_factor: G+10000000%!
+1455,modifier_experience_gain_rocket_interceptor_mission_factor: G+10000000%!
+1456,modifier_experience_gain_rocket_interceptor_combat_factor: G+10000000%!
+1457,Rocket Interceptor Unit Design Cost: R+10000000.00%!
+1458,modifier_experience_gain_transport_plane_training_factor: G+10000000%!
+1459,modifier_experience_gain_transport_plane_mission_factor: G+10000000%!
+1460,modifier_experience_gain_transport_plane_combat_factor: G+10000000%!
+1461,Transport Unit Design Cost: R+10000000.00%!
+1462,modifier_experience_gain_guided_missile_training_factor: G+10000000%!
+1463,modifier_experience_gain_guided_missile_mission_factor: G+10000000%!
+1464,modifier_experience_gain_guided_missile_combat_factor: G+10000000%!
+1465,Rocket Unit Design Cost: R+10000000.00%!
+1466,modifier_experience_gain_explosive_ammo_training_factor: G+10000000%!
+1467,modifier_experience_gain_explosive_ammo_mission_factor: G+10000000%!
+1468,modifier_experience_gain_explosive_ammo_combat_factor: G+10000000%!
+1469,modifier_unit_explosive_ammo_design_cost_factor: R+10000000.00%!
+1470,modifier_experience_gain_ballistic_missile_training_factor: G+10000000%!
+1471,modifier_experience_gain_ballistic_missile_mission_factor: G+10000000%!
+1472,modifier_experience_gain_ballistic_missile_combat_factor: G+10000000%!
+1473,modifier_unit_ballistic_missile_design_cost_factor: R+10000000.00%!
+1474,modifier_experience_gain_nuclear_missile_training_factor: G+10000000%!
+1475,modifier_experience_gain_nuclear_missile_mission_factor: G+10000000%!
+1476,modifier_experience_gain_nuclear_missile_combat_factor: G+10000000%!
+1477,modifier_unit_nuclear_missile_design_cost_factor: R+10000000.00%!
+1478,modifier_experience_gain_sam_missile_training_factor: G+10000000%!
+1479,modifier_experience_gain_sam_missile_mission_factor: G+10000000%!
+1480,modifier_experience_gain_sam_missile_combat_factor: G+10000000%!
+1481,modifier_unit_sam_missile_design_cost_factor: R+10000000.00%!
+1482,modifier_experience_gain_mothership_training_factor: G+10000000%!
+1483,modifier_experience_gain_mothership_mission_factor: G+10000000%!
+1484,modifier_experience_gain_mothership_combat_factor: G+10000000%!
+1485,modifier_unit_mothership_design_cost_factor: R+10000000.00%!
+1486,modifier_experience_gain_strat_bomber_intercontinental_training_factor: G+10000000%!
+1487,modifier_experience_gain_strat_bomber_intercontinental_mission_factor: G+10000000%!
+1488,modifier_experience_gain_strat_bomber_intercontinental_combat_factor: G+10000000%!
+1489,modifier_unit_strat_bomber_intercontinental_design_cost_factor: R+10000000.00%!
+1490,modifier_experience_gain_amphibious_armor_training_factor: G+10000000%!
+1491,modifier_experience_gain_amphibious_armor_mission_factor: G+10000000%!
+1492,modifier_experience_gain_amphibious_armor_combat_factor: G+10000000%!
+1493,Amphibious Tank Battalion Unit Design Cost: R+10000000.00%!
+1494,modifier_experience_gain_amphibious_light_armor_training_factor: G+10000000%!
+1495,modifier_experience_gain_amphibious_light_armor_mission_factor: G+10000000%!
+1496,modifier_experience_gain_amphibious_light_armor_combat_factor: G+10000000%!
+1497,modifier_unit_amphibious_light_armor_design_cost_factor: R+10000000.00%!
+1498,modifier_experience_gain_amphibious_medium_armor_training_factor: G+10000000%!
+1499,modifier_experience_gain_amphibious_medium_armor_mission_factor: G+10000000%!
+1500,modifier_experience_gain_amphibious_medium_armor_combat_factor: G+10000000%!
+1501,modifier_unit_amphibious_medium_armor_design_cost_factor: R+10000000.00%!
+1502,modifier_experience_gain_amphibious_heavy_armor_training_factor: G+10000000%!
+1503,modifier_experience_gain_amphibious_heavy_armor_mission_factor: G+10000000%!
+1504,modifier_experience_gain_amphibious_heavy_armor_combat_factor: G+10000000%!
+1505,modifier_unit_amphibious_heavy_armor_design_cost_factor: R+10000000.00%!
+1506,modifier_experience_gain_amphibious_mechanized_training_factor: G+10000000%!
+1507,modifier_experience_gain_amphibious_mechanized_mission_factor: G+10000000%!
+1508,modifier_experience_gain_amphibious_mechanized_combat_factor: G+10000000%!
+1509,Amtrac Battalion Unit Design Cost: R+10000000.00%!
+1510,modifier_experience_gain_anti_air_training_factor: G+10000000%!
+1511,modifier_experience_gain_anti_air_mission_factor: G+10000000%!
+1512,modifier_experience_gain_anti_air_combat_factor: G+10000000%!
+1513,Support Anti-Air Unit Design Cost: R+10000000.00%!
+1514,modifier_experience_gain_anti_air_brigade_training_factor: G+10000000%!
+1515,modifier_experience_gain_anti_air_brigade_mission_factor: G+10000000%!
+1516,modifier_experience_gain_anti_air_brigade_combat_factor: G+10000000%!
+1517,Anti-Air Unit Design Cost: R+10000000.00%!
+1518,modifier_experience_gain_mot_anti_air_brigade_training_factor: G+10000000%!
+1519,modifier_experience_gain_mot_anti_air_brigade_mission_factor: G+10000000%!
+1520,modifier_experience_gain_mot_anti_air_brigade_combat_factor: G+10000000%!
+1521,Motorized Anti-Air Unit Design Cost: R+10000000.00%!
+1522,modifier_experience_gain_anti_tank_training_factor: G+10000000%!
+1523,modifier_experience_gain_anti_tank_mission_factor: G+10000000%!
+1524,modifier_experience_gain_anti_tank_combat_factor: G+10000000%!
+1525,Support Anti-Tank Unit Design Cost: R+10000000.00%!
+1526,modifier_experience_gain_anti_tank_brigade_training_factor: G+10000000%!
+1527,modifier_experience_gain_anti_tank_brigade_mission_factor: G+10000000%!
+1528,modifier_experience_gain_anti_tank_brigade_combat_factor: G+10000000%!
+1529,Anti-Tank Unit Design Cost: R+10000000.00%!
+1530,modifier_experience_gain_mot_anti_tank_brigade_training_factor: G+10000000%!
+1531,modifier_experience_gain_mot_anti_tank_brigade_mission_factor: G+10000000%!
+1532,modifier_experience_gain_mot_anti_tank_brigade_combat_factor: G+10000000%!
+1533,Motorized Anti-Tank Unit Design Cost: R+10000000.00%!
+1534,modifier_experience_gain_armored_car_training_factor: G+10000000%!
+1535,modifier_experience_gain_armored_car_mission_factor: G+10000000%!
+1536,modifier_experience_gain_armored_car_combat_factor: G+10000000%!
+1537,Armored Car Unit Design Cost: R+10000000.00%!
+1538,modifier_experience_gain_artillery_training_factor: G+10000000%!
+1539,modifier_experience_gain_artillery_mission_factor: G+10000000%!
+1540,Artillery experience gain from combat: G+10000000%!
+1541,Support Artillery Unit Design Cost: R+10000000.00%!
+1542,modifier_experience_gain_rocket_artillery_training_factor: G+10000000%!
+1543,modifier_experience_gain_rocket_artillery_mission_factor: G+10000000%!
+1544,modifier_experience_gain_rocket_artillery_combat_factor: G+10000000%!
+1545,Support Rocket Artillery Unit Design Cost: R+10000000.00%!
+1546,modifier_experience_gain_super_heavy_artillery_training_factor: G+10000000%!
+1547,modifier_experience_gain_super_heavy_artillery_mission_factor: G+10000000%!
+1548,modifier_experience_gain_super_heavy_artillery_combat_factor: G+10000000%!
+1549,modifier_unit_super_heavy_artillery_design_cost_factor: R+10000000.00%!
+1550,modifier_experience_gain_self_propelled_super_heavy_artillery_training_factor: G+10000000%!
+1551,modifier_experience_gain_self_propelled_super_heavy_artillery_mission_factor: G+10000000%!
+1552,modifier_experience_gain_self_propelled_super_heavy_artillery_combat_factor: G+10000000%!
+1553,modifier_unit_self_propelled_super_heavy_artillery_design_cost_factor: R+10000000.00%!
+1554,modifier_experience_gain_artillery_brigade_training_factor: G+10000000%!
+1555,modifier_experience_gain_artillery_brigade_mission_factor: G+10000000%!
+1556,modifier_experience_gain_artillery_brigade_combat_factor: G+10000000%!
+1557,Artillery Unit Design Cost: R+10000000.00%!
+1558,modifier_experience_gain_mot_artillery_brigade_training_factor: G+10000000%!
+1559,modifier_experience_gain_mot_artillery_brigade_mission_factor: G+10000000%!
+1560,modifier_experience_gain_mot_artillery_brigade_combat_factor: G+10000000%!
+1561,Motorized Artillery Unit Design Cost: R+10000000.00%!
+1562,modifier_experience_gain_rocket_artillery_brigade_training_factor: G+10000000%!
+1563,modifier_experience_gain_rocket_artillery_brigade_mission_factor: G+10000000%!
+1564,modifier_experience_gain_rocket_artillery_brigade_combat_factor: G+10000000%!
+1565,Rocket Artillery Unit Design Cost: R+10000000.00%!
+1566,modifier_experience_gain_mot_rocket_artillery_brigade_training_factor: G+10000000%!
+1567,modifier_experience_gain_mot_rocket_artillery_brigade_mission_factor: G+10000000%!
+1568,modifier_experience_gain_mot_rocket_artillery_brigade_combat_factor: G+10000000%!
+1569,Truck-drawn Rocket Artillery Unit Design Cost: R+10000000.00%!
+1570,modifier_experience_gain_motorized_rocket_brigade_training_factor: G+10000000%!
+1571,modifier_experience_gain_motorized_rocket_brigade_mission_factor: G+10000000%!
+1572,modifier_experience_gain_motorized_rocket_brigade_combat_factor: G+10000000%!
+1573,Motorized Rocket Artillery Unit Design Cost: R+10000000.00%!
+1574,Battlecruiser Training Experience Gain: G+10000000%!
+1575,Battlecruiser mission Experience Gain: G+10000000%!
+1576,Battlecruiser Combat Experience Gain: G+10000000%!
+1577,Battlecruiser Unit Design Cost: R+10000000.00%!
+1578,Battleship Training Experience Gain: G+10000000%!
+1579,Battleship mission Experience Gain: G+10000000%!
+1580,Battleship Combat Experience Gain: G+10000000%!
+1581,Battleship Unit Design Cost: R+10000000.00%!
+1582,modifier_experience_gain_blackshirt_assault_battalion_training_factor: G+10000000%!
+1583,modifier_experience_gain_blackshirt_assault_battalion_mission_factor: G+10000000%!
+1584,modifier_experience_gain_blackshirt_assault_battalion_combat_factor: G+10000000%!
+1585,modifier_unit_blackshirt_assault_battalion_design_cost_factor: R+10000000.00%!
+1586,modifier_experience_gain_bus_training_factor: G+10000000%!
+1587,modifier_experience_gain_bus_mission_factor: G+10000000%!
+1588,modifier_experience_gain_bus_combat_factor: G+10000000%!
+1589,modifier_unit_bus_design_cost_factor: R+10000000.00%!
+1590,Carrier Training Experience Gain: G+10000000%!
+1591,Carrier mission Experience Gain: G+10000000%!
+1592,Carrier Combat Experience Gain: G+10000000%!
+1593,Carrier Unit Design Cost: R+10000000.00%!
+1594,modifier_experience_gain_cavalry_training_factor: G+10000000%!
+1595,modifier_experience_gain_cavalry_mission_factor: G+10000000%!
+1596,modifier_experience_gain_cavalry_combat_factor: G+10000000%!
+1597,Cavalry Unit Design Cost: R+10000000.00%!
+1598,modifier_experience_gain_camelry_training_factor: G+10000000%!
+1599,modifier_experience_gain_camelry_mission_factor: G+10000000%!
+1600,modifier_experience_gain_camelry_combat_factor: G+10000000%!
+1601,Camelry Unit Design Cost: R+10000000.00%!
+1602,modifier_experience_gain_elephantry_training_factor: G+10000000%!
+1603,modifier_experience_gain_elephantry_mission_factor: G+10000000%!
+1604,modifier_experience_gain_elephantry_combat_factor: G+10000000%!
+1605,modifier_unit_elephantry_design_cost_factor: R+10000000.00%!
+1606,Destroyer Training Experience Gain: G+10000000%!
+1607,Destroyer mission Experience Gain: G+10000000%!
+1608,Destroyer Combat Experience Gain: G+10000000%!
+1609,Destroyer Unit Design Cost: R+10000000.00%!
+1610,modifier_experience_gain_engineer_training_factor: G+10000000%!
+1611,modifier_experience_gain_engineer_mission_factor: G+10000000%!
+1612,modifier_experience_gain_engineer_combat_factor: G+10000000%!
+1613,Engineer Company Unit Design Cost: R+10000000.00%!
+1614,modifier_experience_gain_pioneer_support_training_factor: G+10000000%!
+1615,modifier_experience_gain_pioneer_support_mission_factor: G+10000000%!
+1616,modifier_experience_gain_pioneer_support_combat_factor: G+10000000%!
+1617,modifier_unit_pioneer_support_design_cost_factor: R+10000000.00%!
+1618,modifier_experience_gain_jungle_pioneers_support_training_factor: G+10000000%!
+1619,modifier_experience_gain_jungle_pioneers_support_mission_factor: G+10000000%!
+1620,modifier_experience_gain_jungle_pioneers_support_combat_factor: G+10000000%!
+1621,modifier_unit_jungle_pioneers_support_design_cost_factor: R+10000000.00%!
+1622,modifier_experience_gain_assault_engineer_training_factor: G+10000000%!
+1623,modifier_experience_gain_assault_engineer_mission_factor: G+10000000%!
+1624,modifier_experience_gain_assault_engineer_combat_factor: G+10000000%!
+1625,modifier_unit_assault_engineer_design_cost_factor: R+10000000.00%!
+1626,modifier_experience_gain_armored_engineer_training_factor: G+10000000%!
+1627,modifier_experience_gain_armored_engineer_mission_factor: G+10000000%!
+1628,modifier_experience_gain_armored_engineer_combat_factor: G+10000000%!
+1629,modifier_unit_armored_engineer_design_cost_factor: R+10000000.00%!
+1630,modifier_experience_gain_field_hospital_training_factor: G+10000000%!
+1631,modifier_experience_gain_field_hospital_mission_factor: G+10000000%!
+1632,modifier_experience_gain_field_hospital_combat_factor: G+10000000%!
+1633,Field Hospital Unit Design Cost: R+10000000.00%!
+1634,modifier_experience_gain_helicopter_field_hospital_training_factor: G+10000000%!
+1635,modifier_experience_gain_helicopter_field_hospital_mission_factor: G+10000000%!
+1636,modifier_experience_gain_helicopter_field_hospital_combat_factor: G+10000000%!
+1637,modifier_unit_helicopter_field_hospital_design_cost_factor: R+10000000.00%!
+1638,modifier_experience_gain_light_flame_tank_training_factor: G+10000000%!
+1639,modifier_experience_gain_light_flame_tank_mission_factor: G+10000000%!
+1640,modifier_experience_gain_light_flame_tank_combat_factor: G+10000000%!
+1641,modifier_unit_light_flame_tank_design_cost_factor: R+10000000.00%!
+1642,modifier_experience_gain_medium_flame_tank_training_factor: G+10000000%!
+1643,modifier_experience_gain_medium_flame_tank_mission_factor: G+10000000%!
+1644,modifier_experience_gain_medium_flame_tank_combat_factor: G+10000000%!
+1645,modifier_unit_medium_flame_tank_design_cost_factor: R+10000000.00%!
+1646,modifier_experience_gain_heavy_flame_tank_training_factor: G+10000000%!
+1647,modifier_experience_gain_heavy_flame_tank_mission_factor: G+10000000%!
+1648,modifier_experience_gain_heavy_flame_tank_combat_factor: G+10000000%!
+1649,modifier_unit_heavy_flame_tank_design_cost_factor: R+10000000.00%!
+1650,modifier_experience_gain_heavy_armor_training_factor: G+10000000%!
+1651,modifier_experience_gain_heavy_armor_mission_factor: G+10000000%!
+1652,modifier_experience_gain_heavy_armor_combat_factor: G+10000000%!
+1653,Heavy Tank Unit Design Cost: R+10000000.00%!
+1654,Heavy Cruiser Training Experience Gain: G+10000000%!
+1655,Heavy Cruiser mission Experience Gain: G+10000000%!
+1656,Heavy Cruiser Combat Experience Gain: G+10000000%!
+1657,Heavy Cruiser Unit Design Cost: R+10000000.00%!
+1658,modifier_experience_gain_helicopter_brigade_training_factor: G+10000000%!
+1659,modifier_experience_gain_helicopter_brigade_mission_factor: G+10000000%!
+1660,modifier_experience_gain_helicopter_brigade_combat_factor: G+10000000%!
+1661,modifier_unit_helicopter_brigade_design_cost_factor: R+10000000.00%!
+1662,modifier_experience_gain_infantry_training_factor: G+10000000%!
+1663,modifier_experience_gain_infantry_mission_factor: G+10000000%!
+1664,Infantry experience gain from combat: G+10000000%!
+1665,Infantry Unit Design Cost: R+10000000.00%!
+1666,modifier_experience_gain_bicycle_battalion_training_factor: G+10000000%!
+1667,modifier_experience_gain_bicycle_battalion_mission_factor: G+10000000%!
+1668,modifier_experience_gain_bicycle_battalion_combat_factor: G+10000000%!
+1669,Bicycle Battalion Unit Design Cost: R+10000000.00%!
+1670,modifier_experience_gain_marine_training_factor: G+10000000%!
+1671,modifier_experience_gain_marine_mission_factor: G+10000000%!
+1672,modifier_experience_gain_marine_combat_factor: G+10000000%!
+1673,Marines Unit Design Cost: R+10000000.00%!
+1674,modifier_experience_gain_marine_commando_training_factor: G+10000000%!
+1675,modifier_experience_gain_marine_commando_mission_factor: G+10000000%!
+1676,modifier_experience_gain_marine_commando_combat_factor: G+10000000%!
+1677,modifier_unit_marine_commando_design_cost_factor: R+10000000.00%!
+1678,modifier_experience_gain_mountaineers_training_factor: G+10000000%!
+1679,modifier_experience_gain_mountaineers_mission_factor: G+10000000%!
+1680,modifier_experience_gain_mountaineers_combat_factor: G+10000000%!
+1681,Mountaineers Unit Design Cost: R+10000000.00%!
+1682,modifier_experience_gain_ranger_battalion_training_factor: G+10000000%!
+1683,modifier_experience_gain_ranger_battalion_mission_factor: G+10000000%!
+1684,modifier_experience_gain_ranger_battalion_combat_factor: G+10000000%!
+1685,Rangers Unit Design Cost: R+10000000.00%!
+1686,modifier_experience_gain_paratrooper_training_factor: G+10000000%!
+1687,modifier_experience_gain_paratrooper_mission_factor: G+10000000%!
+1688,modifier_experience_gain_paratrooper_combat_factor: G+10000000%!
+1689,Paratroopers Unit Design Cost: R+10000000.00%!
+1690,modifier_experience_gain_motorized_training_factor: G+10000000%!
+1691,modifier_experience_gain_motorized_mission_factor: G+10000000%!
+1692,Motorised experience gain from combat: G+10000000%!
+1693,Motorized Infantry Unit Design Cost: R+10000000.00%!
+1694,modifier_experience_gain_mechanized_training_factor: G+10000000%!
+1714,modifier_experience_gain_land_cruiser_training_factor: G+10000000%!
+1715,modifier_experience_gain_land_cruiser_mission_factor: G+10000000%!
+1716,modifier_experience_gain_land_cruiser_combat_factor: G+10000000%!
+1717,modifier_unit_land_cruiser_design_cost_factor: R+10000000.00%!
+1718,modifier_experience_gain_light_armor_training_factor: G+10000000%!
+1719,modifier_experience_gain_light_armor_mission_factor: G+10000000%!
+1720,modifier_experience_gain_light_armor_combat_factor: G+10000000%!
+1721,Light Tank Unit Design Cost: R+10000000.00%!
+1722,Light Cruiser Training Experience Gain: G+10000000%!
+1723,Light Cruiser mission Experience Gain: G+10000000%!
+1724,Light Cruiser Combat Experience Gain: G+10000000%!
+1725,Light Cruiser Unit Design Cost: R+10000000.00%!
+1726,modifier_experience_gain_logistics_company_training_factor: G+10000000%!
+1727,modifier_experience_gain_logistics_company_mission_factor: G+10000000%!
+1728,modifier_experience_gain_logistics_company_combat_factor: G+10000000%!
+1729,Logistics Company Unit Design Cost: R+10000000.00%!
+1730,modifier_experience_gain_helicopter_transport_training_factor: G+10000000%!
+1731,modifier_experience_gain_helicopter_transport_mission_factor: G+10000000%!
+1732,modifier_experience_gain_helicopter_transport_combat_factor: G+10000000%!
+1733,modifier_unit_helicopter_transport_design_cost_factor: R+10000000.00%!
+1734,modifier_experience_gain_maintenance_company_training_factor: G+10000000%!
+1735,modifier_experience_gain_maintenance_company_mission_factor: G+10000000%!
+1736,modifier_experience_gain_maintenance_company_combat_factor: G+10000000%!
+1737,Maintenance Company Unit Design Cost: R+10000000.00%!
+1738,modifier_experience_gain_armored_maintenance_training_factor: G+10000000%!
+1739,modifier_experience_gain_armored_maintenance_mission_factor: G+10000000%!
+1740,modifier_experience_gain_armored_maintenance_combat_factor: G+10000000%!
+1741,modifier_unit_armored_maintenance_design_cost_factor: R+10000000.00%!
+1742,modifier_experience_gain_medium_armor_training_factor: G+10000000%!
+1743,modifier_experience_gain_medium_armor_mission_factor: G+10000000%!
+1744,modifier_experience_gain_medium_armor_combat_factor: G+10000000%!
+1745,Medium Tank Unit Design Cost: R+10000000.00%!
+1746,modifier_experience_gain_military_police_training_factor: G+10000000%!
+1747,modifier_experience_gain_military_police_mission_factor: G+10000000%!
+1748,modifier_experience_gain_military_police_combat_factor: G+10000000%!
+1749,Military Police Unit Design Cost: R+10000000.00%!
+1750,modifier_experience_gain_motorized_military_police_training_factor: G+10000000%!
+1751,modifier_experience_gain_motorized_military_police_mission_factor: G+10000000%!
+1752,modifier_experience_gain_motorized_military_police_combat_factor: G+10000000%!
+1753,modifier_unit_motorized_military_police_design_cost_factor: R+10000000.00%!
+1754,modifier_experience_gain_modern_armor_training_factor: G+10000000%!
+1755,modifier_experience_gain_modern_armor_mission_factor: G+10000000%!
+1756,modifier_experience_gain_modern_armor_combat_factor: G+10000000%!
+1757,Modern Tank Unit Design Cost: R+10000000.00%!
+1758,modifier_experience_gain_railway_gun_training_factor: G+10000000%!
+1759,modifier_experience_gain_railway_gun_mission_factor: G+10000000%!
+1760,modifier_experience_gain_railway_gun_combat_factor: G+10000000%!
+1761,railway_gun Unit Design Cost: R+10000000.00%!
+1762,modifier_experience_gain_super_heavy_railway_gun_training_factor: G+10000000%!
+1763,modifier_experience_gain_super_heavy_railway_gun_mission_factor: G+10000000%!
+1764,modifier_experience_gain_super_heavy_railway_gun_combat_factor: G+10000000%!
+1765,modifier_unit_super_heavy_railway_gun_design_cost_factor: R+10000000.00%!
+1766,modifier_experience_gain_recon_training_factor: G+10000000%!
+1767,modifier_experience_gain_recon_mission_factor: G+10000000%!
+1768,modifier_experience_gain_recon_combat_factor: G+10000000%!
+1769,Cavalry Recon Detachment Unit Design Cost: R+10000000.00%!
+1770,modifier_experience_gain_mot_recon_training_factor: G+10000000%!
+1771,modifier_experience_gain_mot_recon_mission_factor: G+10000000%!
+1772,modifier_experience_gain_mot_recon_combat_factor: G+10000000%!
+1773,Motorized Recon Company Unit Design Cost: R+10000000.00%!
+1774,modifier_experience_gain_armored_car_recon_training_factor: G+10000000%!
+1775,modifier_experience_gain_armored_car_recon_mission_factor: G+10000000%!
+1776,modifier_experience_gain_armored_car_recon_combat_factor: G+10000000%!
+1777,Light Armored Recon Company Unit Design Cost: R+10000000.00%!
+1778,modifier_experience_gain_light_tank_recon_training_factor: G+10000000%!
+1779,modifier_experience_gain_light_tank_recon_mission_factor: G+10000000%!
+1780,modifier_experience_gain_light_tank_recon_combat_factor: G+10000000%!
+1781,Armored Recon Company Unit Design Cost: R+10000000.00%!
+1782,modifier_experience_gain_airborne_light_armor_training_factor: G+10000000%!
+1783,modifier_experience_gain_airborne_light_armor_mission_factor: G+10000000%!
+1784,modifier_experience_gain_airborne_light_armor_combat_factor: G+10000000%!
+1785,modifier_unit_airborne_light_armor_design_cost_factor: R+10000000.00%!
+1786,modifier_experience_gain_rangers_support_training_factor: G+10000000%!
+1787,modifier_experience_gain_rangers_support_mission_factor: G+10000000%!
+1788,modifier_experience_gain_rangers_support_combat_factor: G+10000000%!
+1789,Recon Rangers Design Cost: R+10000000.00%!
+1790,modifier_experience_gain_winter_logistics_support_training_factor: G+10000000%!
+1791,modifier_experience_gain_winter_logistics_support_mission_factor: G+10000000%!
+1792,modifier_experience_gain_winter_logistics_support_combat_factor: G+10000000%!
+1793,modifier_unit_winter_logistics_support_design_cost_factor: R+10000000.00%!
+1794,modifier_experience_gain_long_range_patrol_support_training_factor: G+10000000%!
+1795,modifier_experience_gain_long_range_patrol_support_mission_factor: G+10000000%!
+1796,modifier_experience_gain_long_range_patrol_support_combat_factor: G+10000000%!
+1797,modifier_unit_long_range_patrol_support_design_cost_factor: R+10000000.00%!
+1798,modifier_experience_gain_helicopter_recon_training_factor: G+10000000%!
+1799,modifier_experience_gain_helicopter_recon_mission_factor: G+10000000%!
+1800,modifier_experience_gain_helicopter_recon_combat_factor: G+10000000%!
+1801,modifier_unit_helicopter_recon_design_cost_factor: R+10000000.00%!
+1802,TODO: G+10000000%!
+1803,TODO: G+10000000%!
+1804,TODO: G+10000000%!
+1805,modifier_unit_repair_ship_design_cost_factor: R+10000000.00%!
+1806,modifier_experience_gain_signal_company_training_factor: G+10000000%!
+1807,modifier_experience_gain_signal_company_mission_factor: G+10000000%!
+1808,modifier_experience_gain_signal_company_combat_factor: G+10000000%!
+1809,Signal Company Unit Design Cost: R+10000000.00%!
+1810,modifier_experience_gain_armored_signal_training_factor: G+10000000%!
+1811,modifier_experience_gain_armored_signal_mission_factor: G+10000000%!
+1812,modifier_experience_gain_armored_signal_combat_factor: G+10000000%!
+1813,modifier_unit_armored_signal_design_cost_factor: R+10000000.00%!
+1814,modifier_experience_gain_light_sp_anti_air_brigade_training_factor: G+10000000%!
+1815,modifier_experience_gain_light_sp_anti_air_brigade_mission_factor: G+10000000%!
+1816,modifier_experience_gain_light_sp_anti_air_brigade_combat_factor: G+10000000%!
+1817,Light SP Anti-Air Unit Design Cost: R+10000000.00%!
+1818,modifier_experience_gain_medium_sp_anti_air_brigade_training_factor: G+10000000%!
+1819,modifier_experience_gain_medium_sp_anti_air_brigade_mission_factor: G+10000000%!
+1820,modifier_experience_gain_medium_sp_anti_air_brigade_combat_factor: G+10000000%!
+1821,Medium SP Anti-Air Unit Design Cost: R+10000000.00%!
+1822,modifier_experience_gain_heavy_sp_anti_air_brigade_training_factor: G+10000000%!
+1823,modifier_experience_gain_heavy_sp_anti_air_brigade_mission_factor: G+10000000%!
+1824,modifier_experience_gain_heavy_sp_anti_air_brigade_combat_factor: G+10000000%!
+1825,Heavy SP Anti-Air Unit Design Cost: R+10000000.00%!
+1826,modifier_experience_gain_super_heavy_sp_anti_air_brigade_training_factor: G+10000000%!
+1827,modifier_experience_gain_super_heavy_sp_anti_air_brigade_mission_factor: G+10000000%!
+1828,modifier_experience_gain_super_heavy_sp_anti_air_brigade_combat_factor: G+10000000%!
+1829,Super Heavy SP Anti-Air Unit Design Cost: R+10000000.00%!
+1830,modifier_experience_gain_modern_sp_anti_air_brigade_training_factor: G+10000000%!
+1831,modifier_experience_gain_modern_sp_anti_air_brigade_mission_factor: G+10000000%!
+1832,modifier_experience_gain_modern_sp_anti_air_brigade_combat_factor: G+10000000%!
+1833,Modern SP Anti-Air Unit Design Cost: R+10000000.00%!
+1834,modifier_experience_gain_light_sp_artillery_brigade_training_factor: G+10000000%!
+1835,modifier_experience_gain_light_sp_artillery_brigade_mission_factor: G+10000000%!
+1836,modifier_experience_gain_light_sp_artillery_brigade_combat_factor: G+10000000%!
+1837,Light SP Artillery Unit Design Cost: R+10000000.00%!
+1838,modifier_experience_gain_medium_sp_artillery_brigade_training_factor: G+10000000%!
+1839,modifier_experience_gain_medium_sp_artillery_brigade_mission_factor: G+10000000%!
+1840,modifier_experience_gain_medium_sp_artillery_brigade_combat_factor: G+10000000%!
+1841,Medium SP Artillery Unit Design Cost: R+10000000.00%!
+1842,modifier_experience_gain_heavy_sp_artillery_brigade_training_factor: G+10000000%!
+1843,modifier_experience_gain_heavy_sp_artillery_brigade_mission_factor: G+10000000%!
+1844,modifier_experience_gain_heavy_sp_artillery_brigade_combat_factor: G+10000000%!
+1845,Heavy SP Artillery Unit Design Cost: R+10000000.00%!
+1846,modifier_experience_gain_super_heavy_sp_artillery_brigade_training_factor: G+10000000%!
+1847,modifier_experience_gain_super_heavy_sp_artillery_brigade_mission_factor: G+10000000%!
+1848,modifier_experience_gain_super_heavy_sp_artillery_brigade_combat_factor: G+10000000%!
+1849,Super Heavy SP Artillery Unit Design Cost: R+10000000.00%!
+1850,modifier_experience_gain_modern_sp_artillery_brigade_training_factor: G+10000000%!
+1851,modifier_experience_gain_modern_sp_artillery_brigade_mission_factor: G+10000000%!
+1852,modifier_experience_gain_modern_sp_artillery_brigade_combat_factor: G+10000000%!
+1853,Modern SP Artillery Unit Design Cost: R+10000000.00%!
+1854,modifier_experience_gain_sturmtruppe_battalion_training_factor: G+10000000%!
+1855,modifier_experience_gain_sturmtruppe_battalion_mission_factor: G+10000000%!
+1856,modifier_experience_gain_sturmtruppe_battalion_combat_factor: G+10000000%!
+1857,modifier_unit_sturmtruppe_battalion_design_cost_factor: R+10000000.00%!
+1858,Submarine Training Experience Gain: G+10000000%!
+1859,Submarine mission Experience Gain: G+10000000%!
+1860,Submarine Combat Experience Gain: G+10000000%!
+1861,modifier_unit_submarine_design_cost_factor: R+10000000.00%!
+1862,modifier_experience_gain_super_heavy_armor_training_factor: G+10000000%!
+1863,modifier_experience_gain_super_heavy_armor_mission_factor: G+10000000%!
+1864,modifier_experience_gain_super_heavy_armor_combat_factor: G+10000000%!
+1865,Super-Heavy Tank Unit Design Cost: R+10000000.00%!
+1866,TODO: G+10000000%!
+1867,TODO: G+10000000%!
+1868,TODO: G+10000000%!
+1869,modifier_unit_support_ship_design_cost_factor: R+10000000.00%!
+1870,modifier_experience_gain_light_tank_destroyer_brigade_training_factor: G+10000000%!
+1871,modifier_experience_gain_light_tank_destroyer_brigade_mission_factor: G+10000000%!
+1872,modifier_experience_gain_light_tank_destroyer_brigade_combat_factor: G+10000000%!
+1873,Light Tank Destroyer Unit Design Cost: R+10000000.00%!
+1874,modifier_experience_gain_medium_tank_destroyer_brigade_training_factor: G+10000000%!
+1875,modifier_experience_gain_medium_tank_destroyer_brigade_mission_factor: G+10000000%!
+1876,modifier_experience_gain_medium_tank_destroyer_brigade_combat_factor: G+10000000%!
+1877,Medium Tank Destroyer Unit Design Cost: R+10000000.00%!
+1878,modifier_experience_gain_heavy_tank_destroyer_brigade_training_factor: G+10000000%!
+1879,modifier_experience_gain_heavy_tank_destroyer_brigade_mission_factor: G+10000000%!
+1880,modifier_experience_gain_heavy_tank_destroyer_brigade_combat_factor: G+10000000%!
+1881,Heavy Tank Destroyer Unit Design Cost: R+10000000.00%!
+1882,modifier_experience_gain_super_heavy_tank_destroyer_brigade_training_factor: G+10000000%!
+1883,modifier_experience_gain_super_heavy_tank_destroyer_brigade_mission_factor: G+10000000%!
+1884,modifier_experience_gain_super_heavy_tank_destroyer_brigade_combat_factor: G+10000000%!
+1885,Super Heavy Tank Destroyer Unit Design Cost: R+10000000.00%!
+1886,modifier_experience_gain_modern_tank_destroyer_brigade_training_factor: G+10000000%!
+1887,modifier_experience_gain_modern_tank_destroyer_brigade_mission_factor: G+10000000%!
+1888,modifier_experience_gain_modern_tank_destroyer_brigade_combat_factor: G+10000000%!
+1889,Modern Tank Destroyer Unit Design Cost: R+10000000.00%!
+1890,YInfrastructure! construction speed: G+10000000.00%!
+1891,YInfrastructure! construction speed: G+10000000.00%!
+1892,Infrastructure Repair Speed: G+10000000.00%!
+1893,Local YInfrastructure! Repair Speed: G+10000000.00%!
+1894,modifier_production_cost_infrastructure_factor: R+10000000.00%!
+1895,modifier_infrastructure_max_level_terrain_limit: G+100000!
+1896,modifier_state_infrastructure_max_level_terrain_limit: G+100000!
+1897,modifier_infrastructure_unknown_max_level_terrain_limit: G+100000!
+1898,modifier_state_infrastructure_unknown_max_level_terrain_limit: G+100000!
+1899,modifier_infrastructure_ocean_max_level_terrain_limit: G+100000!
+1900,modifier_state_infrastructure_ocean_max_level_terrain_limit: G+100000!
+1901,modifier_infrastructure_lakes_max_level_terrain_limit: G+100000!
+1902,modifier_state_infrastructure_lakes_max_level_terrain_limit: G+100000!
+1903,modifier_infrastructure_forest_max_level_terrain_limit: G+100000!
+1904,modifier_state_infrastructure_forest_max_level_terrain_limit: G+100000!
+1905,modifier_infrastructure_hills_max_level_terrain_limit: G+100000!
+1906,modifier_state_infrastructure_hills_max_level_terrain_limit: G+100000!
+1907,modifier_infrastructure_mountain_max_level_terrain_limit: G+100000!
+1908,modifier_state_infrastructure_mountain_max_level_terrain_limit: G+100000!
+1909,modifier_infrastructure_plains_max_level_terrain_limit: G+100000!
+1910,modifier_state_infrastructure_plains_max_level_terrain_limit: G+100000!
+1911,modifier_infrastructure_urban_max_level_terrain_limit: G+100000!
+1912,modifier_state_infrastructure_urban_max_level_terrain_limit: G+100000!
+1913,modifier_infrastructure_jungle_max_level_terrain_limit: G+100000!
+1914,modifier_state_infrastructure_jungle_max_level_terrain_limit: G+100000!
+1915,modifier_infrastructure_marsh_max_level_terrain_limit: G+100000!
+1916,modifier_state_infrastructure_marsh_max_level_terrain_limit: G+100000!
+1917,modifier_infrastructure_desert_max_level_terrain_limit: G+100000!
+1918,modifier_state_infrastructure_desert_max_level_terrain_limit: G+100000!
+1919,modifier_infrastructure_water_fjords_max_level_terrain_limit: G+100000!
+1920,modifier_state_infrastructure_water_fjords_max_level_terrain_limit: G+100000!
+1921,modifier_infrastructure_water_shallow_sea_max_level_terrain_limit: G+100000!
+1922,modifier_state_infrastructure_water_shallow_sea_max_level_terrain_limit: G+100000!
+1923,modifier_infrastructure_water_deep_ocean_max_level_terrain_limit: G+100000!
+1924,modifier_state_infrastructure_water_deep_ocean_max_level_terrain_limit: G+100000!
+1925,YMilitary Factory! construction speed: G+10000000.00%!
+1926,YMilitary Factory! construction speed: G+10000000.00%!
+1927,Military Factory Repair Speed: G+10000000.00%!
+1928,modifier_state_repair_speed_arms_factory_factor: G+10000000.00%!
+1929,modifier_production_cost_arms_factory_factor: R+10000000.00%!
+1930,modifier_arms_factory_max_level_terrain_limit: G+100000!
+1931,modifier_state_arms_factory_max_level_terrain_limit: G+100000!
+1932,modifier_arms_factory_unknown_max_level_terrain_limit: G+100000!
+1933,modifier_state_arms_factory_unknown_max_level_terrain_limit: G+100000!
+1934,modifier_arms_factory_ocean_max_level_terrain_limit: G+100000!
+1935,modifier_state_arms_factory_ocean_max_level_terrain_limit: G+100000!
+1936,modifier_arms_factory_lakes_max_level_terrain_limit: G+100000!
+1937,modifier_state_arms_factory_lakes_max_level_terrain_limit: G+100000!
+1938,modifier_arms_factory_forest_max_level_terrain_limit: G+100000!
+1939,modifier_state_arms_factory_forest_max_level_terrain_limit: G+100000!
+1940,modifier_arms_factory_hills_max_level_terrain_limit: G+100000!
+1941,modifier_state_arms_factory_hills_max_level_terrain_limit: G+100000!
+1942,modifier_arms_factory_mountain_max_level_terrain_limit: G+100000!
+1943,modifier_state_arms_factory_mountain_max_level_terrain_limit: G+100000!
+1944,modifier_arms_factory_plains_max_level_terrain_limit: G+100000!
+1945,modifier_state_arms_factory_plains_max_level_terrain_limit: G+100000!
+1946,modifier_arms_factory_urban_max_level_terrain_limit: G+100000!
+1947,modifier_state_arms_factory_urban_max_level_terrain_limit: G+100000!
+1948,modifier_arms_factory_jungle_max_level_terrain_limit: G+100000!
+1949,modifier_state_arms_factory_jungle_max_level_terrain_limit: G+100000!
+1950,modifier_arms_factory_marsh_max_level_terrain_limit: G+100000!
+1951,modifier_state_arms_factory_marsh_max_level_terrain_limit: G+100000!
+1952,modifier_arms_factory_desert_max_level_terrain_limit: G+100000!
+1953,modifier_state_arms_factory_desert_max_level_terrain_limit: G+100000!
+1954,modifier_arms_factory_water_fjords_max_level_terrain_limit: G+100000!
+1955,modifier_state_arms_factory_water_fjords_max_level_terrain_limit: G+100000!
+1956,modifier_arms_factory_water_shallow_sea_max_level_terrain_limit: G+100000!
+1957,modifier_state_arms_factory_water_shallow_sea_max_level_terrain_limit: G+100000!
+1958,modifier_arms_factory_water_deep_ocean_max_level_terrain_limit: G+100000!
+1959,modifier_state_arms_factory_water_deep_ocean_max_level_terrain_limit: G+100000!
+1960,YCivilian Factory! construction speed: G+10000000.00%!
+1961,YCivilian Factory! construction speed: G+10000000.00%!
+1962,Civilian Factory Repair Speed: G+10000000.00%!
+1963,modifier_state_repair_speed_industrial_complex_factor: G+10000000.00%!
+1964,modifier_production_cost_industrial_complex_factor: R+10000000.00%!
+1965,modifier_industrial_complex_max_level_terrain_limit: G+100000!
+1966,modifier_state_industrial_complex_max_level_terrain_limit: G+100000!
+1967,modifier_industrial_complex_unknown_max_level_terrain_limit: G+100000!
+1968,modifier_state_industrial_complex_unknown_max_level_terrain_limit: G+100000!
+1969,modifier_industrial_complex_ocean_max_level_terrain_limit: G+100000!
+1970,modifier_state_industrial_complex_ocean_max_level_terrain_limit: G+100000!
+1971,modifier_industrial_complex_lakes_max_level_terrain_limit: G+100000!
+1972,modifier_state_industrial_complex_lakes_max_level_terrain_limit: G+100000!
+1973,modifier_industrial_complex_forest_max_level_terrain_limit: G+100000!
+1974,modifier_state_industrial_complex_forest_max_level_terrain_limit: G+100000!
+1975,modifier_industrial_complex_hills_max_level_terrain_limit: G+100000!
+1976,modifier_state_industrial_complex_hills_max_level_terrain_limit: G+100000!
+1977,modifier_industrial_complex_mountain_max_level_terrain_limit: G+100000!
+1978,modifier_state_industrial_complex_mountain_max_level_terrain_limit: G+100000!
+1979,modifier_industrial_complex_plains_max_level_terrain_limit: G+100000!
+1980,modifier_state_industrial_complex_plains_max_level_terrain_limit: G+100000!
+1981,modifier_industrial_complex_urban_max_level_terrain_limit: G+100000!
+1982,modifier_state_industrial_complex_urban_max_level_terrain_limit: G+100000!
+1983,modifier_industrial_complex_jungle_max_level_terrain_limit: G+100000!
+1984,modifier_state_industrial_complex_jungle_max_level_terrain_limit: G+100000!
+1985,modifier_industrial_complex_marsh_max_level_terrain_limit: G+100000!
+1986,modifier_state_industrial_complex_marsh_max_level_terrain_limit: G+100000!
+1987,modifier_industrial_complex_desert_max_level_terrain_limit: G+100000!
+1988,modifier_state_industrial_complex_desert_max_level_terrain_limit: G+100000!
+1989,modifier_industrial_complex_water_fjords_max_level_terrain_limit: G+100000!
+1990,modifier_state_industrial_complex_water_fjords_max_level_terrain_limit: G+100000!
+1991,modifier_industrial_complex_water_shallow_sea_max_level_terrain_limit: G+100000!
+1992,modifier_state_industrial_complex_water_shallow_sea_max_level_terrain_limit: G+100000!
+1993,modifier_industrial_complex_water_deep_ocean_max_level_terrain_limit: G+100000!
+1994,modifier_state_industrial_complex_water_deep_ocean_max_level_terrain_limit: G+100000!
+1995,YAir Base! construction speed: G+10000000.00%!
+1996,YAir Base! construction speed: G+10000000.00%!
+1997,modifier_repair_speed_air_base_factor: G+10000000.00%!
+1998,modifier_state_repair_speed_air_base_factor: G+10000000.00%!
+1999,modifier_production_cost_air_base_factor: R+10000000.00%!
+2000,modifier_air_base_max_level_terrain_limit: G+100000!
+2001,modifier_state_air_base_max_level_terrain_limit: G+100000!
+2002,modifier_air_base_unknown_max_level_terrain_limit: G+100000!
+2003,modifier_state_air_base_unknown_max_level_terrain_limit: G+100000!
+2004,modifier_air_base_ocean_max_level_terrain_limit: G+100000!
+2005,modifier_state_air_base_ocean_max_level_terrain_limit: G+100000!
+2006,modifier_air_base_lakes_max_level_terrain_limit: G+100000!
+2007,modifier_state_air_base_lakes_max_level_terrain_limit: G+100000!
+2008,modifier_air_base_forest_max_level_terrain_limit: G+100000!
+2009,modifier_state_air_base_forest_max_level_terrain_limit: G+100000!
+2010,modifier_air_base_hills_max_level_terrain_limit: G+100000!
+2011,modifier_state_air_base_hills_max_level_terrain_limit: G+100000!
+2012,modifier_air_base_mountain_max_level_terrain_limit: G+100000!
+2013,modifier_state_air_base_mountain_max_level_terrain_limit: G+100000!
+2014,modifier_air_base_plains_max_level_terrain_limit: G+100000!
+2015,modifier_state_air_base_plains_max_level_terrain_limit: G+100000!
+2016,modifier_air_base_urban_max_level_terrain_limit: G+100000!
+2017,modifier_state_air_base_urban_max_level_terrain_limit: G+100000!
+2018,modifier_air_base_jungle_max_level_terrain_limit: G+100000!
+2019,modifier_state_air_base_jungle_max_level_terrain_limit: G+100000!
+2020,modifier_air_base_marsh_max_level_terrain_limit: G+100000!
+2021,modifier_state_air_base_marsh_max_level_terrain_limit: G+100000!
+2022,modifier_air_base_desert_max_level_terrain_limit: G+100000!
+2023,modifier_state_air_base_desert_max_level_terrain_limit: G+100000!
+2024,modifier_air_base_water_fjords_max_level_terrain_limit: G+100000!
+2025,modifier_state_air_base_water_fjords_max_level_terrain_limit: G+100000!
+2026,modifier_air_base_water_shallow_sea_max_level_terrain_limit: G+100000!
+2027,modifier_state_air_base_water_shallow_sea_max_level_terrain_limit: G+100000!
+2028,modifier_air_base_water_deep_ocean_max_level_terrain_limit: G+100000!
+2029,modifier_state_air_base_water_deep_ocean_max_level_terrain_limit: G+100000!
+2030,YSupply Hub! construction speed: G+10000000.00%!
+2031,YSupply Hub! construction speed: G+10000000.00%!
+2032,modifier_repair_speed_supply_node_factor: G+10000000.00%!
+2033,Local YSupply Hub! Repair Speed: G+10000000.00%!
+2034,YSupply Hub! construction cost: R+10000000.00%!
+2035,Maximum Supply Hub level: G+100000!
+2036,Maximum Supply Hub level: G+100000!
+2037,modifier_supply_node_unknown_max_level_terrain_limit: G+100000!
+2038,modifier_state_supply_node_unknown_max_level_terrain_limit: G+100000!
+2039,Maximum Supply Hub level in YOcean!: G+100000!
+2040,Maximum Supply Hub level in YOcean!: G+100000!
+2041,Maximum Supply Hub level in YLake!: G+100000!
+2042,Maximum Supply Hub level in YLake!: G+100000!
+2043,Maximum Supply Hub level in YForest!: G+100000!
+2044,Maximum Supply Hub level in YForest!: G+100000!
+2045,Maximum Supply Hub level in YHills!: G+100000!
+2046,Maximum Supply Hub level in YHills!: G+100000!
+2047,Maximum Supply Hub level in YMountain!: G+100000!
+2048,Maximum Supply Hub level in YMountain!: G+100000!
+2049,Maximum Supply Hub level in YPlains!: G+100000!
+2050,Maximum Supply Hub level in YPlains!: G+100000!
+2051,Maximum Supply Hub level in YUrban!: G+100000!
+2052,Maximum Supply Hub level in YUrban!: G+100000!
+2053,Maximum Supply Hub level in YJungle!: G+100000!
+2054,Maximum Supply Hub level in YJungle!: G+100000!
+2055,Maximum Supply Hub level in YMarsh!: G+100000!
+2056,Maximum Supply Hub level in YMarsh!: G+100000!
+2057,Maximum Supply Hub level in YDesert!: G+100000!
+2058,Maximum Supply Hub level in YDesert!: G+100000!
+2059,Maximum Supply Hub level in YFjords and Archipelagos!: G+100000!
+2060,Maximum Supply Hub level in YFjords and Archipelagos!: G+100000!
+2061,Maximum Supply Hub level in YShallow Sea!: G+100000!
+2062,Maximum Supply Hub level in YShallow Sea!: G+100000!
+2063,Maximum Supply Hub level in YDeep Oceans!: G+100000!
+2064,Maximum Supply Hub level in YDeep Oceans!: G+100000!
+2065,YRailway! construction speed: G+10000000.00%!
+2066,YRailways! construction speed: G+10000000.00%!
+2067,Railway Repair Speed: G+10000000.00%!
+2068,modifier_state_repair_speed_rail_way_factor: G+10000000.00%!
+2069,modifier_production_cost_rail_way_factor: R+10000000.00%!
+2070,Maximum Railways level: G+100000!
+2071,Maximum Railways level: G+100000!
+2072,modifier_rail_way_unknown_max_level_terrain_limit: G+100000!
+2073,modifier_state_rail_way_unknown_max_level_terrain_limit: G+100000!
+2074,Maximum Railways level in YOcean!: G+100000!
+2075,Maximum Railways level in YOcean!: G+100000!
+2076,Maximum Railways level in YLake!: G+100000!
+2077,Maximum Railways level in YLake!: G+100000!
+2078,Maximum Railways level in YForest!: G+100000!
+2079,Maximum Railways level in YForest!: G+100000!
+2080,Maximum Railways level in YHills!: G+100000!
+2081,Maximum Railways level in YHills!: G+100000!
+2082,Maximum Railways level in YMountain!: G+100000!
+2083,Maximum Railways level in YMountain!: G+100000!
+2084,Maximum Railways level in YPlains!: G+100000!
+2085,Maximum Railways level in YPlains!: G+100000!
+2086,Maximum Railways level in YUrban!: G+100000!
+2087,Maximum Railways level in YUrban!: G+100000!
+2088,Maximum Railways level in YJungle!: G+100000!
+2089,Maximum Railways level in YJungle!: G+100000!
+2090,Maximum Railways level in YMarsh!: G+100000!
+2091,Maximum Railways level in YMarsh!: G+100000!
+2092,Maximum Railways level in YDesert!: G+100000!
+2093,Maximum Railways level in YDesert!: G+100000!
+2094,Maximum Railways level in YFjords and Archipelagos!: G+100000!
+2095,Maximum Railways level in YFjords and Archipelagos!: G+100000!
+2096,Maximum Railways level in YShallow Sea!: G+100000!
+2097,Maximum Railways level in YShallow Sea!: G+100000!
+2098,Maximum Railways level in YDeep Oceans!: G+100000!
+2099,Maximum Railways level in YDeep Oceans!: G+100000!
+2100,YNaval Facility! construction speed: G+10000000.00%!
+2101,modifier_state_production_speed_naval_facility_factor: G+10000000.00%!
+2102,modifier_repair_speed_naval_facility_factor: G+10000000.00%!
+2103,modifier_state_repair_speed_naval_facility_factor: G+10000000.00%!
+2104,modifier_production_cost_naval_facility_factor: R+10000000.00%!
+2105,modifier_naval_facility_max_level_terrain_limit: G+100000!
+2106,modifier_state_naval_facility_max_level_terrain_limit: G+100000!
+2107,modifier_naval_facility_unknown_max_level_terrain_limit: G+100000!
+2108,modifier_state_naval_facility_unknown_max_level_terrain_limit: G+100000!
+2109,modifier_naval_facility_ocean_max_level_terrain_limit: G+100000!
+2110,modifier_state_naval_facility_ocean_max_level_terrain_limit: G+100000!
+2111,modifier_naval_facility_lakes_max_level_terrain_limit: G+100000!
+2112,modifier_state_naval_facility_lakes_max_level_terrain_limit: G+100000!
+2113,modifier_naval_facility_forest_max_level_terrain_limit: G+100000!
+2114,modifier_state_naval_facility_forest_max_level_terrain_limit: G+100000!
+2115,modifier_naval_facility_hills_max_level_terrain_limit: G+100000!
+2116,modifier_state_naval_facility_hills_max_level_terrain_limit: G+100000!
+2117,modifier_naval_facility_mountain_max_level_terrain_limit: G+100000!
+2118,modifier_state_naval_facility_mountain_max_level_terrain_limit: G+100000!
+2119,modifier_naval_facility_plains_max_level_terrain_limit: G+100000!
+2120,modifier_state_naval_facility_plains_max_level_terrain_limit: G+100000!
+2121,modifier_naval_facility_urban_max_level_terrain_limit: G+100000!
+2122,modifier_state_naval_facility_urban_max_level_terrain_limit: G+100000!
+2123,modifier_naval_facility_jungle_max_level_terrain_limit: G+100000!
+2124,modifier_state_naval_facility_jungle_max_level_terrain_limit: G+100000!
+2125,modifier_naval_facility_marsh_max_level_terrain_limit: G+100000!
+2126,modifier_state_naval_facility_marsh_max_level_terrain_limit: G+100000!
+2127,modifier_naval_facility_desert_max_level_terrain_limit: G+100000!
+2128,modifier_state_naval_facility_desert_max_level_terrain_limit: G+100000!
+2129,modifier_naval_facility_water_fjords_max_level_terrain_limit: G+100000!
+2130,modifier_state_naval_facility_water_fjords_max_level_terrain_limit: G+100000!
+2131,modifier_naval_facility_water_shallow_sea_max_level_terrain_limit: G+100000!
+2132,modifier_state_naval_facility_water_shallow_sea_max_level_terrain_limit: G+100000!
+2133,modifier_naval_facility_water_deep_ocean_max_level_terrain_limit: G+100000!
+2134,modifier_state_naval_facility_water_deep_ocean_max_level_terrain_limit: G+100000!
+2135,YNaval Base! construction speed: G+10000000.00%!
+2136,YNaval Base! construction speed: G+10000000.00%!
+2137,modifier_repair_speed_naval_base_factor: G+10000000.00%!
+2138,modifier_state_repair_speed_naval_base_factor: G+10000000.00%!
+2139,modifier_production_cost_naval_base_factor: R+10000000.00%!
+2140,Maximum Naval Base level: G+100000!
+2141,Maximum Naval Base level: G+100000!
+2142,modifier_naval_base_unknown_max_level_terrain_limit: G+100000!
+2143,modifier_state_naval_base_unknown_max_level_terrain_limit: G+100000!
+2144,Maximum Naval Base level in YOcean!: G+100000!
+2145,Maximum Naval Base level in YOcean!: G+100000!
+2146,Maximum Naval Base level in YLake!: G+100000!
+2147,Maximum Naval Base level in YLake!: G+100000!
+2148,Maximum Naval Base level in YForest!: G+100000!
+2149,Maximum Naval Base level in YForest!: G+100000!
+2150,Maximum Naval Base level in YHills!: G+100000!
+2151,Maximum Naval Base level in YHills!: G+100000!
+2152,Maximum Naval Base level in YMountain!: G+100000!
+2153,Maximum Naval Base level in YMountain!: G+100000!
+2154,Maximum Naval Base level in YPlains!: G+100000!
+2155,Maximum Naval Base level in YPlains!: G+100000!
+2156,Maximum Naval Base level in YUrban!: G+100000!
+2157,Maximum Naval Base level in YUrban!: G+100000!
+2158,Maximum Naval Base level in YJungle!: G+100000!
+2159,Maximum Naval Base level in YJungle!: G+100000!
+2160,Maximum Naval Base level in YMarsh!: G+100000!
+2161,Maximum Naval Base level in YMarsh!: G+100000!
+2162,Maximum Naval Base level in YDesert!: G+100000!
+2163,Maximum Naval Base level in YDesert!: G+100000!
+2164,Maximum Naval Base level in YFjords and Archipelagos!: G+100000!
+2165,Maximum Naval Base level in YFjords and Archipelagos!: G+100000!
+2166,Maximum Naval Base level in YShallow Sea!: G+100000!
+2167,Maximum Naval Base level in YShallow Sea!: G+100000!
+2168,Maximum Naval Base level in YDeep Oceans!: G+100000!
+2169,Maximum Naval Base level in YDeep Oceans!: G+100000!
+2170,YLand Fort! construction speed: G+10000000.00%!
+2171,YLand Fort! construction speed: G+10000000.00%!
+2172,Land Fort Repair Speed: G+10000000.00%!
+2173,Local YLand Fort! Repair Speed: G+10000000.00%!
+2174,modifier_production_cost_bunker_factor: R+10000000.00%!
+2175,Maximum Land Fort level: G+100000!
+2176,Maximum Land Fort level: G+100000!
+2177,modifier_bunker_unknown_max_level_terrain_limit: G+100000!
+2178,modifier_state_bunker_unknown_max_level_terrain_limit: G+100000!
+2179,Maximum Land Fort level in YOcean!: G+100000!
+2180,Maximum Land Fort level in YOcean!: G+100000!
+2181,Maximum Land Fort level in YLake!: G+100000!
+2182,Maximum Land Fort level in YLake!: G+100000!
+2183,Maximum Land Fort level in YForest!: G+100000!
+2184,Maximum Land Fort level in YForest!: G+100000!
+2185,Maximum Land Fort level in YHills!: G+100000!
+2186,Maximum Land Fort level in YHills!: G+100000!
+2187,Maximum Land Fort level in YMountain!: G+100000!
+2188,Maximum Land Fort level in YMountain!: G+100000!
+2189,Maximum Land Fort level in YPlains!: G+100000!
+2190,Maximum Land Fort level in YPlains!: G+100000!
+2191,Maximum Land Fort level in YUrban!: G+100000!
+2192,Maximum Land Fort level in YUrban!: G+100000!
+2193,Maximum Land Fort level in YJungle!: G+100000!
+2194,Maximum Land Fort level in YJungle!: G+100000!
+2195,Maximum Land Fort level in YMarsh!: G+100000!
+2196,Maximum Land Fort level in YMarsh!: G+100000!
+2197,Maximum Land Fort level in YDesert!: G+100000!
+2198,Maximum Land Fort level in YDesert!: G+100000!
+2199,Maximum Land Fort level in YFjords and Archipelagos!: G+100000!
+2200,Maximum Land Fort level in YFjords and Archipelagos!: G+100000!
+2201,Maximum Land Fort level in YShallow Sea!: G+100000!
+2202,Maximum Land Fort level in YShallow Sea!: G+100000!
+2203,Maximum Land Fort level in YDeep Oceans!: G+100000!
+2204,Maximum Land Fort level in YDeep Oceans!: G+100000!
+2205,YCoastal Fort! construction speed: G+10000000.00%!
+2206,YCoastal Fort! construction speed: G+10000000.00%!
+2207,modifier_repair_speed_coastal_bunker_factor: G+10000000.00%!
+2208,modifier_state_repair_speed_coastal_bunker_factor: G+10000000.00%!
+2209,modifier_production_cost_coastal_bunker_factor: R+10000000.00%!
+2210,Maximum Coastal Fort level: G+100000!
+2211,Maximum Coastal Fort level: G+100000!
+2212,modifier_coastal_bunker_unknown_max_level_terrain_limit: G+100000!
+2213,modifier_state_coastal_bunker_unknown_max_level_terrain_limit: G+100000!
+2214,Maximum Coastal Fort level in YOcean!: G+100000!
+2215,Maximum Coastal Fort level in YOcean!: G+100000!
+2216,Maximum Coastal Fort level in YLake!: G+100000!
+2217,Maximum Coastal Fort level in YLake!: G+100000!
+2218,Maximum Coastal Fort level in YForest!: G+100000!
+2219,Maximum Coastal Fort level in YForest!: G+100000!
+2220,Maximum Coastal Fort level in YHills!: G+100000!
+2221,Maximum Coastal Fort level in YHills!: G+100000!
+2222,Maximum Coastal Fort level in YMountain!: G+100000!
+2223,Maximum Coastal Fort level in YMountain!: G+100000!
+2224,Maximum Coastal Fort level in YPlains!: G+100000!
+2225,Maximum Coastal Fort level in YPlains!: G+100000!
+2226,Maximum Coastal Fort level in YUrban!: G+100000!
+2227,Maximum Coastal Fort level in YUrban!: G+100000!
+2228,Maximum Coastal Fort level in YJungle!: G+100000!
+2229,Maximum Coastal Fort level in YJungle!: G+100000!
+2230,Maximum Coastal Fort level in YMarsh!: G+100000!
+2231,Maximum Coastal Fort level in YMarsh!: G+100000!
+2232,Maximum Coastal Fort level in YDesert!: G+100000!
+2233,Maximum Coastal Fort level in YDesert!: G+100000!
+2234,Maximum Coastal Fort level in YFjords and Archipelagos!: G+100000!
+2235,Maximum Coastal Fort level in YFjords and Archipelagos!: G+100000!
+2236,Maximum Coastal Fort level in YShallow Sea!: G+100000!
+2237,Maximum Coastal Fort level in YShallow Sea!: G+100000!
+2238,Maximum Coastal Fort level in YDeep Oceans!: G+100000!
+2239,Maximum Coastal Fort level in YDeep Oceans!: G+100000!
+2240,modifier_production_speed_stronghold_network_factor: G+10000000.00%!
+2241,YStronghold Network! construction speed: G+10000000.00%!
+2242,modifier_repair_speed_stronghold_network_factor: G+10000000.00%!
+2243,modifier_state_repair_speed_stronghold_network_factor: G+10000000.00%!
+2244,modifier_production_cost_stronghold_network_factor: R+10000000.00%!
+2245,modifier_stronghold_network_max_level_terrain_limit: G+100000!
+2246,modifier_state_stronghold_network_max_level_terrain_limit: G+100000!
+2247,modifier_stronghold_network_unknown_max_level_terrain_limit: G+100000!
+2248,modifier_state_stronghold_network_unknown_max_level_terrain_limit: G+100000!
+2249,modifier_stronghold_network_ocean_max_level_terrain_limit: G+100000!
+2250,modifier_state_stronghold_network_ocean_max_level_terrain_limit: G+100000!
+2251,modifier_stronghold_network_lakes_max_level_terrain_limit: G+100000!
+2252,modifier_state_stronghold_network_lakes_max_level_terrain_limit: G+100000!
+2253,modifier_stronghold_network_forest_max_level_terrain_limit: G+100000!
+2254,modifier_state_stronghold_network_forest_max_level_terrain_limit: G+100000!
+2255,modifier_stronghold_network_hills_max_level_terrain_limit: G+100000!
+2256,modifier_state_stronghold_network_hills_max_level_terrain_limit: G+100000!
+2257,modifier_stronghold_network_mountain_max_level_terrain_limit: G+100000!
+2258,modifier_state_stronghold_network_mountain_max_level_terrain_limit: G+100000!
+2259,modifier_stronghold_network_plains_max_level_terrain_limit: G+100000!
+2260,modifier_state_stronghold_network_plains_max_level_terrain_limit: G+100000!
+2261,modifier_stronghold_network_urban_max_level_terrain_limit: G+100000!
+2262,modifier_state_stronghold_network_urban_max_level_terrain_limit: G+100000!
+2263,modifier_stronghold_network_jungle_max_level_terrain_limit: G+100000!
+2264,modifier_state_stronghold_network_jungle_max_level_terrain_limit: G+100000!
+2265,modifier_stronghold_network_marsh_max_level_terrain_limit: G+100000!
+2266,modifier_state_stronghold_network_marsh_max_level_terrain_limit: G+100000!
+2267,modifier_stronghold_network_desert_max_level_terrain_limit: G+100000!
+2268,modifier_state_stronghold_network_desert_max_level_terrain_limit: G+100000!
+2269,modifier_stronghold_network_water_fjords_max_level_terrain_limit: G+100000!
+2270,modifier_state_stronghold_network_water_fjords_max_level_terrain_limit: G+100000!
+2271,modifier_stronghold_network_water_shallow_sea_max_level_terrain_limit: G+100000!
+2272,modifier_state_stronghold_network_water_shallow_sea_max_level_terrain_limit: G+100000!
+2273,modifier_stronghold_network_water_deep_ocean_max_level_terrain_limit: G+100000!
+2274,modifier_state_stronghold_network_water_deep_ocean_max_level_terrain_limit: G+100000!
+2275,YDockyard! construction speed: G+10000000.00%!
+2276,YNaval Dockyard! construction speed: G+10000000.00%!
+2277,modifier_repair_speed_dockyard_factor: G+10000000.00%!
+2278,modifier_state_repair_speed_dockyard_factor: G+10000000.00%!
+2279,modifier_production_cost_dockyard_factor: R+10000000.00%!
+2280,modifier_dockyard_max_level_terrain_limit: G+100000!
+2281,modifier_state_dockyard_max_level_terrain_limit: G+100000!
+2282,modifier_dockyard_unknown_max_level_terrain_limit: G+100000!
+2283,modifier_state_dockyard_unknown_max_level_terrain_limit: G+100000!
+2284,modifier_dockyard_ocean_max_level_terrain_limit: G+100000!
+2285,modifier_state_dockyard_ocean_max_level_terrain_limit: G+100000!
+2286,modifier_dockyard_lakes_max_level_terrain_limit: G+100000!
+2287,modifier_state_dockyard_lakes_max_level_terrain_limit: G+100000!
+2288,modifier_dockyard_forest_max_level_terrain_limit: G+100000!
+2289,modifier_state_dockyard_forest_max_level_terrain_limit: G+100000!
+2290,modifier_dockyard_hills_max_level_terrain_limit: G+100000!
+2291,modifier_state_dockyard_hills_max_level_terrain_limit: G+100000!
+2292,modifier_dockyard_mountain_max_level_terrain_limit: G+100000!
+2293,modifier_state_dockyard_mountain_max_level_terrain_limit: G+100000!
+2294,modifier_dockyard_plains_max_level_terrain_limit: G+100000!
+2295,modifier_state_dockyard_plains_max_level_terrain_limit: G+100000!
+2296,modifier_dockyard_urban_max_level_terrain_limit: G+100000!
+2297,modifier_state_dockyard_urban_max_level_terrain_limit: G+100000!
+2298,modifier_dockyard_jungle_max_level_terrain_limit: G+100000!
+2299,modifier_state_dockyard_jungle_max_level_terrain_limit: G+100000!
+2300,modifier_dockyard_marsh_max_level_terrain_limit: G+100000!
+2301,modifier_state_dockyard_marsh_max_level_terrain_limit: G+100000!
+2302,modifier_dockyard_desert_max_level_terrain_limit: G+100000!
+2303,modifier_state_dockyard_desert_max_level_terrain_limit: G+100000!
+2304,modifier_dockyard_water_fjords_max_level_terrain_limit: G+100000!
+2305,modifier_state_dockyard_water_fjords_max_level_terrain_limit: G+100000!
+2306,modifier_dockyard_water_shallow_sea_max_level_terrain_limit: G+100000!
+2307,modifier_state_dockyard_water_shallow_sea_max_level_terrain_limit: G+100000!
+2308,modifier_dockyard_water_deep_ocean_max_level_terrain_limit: G+100000!
+2309,modifier_state_dockyard_water_deep_ocean_max_level_terrain_limit: G+100000!
+2310,YAnti Air! construction speed: G+10000000.00%!
+2311,YAnti-Air! construction speed: G+10000000.00%!
+2312,modifier_repair_speed_anti_air_building_factor: G+10000000.00%!
+2313,modifier_state_repair_speed_anti_air_building_factor: G+10000000.00%!
+2314,modifier_production_cost_anti_air_building_factor: R+10000000.00%!
+2315,modifier_anti_air_building_max_level_terrain_limit: G+100000!
+2316,modifier_state_anti_air_building_max_level_terrain_limit: G+100000!
+2317,modifier_anti_air_building_unknown_max_level_terrain_limit: G+100000!
+2318,modifier_state_anti_air_building_unknown_max_level_terrain_limit: G+100000!
+2319,modifier_anti_air_building_ocean_max_level_terrain_limit: G+100000!
+2320,modifier_state_anti_air_building_ocean_max_level_terrain_limit: G+100000!
+2321,modifier_anti_air_building_lakes_max_level_terrain_limit: G+100000!
+2322,modifier_state_anti_air_building_lakes_max_level_terrain_limit: G+100000!
+2323,modifier_anti_air_building_forest_max_level_terrain_limit: G+100000!
+2324,modifier_state_anti_air_building_forest_max_level_terrain_limit: G+100000!
+2325,modifier_anti_air_building_hills_max_level_terrain_limit: G+100000!
+2326,modifier_state_anti_air_building_hills_max_level_terrain_limit: G+100000!
+2327,modifier_anti_air_building_mountain_max_level_terrain_limit: G+100000!
+2328,modifier_state_anti_air_building_mountain_max_level_terrain_limit: G+100000!
+2329,modifier_anti_air_building_plains_max_level_terrain_limit: G+100000!
+2330,modifier_state_anti_air_building_plains_max_level_terrain_limit: G+100000!
+2331,modifier_anti_air_building_urban_max_level_terrain_limit: G+100000!
+2332,modifier_state_anti_air_building_urban_max_level_terrain_limit: G+100000!
+2333,modifier_anti_air_building_jungle_max_level_terrain_limit: G+100000!
+2334,modifier_state_anti_air_building_jungle_max_level_terrain_limit: G+100000!
+2335,modifier_anti_air_building_marsh_max_level_terrain_limit: G+100000!
+2336,modifier_state_anti_air_building_marsh_max_level_terrain_limit: G+100000!
+2337,modifier_anti_air_building_desert_max_level_terrain_limit: G+100000!
+2338,modifier_state_anti_air_building_desert_max_level_terrain_limit: G+100000!
+2339,modifier_anti_air_building_water_fjords_max_level_terrain_limit: G+100000!
+2340,modifier_state_anti_air_building_water_fjords_max_level_terrain_limit: G+100000!
+2341,modifier_anti_air_building_water_shallow_sea_max_level_terrain_limit: G+100000!
+2342,modifier_state_anti_air_building_water_shallow_sea_max_level_terrain_limit: G+100000!
+2343,modifier_anti_air_building_water_deep_ocean_max_level_terrain_limit: G+100000!
+2344,modifier_state_anti_air_building_water_deep_ocean_max_level_terrain_limit: G+100000!
+2345,YRefinery! construction speed: G+10000000.00%!
+2346,YSynthetic Refinery! construction speed: G+10000000.00%!
+2347,modifier_repair_speed_synthetic_refinery_factor: G+10000000.00%!
+2348,modifier_state_repair_speed_synthetic_refinery_factor: G+10000000.00%!
+2349,modifier_production_cost_synthetic_refinery_factor: R+10000000.00%!
+2350,modifier_synthetic_refinery_max_level_terrain_limit: G+100000!
+2351,modifier_state_synthetic_refinery_max_level_terrain_limit: G+100000!
+2352,modifier_synthetic_refinery_unknown_max_level_terrain_limit: G+100000!
+2353,modifier_state_synthetic_refinery_unknown_max_level_terrain_limit: G+100000!
+2354,modifier_synthetic_refinery_ocean_max_level_terrain_limit: G+100000!
+2355,modifier_state_synthetic_refinery_ocean_max_level_terrain_limit: G+100000!
+2356,modifier_synthetic_refinery_lakes_max_level_terrain_limit: G+100000!
+2357,modifier_state_synthetic_refinery_lakes_max_level_terrain_limit: G+100000!
+2358,modifier_synthetic_refinery_forest_max_level_terrain_limit: G+100000!
+2359,modifier_state_synthetic_refinery_forest_max_level_terrain_limit: G+100000!
+2360,modifier_synthetic_refinery_hills_max_level_terrain_limit: G+100000!
+2361,modifier_state_synthetic_refinery_hills_max_level_terrain_limit: G+100000!
+2362,modifier_synthetic_refinery_mountain_max_level_terrain_limit: G+100000!
+2363,modifier_state_synthetic_refinery_mountain_max_level_terrain_limit: G+100000!
+2364,modifier_synthetic_refinery_plains_max_level_terrain_limit: G+100000!
+2365,modifier_state_synthetic_refinery_plains_max_level_terrain_limit: G+100000!
+2366,modifier_synthetic_refinery_urban_max_level_terrain_limit: G+100000!
+2367,modifier_state_synthetic_refinery_urban_max_level_terrain_limit: G+100000!
+2368,modifier_synthetic_refinery_jungle_max_level_terrain_limit: G+100000!
+2369,modifier_state_synthetic_refinery_jungle_max_level_terrain_limit: G+100000!
+2370,modifier_synthetic_refinery_marsh_max_level_terrain_limit: G+100000!
+2371,modifier_state_synthetic_refinery_marsh_max_level_terrain_limit: G+100000!
+2372,modifier_synthetic_refinery_desert_max_level_terrain_limit: G+100000!
+2373,modifier_state_synthetic_refinery_desert_max_level_terrain_limit: G+100000!
+2374,modifier_synthetic_refinery_water_fjords_max_level_terrain_limit: G+100000!
+2375,modifier_state_synthetic_refinery_water_fjords_max_level_terrain_limit: G+100000!
+2376,modifier_synthetic_refinery_water_shallow_sea_max_level_terrain_limit: G+100000!
+2377,modifier_state_synthetic_refinery_water_shallow_sea_max_level_terrain_limit: G+100000!
+2378,modifier_synthetic_refinery_water_deep_ocean_max_level_terrain_limit: G+100000!
+2379,modifier_state_synthetic_refinery_water_deep_ocean_max_level_terrain_limit: G+100000!
+2380,YFuel Silo! construction speed: G+10000000.00%!
+2381,YFuel Silo! construction speed: G+10000000.00%!
+2382,modifier_repair_speed_fuel_silo_factor: G+10000000.00%!
+2383,modifier_state_repair_speed_fuel_silo_factor: G+10000000.00%!
+2384,modifier_production_cost_fuel_silo_factor: R+10000000.00%!
+2385,modifier_fuel_silo_max_level_terrain_limit: G+100000!
+2386,modifier_state_fuel_silo_max_level_terrain_limit: G+100000!
+2387,modifier_fuel_silo_unknown_max_level_terrain_limit: G+100000!
+2388,modifier_state_fuel_silo_unknown_max_level_terrain_limit: G+100000!
+2389,modifier_fuel_silo_ocean_max_level_terrain_limit: G+100000!
+2390,modifier_state_fuel_silo_ocean_max_level_terrain_limit: G+100000!
+2391,modifier_fuel_silo_lakes_max_level_terrain_limit: G+100000!
+2392,modifier_state_fuel_silo_lakes_max_level_terrain_limit: G+100000!
+2393,modifier_fuel_silo_forest_max_level_terrain_limit: G+100000!
+2394,modifier_state_fuel_silo_forest_max_level_terrain_limit: G+100000!
+2395,modifier_fuel_silo_hills_max_level_terrain_limit: G+100000!
+2396,modifier_state_fuel_silo_hills_max_level_terrain_limit: G+100000!
+2397,modifier_fuel_silo_mountain_max_level_terrain_limit: G+100000!
+2398,modifier_state_fuel_silo_mountain_max_level_terrain_limit: G+100000!
+2399,modifier_fuel_silo_plains_max_level_terrain_limit: G+100000!
+2400,modifier_state_fuel_silo_plains_max_level_terrain_limit: G+100000!
+2401,modifier_fuel_silo_urban_max_level_terrain_limit: G+100000!
+2402,modifier_state_fuel_silo_urban_max_level_terrain_limit: G+100000!
+2403,modifier_fuel_silo_jungle_max_level_terrain_limit: G+100000!
+2404,modifier_state_fuel_silo_jungle_max_level_terrain_limit: G+100000!
+2405,modifier_fuel_silo_marsh_max_level_terrain_limit: G+100000!
+2406,modifier_state_fuel_silo_marsh_max_level_terrain_limit: G+100000!
+2407,modifier_fuel_silo_desert_max_level_terrain_limit: G+100000!
+2408,modifier_state_fuel_silo_desert_max_level_terrain_limit: G+100000!
+2409,modifier_fuel_silo_water_fjords_max_level_terrain_limit: G+100000!
+2410,modifier_state_fuel_silo_water_fjords_max_level_terrain_limit: G+100000!
+2411,modifier_fuel_silo_water_shallow_sea_max_level_terrain_limit: G+100000!
+2412,modifier_state_fuel_silo_water_shallow_sea_max_level_terrain_limit: G+100000!
+2413,modifier_fuel_silo_water_deep_ocean_max_level_terrain_limit: G+100000!
+2414,modifier_state_fuel_silo_water_deep_ocean_max_level_terrain_limit: G+100000!
+2415,YRadar Station! construction speed: G+10000000.00%!
+2416,YRadar Station! construction speed: G+10000000.00%!
+2417,modifier_repair_speed_radar_station_factor: G+10000000.00%!
+2418,modifier_state_repair_speed_radar_station_factor: G+10000000.00%!
+2419,modifier_production_cost_radar_station_factor: R+10000000.00%!
+2420,modifier_radar_station_max_level_terrain_limit: G+100000!
+2421,modifier_state_radar_station_max_level_terrain_limit: G+100000!
+2422,modifier_radar_station_unknown_max_level_terrain_limit: G+100000!
+2423,modifier_state_radar_station_unknown_max_level_terrain_limit: G+100000!
+2424,modifier_radar_station_ocean_max_level_terrain_limit: G+100000!
+2425,modifier_state_radar_station_ocean_max_level_terrain_limit: G+100000!
+2426,modifier_radar_station_lakes_max_level_terrain_limit: G+100000!
+2427,modifier_state_radar_station_lakes_max_level_terrain_limit: G+100000!
+2428,modifier_radar_station_forest_max_level_terrain_limit: G+100000!
+2429,modifier_state_radar_station_forest_max_level_terrain_limit: G+100000!
+2430,modifier_radar_station_hills_max_level_terrain_limit: G+100000!
+2431,modifier_state_radar_station_hills_max_level_terrain_limit: G+100000!
+2432,modifier_radar_station_mountain_max_level_terrain_limit: G+100000!
+2433,modifier_state_radar_station_mountain_max_level_terrain_limit: G+100000!
+2434,modifier_radar_station_plains_max_level_terrain_limit: G+100000!
+2435,modifier_state_radar_station_plains_max_level_terrain_limit: G+100000!
+2436,modifier_radar_station_urban_max_level_terrain_limit: G+100000!
+2437,modifier_state_radar_station_urban_max_level_terrain_limit: G+100000!
+2438,modifier_radar_station_jungle_max_level_terrain_limit: G+100000!
+2439,modifier_state_radar_station_jungle_max_level_terrain_limit: G+100000!
+2440,modifier_radar_station_marsh_max_level_terrain_limit: G+100000!
+2441,modifier_state_radar_station_marsh_max_level_terrain_limit: G+100000!
+2442,modifier_radar_station_desert_max_level_terrain_limit: G+100000!
+2443,modifier_state_radar_station_desert_max_level_terrain_limit: G+100000!
+2444,modifier_radar_station_water_fjords_max_level_terrain_limit: G+100000!
+2445,modifier_state_radar_station_water_fjords_max_level_terrain_limit: G+100000!
+2446,modifier_radar_station_water_shallow_sea_max_level_terrain_limit: G+100000!
+2447,modifier_state_radar_station_water_shallow_sea_max_level_terrain_limit: G+100000!
+2448,modifier_radar_station_water_deep_ocean_max_level_terrain_limit: G+100000!
+2449,modifier_state_radar_station_water_deep_ocean_max_level_terrain_limit: G+100000!
+2450,modifier_production_speed_mega_gun_emplacement_factor: G+10000000.00%!
+2451,modifier_state_production_speed_mega_gun_emplacement_factor: G+10000000.00%!
+2452,modifier_repair_speed_mega_gun_emplacement_factor: G+10000000.00%!
+2453,modifier_state_repair_speed_mega_gun_emplacement_factor: G+10000000.00%!
+2454,modifier_production_cost_mega_gun_emplacement_factor: R+10000000.00%!
+2455,modifier_mega_gun_emplacement_max_level_terrain_limit: G+100000!
+2456,modifier_state_mega_gun_emplacement_max_level_terrain_limit: G+100000!
+2457,modifier_mega_gun_emplacement_unknown_max_level_terrain_limit: G+100000!
+2458,modifier_state_mega_gun_emplacement_unknown_max_level_terrain_limit: G+100000!
+2459,modifier_mega_gun_emplacement_ocean_max_level_terrain_limit: G+100000!
+2460,modifier_state_mega_gun_emplacement_ocean_max_level_terrain_limit: G+100000!
+2461,modifier_mega_gun_emplacement_lakes_max_level_terrain_limit: G+100000!
+2462,modifier_state_mega_gun_emplacement_lakes_max_level_terrain_limit: G+100000!
+2463,modifier_mega_gun_emplacement_forest_max_level_terrain_limit: G+100000!
+2464,modifier_state_mega_gun_emplacement_forest_max_level_terrain_limit: G+100000!
+2465,modifier_mega_gun_emplacement_hills_max_level_terrain_limit: G+100000!
+2466,modifier_state_mega_gun_emplacement_hills_max_level_terrain_limit: G+100000!
+2467,modifier_mega_gun_emplacement_mountain_max_level_terrain_limit: G+100000!
+2468,modifier_state_mega_gun_emplacement_mountain_max_level_terrain_limit: G+100000!
+2469,modifier_mega_gun_emplacement_plains_max_level_terrain_limit: G+100000!
+2470,modifier_state_mega_gun_emplacement_plains_max_level_terrain_limit: G+100000!
+2471,modifier_mega_gun_emplacement_urban_max_level_terrain_limit: G+100000!
+2472,modifier_state_mega_gun_emplacement_urban_max_level_terrain_limit: G+100000!
+2473,modifier_mega_gun_emplacement_jungle_max_level_terrain_limit: G+100000!
+2474,modifier_state_mega_gun_emplacement_jungle_max_level_terrain_limit: G+100000!
+2475,modifier_mega_gun_emplacement_marsh_max_level_terrain_limit: G+100000!
+2476,modifier_state_mega_gun_emplacement_marsh_max_level_terrain_limit: G+100000!
+2477,modifier_mega_gun_emplacement_desert_max_level_terrain_limit: G+100000!
+2478,modifier_state_mega_gun_emplacement_desert_max_level_terrain_limit: G+100000!
+2479,modifier_mega_gun_emplacement_water_fjords_max_level_terrain_limit: G+100000!
+2480,modifier_state_mega_gun_emplacement_water_fjords_max_level_terrain_limit: G+100000!
+2481,modifier_mega_gun_emplacement_water_shallow_sea_max_level_terrain_limit: G+100000!
+2482,modifier_state_mega_gun_emplacement_water_shallow_sea_max_level_terrain_limit: G+100000!
+2483,modifier_mega_gun_emplacement_water_deep_ocean_max_level_terrain_limit: G+100000!
+2484,modifier_state_mega_gun_emplacement_water_deep_ocean_max_level_terrain_limit: G+100000!
+2485,YRocket Site! construction speed: G+10000000.00%!
+2486,YRocket Site! construction speed: G+10000000.00%!
+2487,modifier_repair_speed_rocket_site_factor: G+10000000.00%!
+2488,modifier_state_repair_speed_rocket_site_factor: G+10000000.00%!
+2489,modifier_production_cost_rocket_site_factor: R+10000000.00%!
+2490,modifier_rocket_site_max_level_terrain_limit: G+100000!
+2491,modifier_state_rocket_site_max_level_terrain_limit: G+100000!
+2492,modifier_rocket_site_unknown_max_level_terrain_limit: G+100000!
+2493,modifier_state_rocket_site_unknown_max_level_terrain_limit: G+100000!
+2494,modifier_rocket_site_ocean_max_level_terrain_limit: G+100000!
+2495,modifier_state_rocket_site_ocean_max_level_terrain_limit: G+100000!
+2496,modifier_rocket_site_lakes_max_level_terrain_limit: G+100000!
+2497,modifier_state_rocket_site_lakes_max_level_terrain_limit: G+100000!
+2498,modifier_rocket_site_forest_max_level_terrain_limit: G+100000!
+2499,modifier_state_rocket_site_forest_max_level_terrain_limit: G+100000!
+2500,modifier_rocket_site_hills_max_level_terrain_limit: G+100000!
+2501,modifier_state_rocket_site_hills_max_level_terrain_limit: G+100000!
+2502,modifier_rocket_site_mountain_max_level_terrain_limit: G+100000!
+2503,modifier_state_rocket_site_mountain_max_level_terrain_limit: G+100000!
+2504,modifier_rocket_site_plains_max_level_terrain_limit: G+100000!
+2505,modifier_state_rocket_site_plains_max_level_terrain_limit: G+100000!
+2506,modifier_rocket_site_urban_max_level_terrain_limit: G+100000!
+2507,modifier_state_rocket_site_urban_max_level_terrain_limit: G+100000!
+2508,modifier_rocket_site_jungle_max_level_terrain_limit: G+100000!
+2509,modifier_state_rocket_site_jungle_max_level_terrain_limit: G+100000!
+2510,modifier_rocket_site_marsh_max_level_terrain_limit: G+100000!
+2511,modifier_state_rocket_site_marsh_max_level_terrain_limit: G+100000!
+2512,modifier_rocket_site_desert_max_level_terrain_limit: G+100000!
+2513,modifier_state_rocket_site_desert_max_level_terrain_limit: G+100000!
+2514,modifier_rocket_site_water_fjords_max_level_terrain_limit: G+100000!
+2515,modifier_state_rocket_site_water_fjords_max_level_terrain_limit: G+100000!
+2516,modifier_rocket_site_water_shallow_sea_max_level_terrain_limit: G+100000!
+2517,modifier_state_rocket_site_water_shallow_sea_max_level_terrain_limit: G+100000!
+2518,modifier_rocket_site_water_deep_ocean_max_level_terrain_limit: G+100000!
+2519,modifier_state_rocket_site_water_deep_ocean_max_level_terrain_limit: G+100000!
+2520,YNaval Supply Hub! construction speed: G+10000000.00%!
+2521,modifier_state_production_speed_naval_supply_hub_factor: G+10000000.00%!
+2522,modifier_repair_speed_naval_supply_hub_factor: G+10000000.00%!
+2523,modifier_state_repair_speed_naval_supply_hub_factor: G+10000000.00%!
+2524,modifier_production_cost_naval_supply_hub_factor: R+10000000.00%!
+2525,modifier_naval_supply_hub_max_level_terrain_limit: G+100000!
+2526,modifier_state_naval_supply_hub_max_level_terrain_limit: G+100000!
+2527,modifier_naval_supply_hub_unknown_max_level_terrain_limit: G+100000!
+2528,modifier_state_naval_supply_hub_unknown_max_level_terrain_limit: G+100000!
+2529,modifier_naval_supply_hub_ocean_max_level_terrain_limit: G+100000!
+2530,modifier_state_naval_supply_hub_ocean_max_level_terrain_limit: G+100000!
+2531,modifier_naval_supply_hub_lakes_max_level_terrain_limit: G+100000!
+2532,modifier_state_naval_supply_hub_lakes_max_level_terrain_limit: G+100000!
+2533,modifier_naval_supply_hub_forest_max_level_terrain_limit: G+100000!
+2534,modifier_state_naval_supply_hub_forest_max_level_terrain_limit: G+100000!
+2535,modifier_naval_supply_hub_hills_max_level_terrain_limit: G+100000!
+2536,modifier_state_naval_supply_hub_hills_max_level_terrain_limit: G+100000!
+2537,modifier_naval_supply_hub_mountain_max_level_terrain_limit: G+100000!
+2538,modifier_state_naval_supply_hub_mountain_max_level_terrain_limit: G+100000!
+2539,modifier_naval_supply_hub_plains_max_level_terrain_limit: G+100000!
+2540,modifier_state_naval_supply_hub_plains_max_level_terrain_limit: G+100000!
+2541,modifier_naval_supply_hub_urban_max_level_terrain_limit: G+100000!
+2542,modifier_state_naval_supply_hub_urban_max_level_terrain_limit: G+100000!
+2543,modifier_naval_supply_hub_jungle_max_level_terrain_limit: G+100000!
+2544,modifier_state_naval_supply_hub_jungle_max_level_terrain_limit: G+100000!
+2545,modifier_naval_supply_hub_marsh_max_level_terrain_limit: G+100000!
+2546,modifier_state_naval_supply_hub_marsh_max_level_terrain_limit: G+100000!
+2547,modifier_naval_supply_hub_desert_max_level_terrain_limit: G+100000!
+2548,modifier_state_naval_supply_hub_desert_max_level_terrain_limit: G+100000!
+2549,modifier_naval_supply_hub_water_fjords_max_level_terrain_limit: G+100000!
+2550,modifier_state_naval_supply_hub_water_fjords_max_level_terrain_limit: G+100000!
+2551,modifier_naval_supply_hub_water_shallow_sea_max_level_terrain_limit: G+100000!
+2552,modifier_state_naval_supply_hub_water_shallow_sea_max_level_terrain_limit: G+100000!
+2553,modifier_naval_supply_hub_water_deep_ocean_max_level_terrain_limit: G+100000!
+2554,modifier_state_naval_supply_hub_water_deep_ocean_max_level_terrain_limit: G+100000!
+2555,YNaval Headquarters! construction speed: G+10000000.00%!
+2556,modifier_state_production_speed_naval_headquarters_factor: G+10000000.00%!
+2557,modifier_repair_speed_naval_headquarters_factor: G+10000000.00%!
+2558,modifier_state_repair_speed_naval_headquarters_factor: G+10000000.00%!
+2559,modifier_production_cost_naval_headquarters_factor: R+10000000.00%!
+2560,modifier_naval_headquarters_max_level_terrain_limit: G+100000!
+2561,modifier_state_naval_headquarters_max_level_terrain_limit: G+100000!
+2562,modifier_naval_headquarters_unknown_max_level_terrain_limit: G+100000!
+2563,modifier_state_naval_headquarters_unknown_max_level_terrain_limit: G+100000!
+2564,modifier_naval_headquarters_ocean_max_level_terrain_limit: G+100000!
+2565,modifier_state_naval_headquarters_ocean_max_level_terrain_limit: G+100000!
+2566,modifier_naval_headquarters_lakes_max_level_terrain_limit: G+100000!
+2567,modifier_state_naval_headquarters_lakes_max_level_terrain_limit: G+100000!
+2568,modifier_naval_headquarters_forest_max_level_terrain_limit: G+100000!
+2569,modifier_state_naval_headquarters_forest_max_level_terrain_limit: G+100000!
+2570,modifier_naval_headquarters_hills_max_level_terrain_limit: G+100000!
+2571,modifier_state_naval_headquarters_hills_max_level_terrain_limit: G+100000!
+2572,modifier_naval_headquarters_mountain_max_level_terrain_limit: G+100000!
+2573,modifier_state_naval_headquarters_mountain_max_level_terrain_limit: G+100000!
+2574,modifier_naval_headquarters_plains_max_level_terrain_limit: G+100000!
+2575,modifier_state_naval_headquarters_plains_max_level_terrain_limit: G+100000!
+2576,modifier_naval_headquarters_urban_max_level_terrain_limit: G+100000!
+2577,modifier_state_naval_headquarters_urban_max_level_terrain_limit: G+100000!
+2578,modifier_naval_headquarters_jungle_max_level_terrain_limit: G+100000!
+2579,modifier_state_naval_headquarters_jungle_max_level_terrain_limit: G+100000!
+2580,modifier_naval_headquarters_marsh_max_level_terrain_limit: G+100000!
+2581,modifier_state_naval_headquarters_marsh_max_level_terrain_limit: G+100000!
+2582,modifier_naval_headquarters_desert_max_level_terrain_limit: G+100000!
+2583,modifier_state_naval_headquarters_desert_max_level_terrain_limit: G+100000!
+2584,modifier_naval_headquarters_water_fjords_max_level_terrain_limit: G+100000!
+2585,modifier_state_naval_headquarters_water_fjords_max_level_terrain_limit: G+100000!
+2586,modifier_naval_headquarters_water_shallow_sea_max_level_terrain_limit: G+100000!
+2587,modifier_state_naval_headquarters_water_shallow_sea_max_level_terrain_limit: G+100000!
+2588,modifier_naval_headquarters_water_deep_ocean_max_level_terrain_limit: G+100000!
+2589,modifier_state_naval_headquarters_water_deep_ocean_max_level_terrain_limit: G+100000!
+2590,YNuclear Reactor! construction speed: G+10000000.00%!
+2591,YNuclear Reactor! construction speed: G+10000000.00%!
+2592,modifier_repair_speed_nuclear_reactor_factor: G+10000000.00%!
+2593,modifier_state_repair_speed_nuclear_reactor_factor: G+10000000.00%!
+2594,modifier_production_cost_nuclear_reactor_factor: R+10000000.00%!
+2595,modifier_nuclear_reactor_max_level_terrain_limit: G+100000!
+2596,modifier_state_nuclear_reactor_max_level_terrain_limit: G+100000!
+2597,modifier_nuclear_reactor_unknown_max_level_terrain_limit: G+100000!
+2598,modifier_state_nuclear_reactor_unknown_max_level_terrain_limit: G+100000!
+2599,modifier_nuclear_reactor_ocean_max_level_terrain_limit: G+100000!
+2600,modifier_state_nuclear_reactor_ocean_max_level_terrain_limit: G+100000!
+2601,modifier_nuclear_reactor_lakes_max_level_terrain_limit: G+100000!
+2602,modifier_state_nuclear_reactor_lakes_max_level_terrain_limit: G+100000!
+2603,modifier_nuclear_reactor_forest_max_level_terrain_limit: G+100000!
+2604,modifier_state_nuclear_reactor_forest_max_level_terrain_limit: G+100000!
+2605,modifier_nuclear_reactor_hills_max_level_terrain_limit: G+100000!
+2606,modifier_state_nuclear_reactor_hills_max_level_terrain_limit: G+100000!
+2607,modifier_nuclear_reactor_mountain_max_level_terrain_limit: G+100000!
+2608,modifier_state_nuclear_reactor_mountain_max_level_terrain_limit: G+100000!
+2609,modifier_nuclear_reactor_plains_max_level_terrain_limit: G+100000!
+2610,modifier_state_nuclear_reactor_plains_max_level_terrain_limit: G+100000!
+2611,modifier_nuclear_reactor_urban_max_level_terrain_limit: G+100000!
+2612,modifier_state_nuclear_reactor_urban_max_level_terrain_limit: G+100000!
+2613,modifier_nuclear_reactor_jungle_max_level_terrain_limit: G+100000!
+2614,modifier_state_nuclear_reactor_jungle_max_level_terrain_limit: G+100000!
+2615,modifier_nuclear_reactor_marsh_max_level_terrain_limit: G+100000!
+2616,modifier_state_nuclear_reactor_marsh_max_level_terrain_limit: G+100000!
+2617,modifier_nuclear_reactor_desert_max_level_terrain_limit: G+100000!
+2618,modifier_state_nuclear_reactor_desert_max_level_terrain_limit: G+100000!
+2619,modifier_nuclear_reactor_water_fjords_max_level_terrain_limit: G+100000!
+2620,modifier_state_nuclear_reactor_water_fjords_max_level_terrain_limit: G+100000!
+2621,modifier_nuclear_reactor_water_shallow_sea_max_level_terrain_limit: G+100000!
+2622,modifier_state_nuclear_reactor_water_shallow_sea_max_level_terrain_limit: G+100000!
+2623,modifier_nuclear_reactor_water_deep_ocean_max_level_terrain_limit: G+100000!
+2624,modifier_state_nuclear_reactor_water_deep_ocean_max_level_terrain_limit: G+100000!
+2625,modifier_production_speed_nuclear_reactor_heavy_water_factor: G+10000000.00%!
+2626,modifier_state_production_speed_nuclear_reactor_heavy_water_factor: G+10000000.00%!
+2627,modifier_repair_speed_nuclear_reactor_heavy_water_factor: G+10000000.00%!
+2628,modifier_state_repair_speed_nuclear_reactor_heavy_water_factor: G+10000000.00%!
+2629,modifier_production_cost_nuclear_reactor_heavy_water_factor: R+10000000.00%!
+2630,modifier_nuclear_reactor_heavy_water_max_level_terrain_limit: G+100000!
+2631,modifier_state_nuclear_reactor_heavy_water_max_level_terrain_limit: G+100000!
+2632,modifier_nuclear_reactor_heavy_water_unknown_max_level_terrain_limit: G+100000!
+2633,modifier_state_nuclear_reactor_heavy_water_unknown_max_level_terrain_limit: G+100000!
+2634,modifier_nuclear_reactor_heavy_water_ocean_max_level_terrain_limit: G+100000!
+2635,modifier_state_nuclear_reactor_heavy_water_ocean_max_level_terrain_limit: G+100000!
+2636,modifier_nuclear_reactor_heavy_water_lakes_max_level_terrain_limit: G+100000!
+2637,modifier_state_nuclear_reactor_heavy_water_lakes_max_level_terrain_limit: G+100000!
+2638,modifier_nuclear_reactor_heavy_water_forest_max_level_terrain_limit: G+100000!
+2639,modifier_state_nuclear_reactor_heavy_water_forest_max_level_terrain_limit: G+100000!
+2640,modifier_nuclear_reactor_heavy_water_hills_max_level_terrain_limit: G+100000!
+2641,modifier_state_nuclear_reactor_heavy_water_hills_max_level_terrain_limit: G+100000!
+2642,modifier_nuclear_reactor_heavy_water_mountain_max_level_terrain_limit: G+100000!
+2643,modifier_state_nuclear_reactor_heavy_water_mountain_max_level_terrain_limit: G+100000!
+2644,modifier_nuclear_reactor_heavy_water_plains_max_level_terrain_limit: G+100000!
+2645,modifier_state_nuclear_reactor_heavy_water_plains_max_level_terrain_limit: G+100000!
+2646,modifier_nuclear_reactor_heavy_water_urban_max_level_terrain_limit: G+100000!
+2647,modifier_state_nuclear_reactor_heavy_water_urban_max_level_terrain_limit: G+100000!
+2648,modifier_nuclear_reactor_heavy_water_jungle_max_level_terrain_limit: G+100000!
+2649,modifier_state_nuclear_reactor_heavy_water_jungle_max_level_terrain_limit: G+100000!
+2650,modifier_nuclear_reactor_heavy_water_marsh_max_level_terrain_limit: G+100000!
+2651,modifier_state_nuclear_reactor_heavy_water_marsh_max_level_terrain_limit: G+100000!
+2652,modifier_nuclear_reactor_heavy_water_desert_max_level_terrain_limit: G+100000!
+2653,modifier_state_nuclear_reactor_heavy_water_desert_max_level_terrain_limit: G+100000!
+2654,modifier_nuclear_reactor_heavy_water_water_fjords_max_level_terrain_limit: G+100000!
+2655,modifier_state_nuclear_reactor_heavy_water_water_fjords_max_level_terrain_limit: G+100000!
+2656,modifier_nuclear_reactor_heavy_water_water_shallow_sea_max_level_terrain_limit: G+100000!
+2657,modifier_state_nuclear_reactor_heavy_water_water_shallow_sea_max_level_terrain_limit: G+100000!
+2658,modifier_nuclear_reactor_heavy_water_water_deep_ocean_max_level_terrain_limit: G+100000!
+2659,modifier_state_nuclear_reactor_heavy_water_water_deep_ocean_max_level_terrain_limit: G+100000!
+2660,modifier_production_speed_commercial_nuclear_reactor_factor: G+10000000.00%!
+2661,modifier_state_production_speed_commercial_nuclear_reactor_factor: G+10000000.00%!
+2662,modifier_repair_speed_commercial_nuclear_reactor_factor: G+10000000.00%!
+2663,modifier_state_repair_speed_commercial_nuclear_reactor_factor: G+10000000.00%!
+2664,modifier_production_cost_commercial_nuclear_reactor_factor: R+10000000.00%!
+2665,modifier_commercial_nuclear_reactor_max_level_terrain_limit: G+100000!
+2666,modifier_state_commercial_nuclear_reactor_max_level_terrain_limit: G+100000!
+2667,modifier_commercial_nuclear_reactor_unknown_max_level_terrain_limit: G+100000!
+2668,modifier_state_commercial_nuclear_reactor_unknown_max_level_terrain_limit: G+100000!
+2669,modifier_commercial_nuclear_reactor_ocean_max_level_terrain_limit: G+100000!
+2670,modifier_state_commercial_nuclear_reactor_ocean_max_level_terrain_limit: G+100000!
+2671,modifier_commercial_nuclear_reactor_lakes_max_level_terrain_limit: G+100000!
+2672,modifier_state_commercial_nuclear_reactor_lakes_max_level_terrain_limit: G+100000!
+2673,modifier_commercial_nuclear_reactor_forest_max_level_terrain_limit: G+100000!
+2674,modifier_state_commercial_nuclear_reactor_forest_max_level_terrain_limit: G+100000!
+2675,modifier_commercial_nuclear_reactor_hills_max_level_terrain_limit: G+100000!
+2676,modifier_state_commercial_nuclear_reactor_hills_max_level_terrain_limit: G+100000!
+2677,modifier_commercial_nuclear_reactor_mountain_max_level_terrain_limit: G+100000!
+2678,modifier_state_commercial_nuclear_reactor_mountain_max_level_terrain_limit: G+100000!
+2679,modifier_commercial_nuclear_reactor_plains_max_level_terrain_limit: G+100000!
+2680,modifier_state_commercial_nuclear_reactor_plains_max_level_terrain_limit: G+100000!
+2681,modifier_commercial_nuclear_reactor_urban_max_level_terrain_limit: G+100000!
+2682,modifier_state_commercial_nuclear_reactor_urban_max_level_terrain_limit: G+100000!
+2683,modifier_commercial_nuclear_reactor_jungle_max_level_terrain_limit: G+100000!
+2684,modifier_state_commercial_nuclear_reactor_jungle_max_level_terrain_limit: G+100000!
+2685,modifier_commercial_nuclear_reactor_marsh_max_level_terrain_limit: G+100000!
+2686,modifier_state_commercial_nuclear_reactor_marsh_max_level_terrain_limit: G+100000!
+2687,modifier_commercial_nuclear_reactor_desert_max_level_terrain_limit: G+100000!
+2688,modifier_state_commercial_nuclear_reactor_desert_max_level_terrain_limit: G+100000!
+2689,modifier_commercial_nuclear_reactor_water_fjords_max_level_terrain_limit: G+100000!
+2690,modifier_state_commercial_nuclear_reactor_water_fjords_max_level_terrain_limit: G+100000!
+2691,modifier_commercial_nuclear_reactor_water_shallow_sea_max_level_terrain_limit: G+100000!
+2692,modifier_state_commercial_nuclear_reactor_water_shallow_sea_max_level_terrain_limit: G+100000!
+2693,modifier_commercial_nuclear_reactor_water_deep_ocean_max_level_terrain_limit: G+100000!
+2694,modifier_state_commercial_nuclear_reactor_water_deep_ocean_max_level_terrain_limit: G+100000!
+2695,YNuclear Facility! construction speed: G+10000000.00%!
+2696,modifier_state_production_speed_nuclear_facility_factor: G+10000000.00%!
+2697,modifier_repair_speed_nuclear_facility_factor: G+10000000.00%!
+2698,modifier_state_repair_speed_nuclear_facility_factor: G+10000000.00%!
+2699,modifier_production_cost_nuclear_facility_factor: R+10000000.00%!
+2700,modifier_nuclear_facility_max_level_terrain_limit: G+100000!
+2701,modifier_state_nuclear_facility_max_level_terrain_limit: G+100000!
+2702,modifier_nuclear_facility_unknown_max_level_terrain_limit: G+100000!
+2703,modifier_state_nuclear_facility_unknown_max_level_terrain_limit: G+100000!
+2704,modifier_nuclear_facility_ocean_max_level_terrain_limit: G+100000!
+2705,modifier_state_nuclear_facility_ocean_max_level_terrain_limit: G+100000!
+2706,modifier_nuclear_facility_lakes_max_level_terrain_limit: G+100000!
+2707,modifier_state_nuclear_facility_lakes_max_level_terrain_limit: G+100000!
+2708,modifier_nuclear_facility_forest_max_level_terrain_limit: G+100000!
+2709,modifier_state_nuclear_facility_forest_max_level_terrain_limit: G+100000!
+2710,modifier_nuclear_facility_hills_max_level_terrain_limit: G+100000!
+2711,modifier_state_nuclear_facility_hills_max_level_terrain_limit: G+100000!
+2712,modifier_nuclear_facility_mountain_max_level_terrain_limit: G+100000!
+2713,modifier_state_nuclear_facility_mountain_max_level_terrain_limit: G+100000!
+2714,modifier_nuclear_facility_plains_max_level_terrain_limit: G+100000!
+2715,modifier_state_nuclear_facility_plains_max_level_terrain_limit: G+100000!
+2716,modifier_nuclear_facility_urban_max_level_terrain_limit: G+100000!
+2717,modifier_state_nuclear_facility_urban_max_level_terrain_limit: G+100000!
+2718,modifier_nuclear_facility_jungle_max_level_terrain_limit: G+100000!
+2719,modifier_state_nuclear_facility_jungle_max_level_terrain_limit: G+100000!
+2720,modifier_nuclear_facility_marsh_max_level_terrain_limit: G+100000!
+2721,modifier_state_nuclear_facility_marsh_max_level_terrain_limit: G+100000!
+2722,modifier_nuclear_facility_desert_max_level_terrain_limit: G+100000!
+2723,modifier_state_nuclear_facility_desert_max_level_terrain_limit: G+100000!
+2724,modifier_nuclear_facility_water_fjords_max_level_terrain_limit: G+100000!
+2725,modifier_state_nuclear_facility_water_fjords_max_level_terrain_limit: G+100000!
+2726,modifier_nuclear_facility_water_shallow_sea_max_level_terrain_limit: G+100000!
+2727,modifier_state_nuclear_facility_water_shallow_sea_max_level_terrain_limit: G+100000!
+2728,modifier_nuclear_facility_water_deep_ocean_max_level_terrain_limit: G+100000!
+2729,modifier_state_nuclear_facility_water_deep_ocean_max_level_terrain_limit: G+100000!
+2730,YAir Facility! construction speed: G+10000000.00%!
+2731,modifier_state_production_speed_air_facility_factor: G+10000000.00%!
+2732,modifier_repair_speed_air_facility_factor: G+10000000.00%!
+2733,modifier_state_repair_speed_air_facility_factor: G+10000000.00%!
+2734,modifier_production_cost_air_facility_factor: R+10000000.00%!
+2735,modifier_air_facility_max_level_terrain_limit: G+100000!
+2736,modifier_state_air_facility_max_level_terrain_limit: G+100000!
+2737,modifier_air_facility_unknown_max_level_terrain_limit: G+100000!
+2738,modifier_state_air_facility_unknown_max_level_terrain_limit: G+100000!
+2739,modifier_air_facility_ocean_max_level_terrain_limit: G+100000!
+2740,modifier_state_air_facility_ocean_max_level_terrain_limit: G+100000!
+2741,modifier_air_facility_lakes_max_level_terrain_limit: G+100000!
+2742,modifier_state_air_facility_lakes_max_level_terrain_limit: G+100000!
+2743,modifier_air_facility_forest_max_level_terrain_limit: G+100000!
+2744,modifier_state_air_facility_forest_max_level_terrain_limit: G+100000!
+2745,modifier_air_facility_hills_max_level_terrain_limit: G+100000!
+2746,modifier_state_air_facility_hills_max_level_terrain_limit: G+100000!
+2747,modifier_air_facility_mountain_max_level_terrain_limit: G+100000!
+2748,modifier_state_air_facility_mountain_max_level_terrain_limit: G+100000!
+2749,modifier_air_facility_plains_max_level_terrain_limit: G+100000!
+2750,modifier_state_air_facility_plains_max_level_terrain_limit: G+100000!
+2751,modifier_air_facility_urban_max_level_terrain_limit: G+100000!
+2752,modifier_state_air_facility_urban_max_level_terrain_limit: G+100000!
+2753,modifier_air_facility_jungle_max_level_terrain_limit: G+100000!
+2754,modifier_state_air_facility_jungle_max_level_terrain_limit: G+100000!
+2755,modifier_air_facility_marsh_max_level_terrain_limit: G+100000!
+2756,modifier_state_air_facility_marsh_max_level_terrain_limit: G+100000!
+2757,modifier_air_facility_desert_max_level_terrain_limit: G+100000!
+2758,modifier_state_air_facility_desert_max_level_terrain_limit: G+100000!
+2759,modifier_air_facility_water_fjords_max_level_terrain_limit: G+100000!
+2760,modifier_state_air_facility_water_fjords_max_level_terrain_limit: G+100000!
+2761,modifier_air_facility_water_shallow_sea_max_level_terrain_limit: G+100000!
+2762,modifier_state_air_facility_water_shallow_sea_max_level_terrain_limit: G+100000!
+2763,modifier_air_facility_water_deep_ocean_max_level_terrain_limit: G+100000!
+2764,modifier_state_air_facility_water_deep_ocean_max_level_terrain_limit: G+100000!
+2765,YLand Facility! construction speed: G+10000000.00%!
+2766,modifier_state_production_speed_land_facility_factor: G+10000000.00%!
+2767,modifier_repair_speed_land_facility_factor: G+10000000.00%!
+2768,modifier_state_repair_speed_land_facility_factor: G+10000000.00%!
+2769,modifier_production_cost_land_facility_factor: R+10000000.00%!
+2770,modifier_land_facility_max_level_terrain_limit: G+100000!
+2771,modifier_state_land_facility_max_level_terrain_limit: G+100000!
+2772,modifier_land_facility_unknown_max_level_terrain_limit: G+100000!
+2773,modifier_state_land_facility_unknown_max_level_terrain_limit: G+100000!
+2774,modifier_land_facility_ocean_max_level_terrain_limit: G+100000!
+2775,modifier_state_land_facility_ocean_max_level_terrain_limit: G+100000!
+2776,modifier_land_facility_lakes_max_level_terrain_limit: G+100000!
+2777,modifier_state_land_facility_lakes_max_level_terrain_limit: G+100000!
+2778,modifier_land_facility_forest_max_level_terrain_limit: G+100000!
+2779,modifier_state_land_facility_forest_max_level_terrain_limit: G+100000!
+2780,modifier_land_facility_hills_max_level_terrain_limit: G+100000!
+2781,modifier_state_land_facility_hills_max_level_terrain_limit: G+100000!
+2782,modifier_land_facility_mountain_max_level_terrain_limit: G+100000!
+2783,modifier_state_land_facility_mountain_max_level_terrain_limit: G+100000!
+2784,modifier_land_facility_plains_max_level_terrain_limit: G+100000!
+2785,modifier_state_land_facility_plains_max_level_terrain_limit: G+100000!
+2786,modifier_land_facility_urban_max_level_terrain_limit: G+100000!
+2787,modifier_state_land_facility_urban_max_level_terrain_limit: G+100000!
+2788,modifier_land_facility_jungle_max_level_terrain_limit: G+100000!
+2789,modifier_state_land_facility_jungle_max_level_terrain_limit: G+100000!
+2790,modifier_land_facility_marsh_max_level_terrain_limit: G+100000!
+2791,modifier_state_land_facility_marsh_max_level_terrain_limit: G+100000!
+2792,modifier_land_facility_desert_max_level_terrain_limit: G+100000!
+2793,modifier_state_land_facility_desert_max_level_terrain_limit: G+100000!
+2794,modifier_land_facility_water_fjords_max_level_terrain_limit: G+100000!
+2795,modifier_state_land_facility_water_fjords_max_level_terrain_limit: G+100000!
+2796,modifier_land_facility_water_shallow_sea_max_level_terrain_limit: G+100000!
+2797,modifier_state_land_facility_water_shallow_sea_max_level_terrain_limit: G+100000!
+2798,modifier_land_facility_water_deep_ocean_max_level_terrain_limit: G+100000!
+2799,modifier_state_land_facility_water_deep_ocean_max_level_terrain_limit: G+100000!
+2800,modifier_production_speed_dam_factor: G+10000000.00%!
+2801,modifier_state_production_speed_dam_factor: G+10000000.00%!
+2802,modifier_repair_speed_dam_factor: G+10000000.00%!
+2803,modifier_state_repair_speed_dam_factor: G+10000000.00%!
+2804,modifier_production_cost_dam_factor: R+10000000.00%!
+2805,modifier_dam_max_level_terrain_limit: G+100000!
+2806,modifier_state_dam_max_level_terrain_limit: G+100000!
+2807,modifier_dam_unknown_max_level_terrain_limit: G+100000!
+2808,modifier_state_dam_unknown_max_level_terrain_limit: G+100000!
+2809,modifier_dam_ocean_max_level_terrain_limit: G+100000!
+2810,modifier_state_dam_ocean_max_level_terrain_limit: G+100000!
+2811,modifier_dam_lakes_max_level_terrain_limit: G+100000!
+2812,modifier_state_dam_lakes_max_level_terrain_limit: G+100000!
+2813,modifier_dam_forest_max_level_terrain_limit: G+100000!
+2814,modifier_state_dam_forest_max_level_terrain_limit: G+100000!
+2815,modifier_dam_hills_max_level_terrain_limit: G+100000!
+2816,modifier_state_dam_hills_max_level_terrain_limit: G+100000!
+2817,modifier_dam_mountain_max_level_terrain_limit: G+100000!
+2818,modifier_state_dam_mountain_max_level_terrain_limit: G+100000!
+2819,modifier_dam_plains_max_level_terrain_limit: G+100000!
+2820,modifier_state_dam_plains_max_level_terrain_limit: G+100000!
+2821,modifier_dam_urban_max_level_terrain_limit: G+100000!
+2822,modifier_state_dam_urban_max_level_terrain_limit: G+100000!
+2823,modifier_dam_jungle_max_level_terrain_limit: G+100000!
+2824,modifier_state_dam_jungle_max_level_terrain_limit: G+100000!
+2825,modifier_dam_marsh_max_level_terrain_limit: G+100000!
+2826,modifier_state_dam_marsh_max_level_terrain_limit: G+100000!
+2827,modifier_dam_desert_max_level_terrain_limit: G+100000!
+2828,modifier_state_dam_desert_max_level_terrain_limit: G+100000!
+2829,modifier_dam_water_fjords_max_level_terrain_limit: G+100000!
+2830,modifier_state_dam_water_fjords_max_level_terrain_limit: G+100000!
+2831,modifier_dam_water_shallow_sea_max_level_terrain_limit: G+100000!
+2832,modifier_state_dam_water_shallow_sea_max_level_terrain_limit: G+100000!
+2833,modifier_dam_water_deep_ocean_max_level_terrain_limit: G+100000!
+2834,modifier_state_dam_water_deep_ocean_max_level_terrain_limit: G+100000!
+2835,modifier_production_speed_dam_mountain_factor: G+10000000.00%!
+2836,modifier_state_production_speed_dam_mountain_factor: G+10000000.00%!
+2837,modifier_repair_speed_dam_mountain_factor: G+10000000.00%!
+2838,modifier_state_repair_speed_dam_mountain_factor: G+10000000.00%!
+2839,modifier_production_cost_dam_mountain_factor: R+10000000.00%!
+2840,modifier_dam_mountain_unknown_max_level_terrain_limit: G+100000!
+2841,modifier_state_dam_mountain_unknown_max_level_terrain_limit: G+100000!
+2842,modifier_dam_mountain_ocean_max_level_terrain_limit: G+100000!
+2843,modifier_state_dam_mountain_ocean_max_level_terrain_limit: G+100000!
+2844,modifier_dam_mountain_lakes_max_level_terrain_limit: G+100000!
+2845,modifier_state_dam_mountain_lakes_max_level_terrain_limit: G+100000!
+2846,modifier_dam_mountain_forest_max_level_terrain_limit: G+100000!
+2847,modifier_state_dam_mountain_forest_max_level_terrain_limit: G+100000!
+2848,modifier_dam_mountain_hills_max_level_terrain_limit: G+100000!
+2849,modifier_state_dam_mountain_hills_max_level_terrain_limit: G+100000!
+2850,modifier_dam_mountain_mountain_max_level_terrain_limit: G+100000!
+2851,modifier_state_dam_mountain_mountain_max_level_terrain_limit: G+100000!
+2852,modifier_dam_mountain_plains_max_level_terrain_limit: G+100000!
+2853,modifier_state_dam_mountain_plains_max_level_terrain_limit: G+100000!
+2854,modifier_dam_mountain_urban_max_level_terrain_limit: G+100000!
+2855,modifier_state_dam_mountain_urban_max_level_terrain_limit: G+100000!
+2856,modifier_dam_mountain_jungle_max_level_terrain_limit: G+100000!
+2857,modifier_state_dam_mountain_jungle_max_level_terrain_limit: G+100000!
+2858,modifier_dam_mountain_marsh_max_level_terrain_limit: G+100000!
+2859,modifier_state_dam_mountain_marsh_max_level_terrain_limit: G+100000!
+2860,modifier_dam_mountain_desert_max_level_terrain_limit: G+100000!
+2861,modifier_state_dam_mountain_desert_max_level_terrain_limit: G+100000!
+2862,modifier_dam_mountain_water_fjords_max_level_terrain_limit: G+100000!
+2863,modifier_state_dam_mountain_water_fjords_max_level_terrain_limit: G+100000!
+2864,modifier_dam_mountain_water_shallow_sea_max_level_terrain_limit: G+100000!
+2865,modifier_state_dam_mountain_water_shallow_sea_max_level_terrain_limit: G+100000!
+2866,modifier_dam_mountain_water_deep_ocean_max_level_terrain_limit: G+100000!
+2867,modifier_state_dam_mountain_water_deep_ocean_max_level_terrain_limit: G+100000!
+2868,modifier_production_speed_canal_kiel_factor: G+10000000.00%!
+2869,modifier_state_production_speed_canal_kiel_factor: G+10000000.00%!
+2870,modifier_repair_speed_canal_kiel_factor: G+10000000.00%!
+2871,modifier_state_repair_speed_canal_kiel_factor: G+10000000.00%!
+2872,modifier_production_cost_canal_kiel_factor: R+10000000.00%!
+2873,modifier_canal_kiel_max_level_terrain_limit: G+100000!
+2874,modifier_state_canal_kiel_max_level_terrain_limit: G+100000!
+2875,modifier_canal_kiel_unknown_max_level_terrain_limit: G+100000!
+2876,modifier_state_canal_kiel_unknown_max_level_terrain_limit: G+100000!
+2877,modifier_canal_kiel_ocean_max_level_terrain_limit: G+100000!
+2878,modifier_state_canal_kiel_ocean_max_level_terrain_limit: G+100000!
+2879,modifier_canal_kiel_lakes_max_level_terrain_limit: G+100000!
+2880,modifier_state_canal_kiel_lakes_max_level_terrain_limit: G+100000!
+2881,modifier_canal_kiel_forest_max_level_terrain_limit: G+100000!
+2882,modifier_state_canal_kiel_forest_max_level_terrain_limit: G+100000!
+2883,modifier_canal_kiel_hills_max_level_terrain_limit: G+100000!
+2884,modifier_state_canal_kiel_hills_max_level_terrain_limit: G+100000!
+2885,modifier_canal_kiel_mountain_max_level_terrain_limit: G+100000!
+2886,modifier_state_canal_kiel_mountain_max_level_terrain_limit: G+100000!
+2887,modifier_canal_kiel_plains_max_level_terrain_limit: G+100000!
+2888,modifier_state_canal_kiel_plains_max_level_terrain_limit: G+100000!
+2889,modifier_canal_kiel_urban_max_level_terrain_limit: G+100000!
+2890,modifier_state_canal_kiel_urban_max_level_terrain_limit: G+100000!
+2891,modifier_canal_kiel_jungle_max_level_terrain_limit: G+100000!
+2892,modifier_state_canal_kiel_jungle_max_level_terrain_limit: G+100000!
+2893,modifier_canal_kiel_marsh_max_level_terrain_limit: G+100000!
+2894,modifier_state_canal_kiel_marsh_max_level_terrain_limit: G+100000!
+2895,modifier_canal_kiel_desert_max_level_terrain_limit: G+100000!
+2896,modifier_state_canal_kiel_desert_max_level_terrain_limit: G+100000!
+2897,modifier_canal_kiel_water_fjords_max_level_terrain_limit: G+100000!
+2898,modifier_state_canal_kiel_water_fjords_max_level_terrain_limit: G+100000!
+2899,modifier_canal_kiel_water_shallow_sea_max_level_terrain_limit: G+100000!
+2900,modifier_state_canal_kiel_water_shallow_sea_max_level_terrain_limit: G+100000!
+2901,modifier_canal_kiel_water_deep_ocean_max_level_terrain_limit: G+100000!
+2902,modifier_state_canal_kiel_water_deep_ocean_max_level_terrain_limit: G+100000!
+2903,modifier_production_speed_canal_panama_factor: G+10000000.00%!
+2904,modifier_state_production_speed_canal_panama_factor: G+10000000.00%!
+2905,modifier_repair_speed_canal_panama_factor: G+10000000.00%!
+2906,modifier_state_repair_speed_canal_panama_factor: G+10000000.00%!
+2907,modifier_production_cost_canal_panama_factor: R+10000000.00%!
+2908,modifier_canal_panama_max_level_terrain_limit: G+100000!
+2909,modifier_state_canal_panama_max_level_terrain_limit: G+100000!
+2910,modifier_canal_panama_unknown_max_level_terrain_limit: G+100000!
+2911,modifier_state_canal_panama_unknown_max_level_terrain_limit: G+100000!
+2912,modifier_canal_panama_ocean_max_level_terrain_limit: G+100000!
+2913,modifier_state_canal_panama_ocean_max_level_terrain_limit: G+100000!
+2914,modifier_canal_panama_lakes_max_level_terrain_limit: G+100000!
+2915,modifier_state_canal_panama_lakes_max_level_terrain_limit: G+100000!
+2916,modifier_canal_panama_forest_max_level_terrain_limit: G+100000!
+2917,modifier_state_canal_panama_forest_max_level_terrain_limit: G+100000!
+2918,modifier_canal_panama_hills_max_level_terrain_limit: G+100000!
+2919,modifier_state_canal_panama_hills_max_level_terrain_limit: G+100000!
+2920,modifier_canal_panama_mountain_max_level_terrain_limit: G+100000!
+2921,modifier_state_canal_panama_mountain_max_level_terrain_limit: G+100000!
+2922,modifier_canal_panama_plains_max_level_terrain_limit: G+100000!
+2923,modifier_state_canal_panama_plains_max_level_terrain_limit: G+100000!
+2924,modifier_canal_panama_urban_max_level_terrain_limit: G+100000!
+2925,modifier_state_canal_panama_urban_max_level_terrain_limit: G+100000!
+2926,modifier_canal_panama_jungle_max_level_terrain_limit: G+100000!
+2927,modifier_state_canal_panama_jungle_max_level_terrain_limit: G+100000!
+2928,modifier_canal_panama_marsh_max_level_terrain_limit: G+100000!
+2929,modifier_state_canal_panama_marsh_max_level_terrain_limit: G+100000!
+2930,modifier_canal_panama_desert_max_level_terrain_limit: G+100000!
+2931,modifier_state_canal_panama_desert_max_level_terrain_limit: G+100000!
+2932,modifier_canal_panama_water_fjords_max_level_terrain_limit: G+100000!
+2933,modifier_state_canal_panama_water_fjords_max_level_terrain_limit: G+100000!
+2934,modifier_canal_panama_water_shallow_sea_max_level_terrain_limit: G+100000!
+2935,modifier_state_canal_panama_water_shallow_sea_max_level_terrain_limit: G+100000!
+2936,modifier_canal_panama_water_deep_ocean_max_level_terrain_limit: G+100000!
+2937,modifier_state_canal_panama_water_deep_ocean_max_level_terrain_limit: G+100000!
+2938,YReinforced Electrical Grid! construction speed: G+10000000.00%!
+2939,modifier_state_production_speed_energy_infrastructure_factor: G+10000000.00%!
+2940,modifier_repair_speed_energy_infrastructure_factor: G+10000000.00%!
+2941,modifier_state_repair_speed_energy_infrastructure_factor: G+10000000.00%!
+2942,modifier_production_cost_energy_infrastructure_factor: R+10000000.00%!
+2943,modifier_energy_infrastructure_max_level_terrain_limit: G+100000!
+2944,modifier_state_energy_infrastructure_max_level_terrain_limit: G+100000!
+2945,modifier_energy_infrastructure_unknown_max_level_terrain_limit: G+100000!
+2946,modifier_state_energy_infrastructure_unknown_max_level_terrain_limit: G+100000!
+2947,modifier_energy_infrastructure_ocean_max_level_terrain_limit: G+100000!
+2948,modifier_state_energy_infrastructure_ocean_max_level_terrain_limit: G+100000!
+2949,modifier_energy_infrastructure_lakes_max_level_terrain_limit: G+100000!
+2950,modifier_state_energy_infrastructure_lakes_max_level_terrain_limit: G+100000!
+2951,modifier_energy_infrastructure_forest_max_level_terrain_limit: G+100000!
+2952,modifier_state_energy_infrastructure_forest_max_level_terrain_limit: G+100000!
+2953,modifier_energy_infrastructure_hills_max_level_terrain_limit: G+100000!
+2954,modifier_state_energy_infrastructure_hills_max_level_terrain_limit: G+100000!
+2955,modifier_energy_infrastructure_mountain_max_level_terrain_limit: G+100000!
+2956,modifier_state_energy_infrastructure_mountain_max_level_terrain_limit: G+100000!
+2957,modifier_energy_infrastructure_plains_max_level_terrain_limit: G+100000!
+2958,modifier_state_energy_infrastructure_plains_max_level_terrain_limit: G+100000!
+2959,modifier_energy_infrastructure_urban_max_level_terrain_limit: G+100000!
+2960,modifier_state_energy_infrastructure_urban_max_level_terrain_limit: G+100000!
+2961,modifier_energy_infrastructure_jungle_max_level_terrain_limit: G+100000!
+2962,modifier_state_energy_infrastructure_jungle_max_level_terrain_limit: G+100000!
+2963,modifier_energy_infrastructure_marsh_max_level_terrain_limit: G+100000!
+2964,modifier_state_energy_infrastructure_marsh_max_level_terrain_limit: G+100000!
+2965,modifier_energy_infrastructure_desert_max_level_terrain_limit: G+100000!
+2966,modifier_state_energy_infrastructure_desert_max_level_terrain_limit: G+100000!
+2967,modifier_energy_infrastructure_water_fjords_max_level_terrain_limit: G+100000!
+2968,modifier_state_energy_infrastructure_water_fjords_max_level_terrain_limit: G+100000!
+2969,modifier_energy_infrastructure_water_shallow_sea_max_level_terrain_limit: G+100000!
+2970,modifier_state_energy_infrastructure_water_shallow_sea_max_level_terrain_limit: G+100000!
+2971,modifier_energy_infrastructure_water_deep_ocean_max_level_terrain_limit: G+100000!
+2972,modifier_state_energy_infrastructure_water_deep_ocean_max_level_terrain_limit: G+100000!
+2973,YHigh Capacity Electrical Grid! construction speed: G+10000000.00%!
+2974,modifier_state_production_speed_industrial_infrastructure_factor: G+10000000.00%!
+2975,modifier_repair_speed_industrial_infrastructure_factor: G+10000000.00%!
+2976,modifier_state_repair_speed_industrial_infrastructure_factor: G+10000000.00%!
+2977,modifier_production_cost_industrial_infrastructure_factor: R+10000000.00%!
+2978,modifier_industrial_infrastructure_max_level_terrain_limit: G+100000!
+2979,modifier_state_industrial_infrastructure_max_level_terrain_limit: G+100000!
+2980,modifier_industrial_infrastructure_unknown_max_level_terrain_limit: G+100000!
+2981,modifier_state_industrial_infrastructure_unknown_max_level_terrain_limit: G+100000!
+2982,modifier_industrial_infrastructure_ocean_max_level_terrain_limit: G+100000!
+2983,modifier_state_industrial_infrastructure_ocean_max_level_terrain_limit: G+100000!
+2984,modifier_industrial_infrastructure_lakes_max_level_terrain_limit: G+100000!
+2985,modifier_state_industrial_infrastructure_lakes_max_level_terrain_limit: G+100000!
+2986,modifier_industrial_infrastructure_forest_max_level_terrain_limit: G+100000!
+2987,modifier_state_industrial_infrastructure_forest_max_level_terrain_limit: G+100000!
+2988,modifier_industrial_infrastructure_hills_max_level_terrain_limit: G+100000!
+2989,modifier_state_industrial_infrastructure_hills_max_level_terrain_limit: G+100000!
+2990,modifier_industrial_infrastructure_mountain_max_level_terrain_limit: G+100000!
+2991,modifier_state_industrial_infrastructure_mountain_max_level_terrain_limit: G+100000!
+2992,modifier_industrial_infrastructure_plains_max_level_terrain_limit: G+100000!
+2993,modifier_state_industrial_infrastructure_plains_max_level_terrain_limit: G+100000!
+2994,modifier_industrial_infrastructure_urban_max_level_terrain_limit: G+100000!
+2995,modifier_state_industrial_infrastructure_urban_max_level_terrain_limit: G+100000!
+2996,modifier_industrial_infrastructure_jungle_max_level_terrain_limit: G+100000!
+2997,modifier_state_industrial_infrastructure_jungle_max_level_terrain_limit: G+100000!
+2998,modifier_industrial_infrastructure_marsh_max_level_terrain_limit: G+100000!
+2999,modifier_state_industrial_infrastructure_marsh_max_level_terrain_limit: G+100000!
+3000,modifier_industrial_infrastructure_desert_max_level_terrain_limit: G+100000!
+3001,modifier_state_industrial_infrastructure_desert_max_level_terrain_limit: G+100000!
+3002,modifier_industrial_infrastructure_water_fjords_max_level_terrain_limit: G+100000!
+3003,modifier_state_industrial_infrastructure_water_fjords_max_level_terrain_limit: G+100000!
+3004,modifier_industrial_infrastructure_water_shallow_sea_max_level_terrain_limit: G+100000!
+3005,modifier_state_industrial_infrastructure_water_shallow_sea_max_level_terrain_limit: G+100000!
+3006,modifier_industrial_infrastructure_water_deep_ocean_max_level_terrain_limit: G+100000!
+3007,modifier_state_industrial_infrastructure_water_deep_ocean_max_level_terrain_limit: G+100000!
+3008,modifier_production_speed_landmark_big_ben_factor: G+10000000.00%!
+3009,modifier_state_production_speed_landmark_big_ben_factor: G+10000000.00%!
+3010,modifier_repair_speed_landmark_big_ben_factor: G+10000000.00%!
+3011,modifier_state_repair_speed_landmark_big_ben_factor: G+10000000.00%!
+3012,modifier_production_cost_landmark_big_ben_factor: R+10000000.00%!
+3013,modifier_landmark_big_ben_max_level_terrain_limit: G+100000!
+3014,modifier_state_landmark_big_ben_max_level_terrain_limit: G+100000!
+3015,modifier_landmark_big_ben_unknown_max_level_terrain_limit: G+100000!
+3016,modifier_state_landmark_big_ben_unknown_max_level_terrain_limit: G+100000!
+3017,modifier_landmark_big_ben_ocean_max_level_terrain_limit: G+100000!
+3018,modifier_state_landmark_big_ben_ocean_max_level_terrain_limit: G+100000!
+3019,modifier_landmark_big_ben_lakes_max_level_terrain_limit: G+100000!
+3020,modifier_state_landmark_big_ben_lakes_max_level_terrain_limit: G+100000!
+3021,modifier_landmark_big_ben_forest_max_level_terrain_limit: G+100000!
+3022,modifier_state_landmark_big_ben_forest_max_level_terrain_limit: G+100000!
+3023,modifier_landmark_big_ben_hills_max_level_terrain_limit: G+100000!
+3024,modifier_state_landmark_big_ben_hills_max_level_terrain_limit: G+100000!
+3025,modifier_landmark_big_ben_mountain_max_level_terrain_limit: G+100000!
+3026,modifier_state_landmark_big_ben_mountain_max_level_terrain_limit: G+100000!
+3027,modifier_landmark_big_ben_plains_max_level_terrain_limit: G+100000!
+3028,modifier_state_landmark_big_ben_plains_max_level_terrain_limit: G+100000!
+3029,modifier_landmark_big_ben_urban_max_level_terrain_limit: G+100000!
+3030,modifier_state_landmark_big_ben_urban_max_level_terrain_limit: G+100000!
+3031,modifier_landmark_big_ben_jungle_max_level_terrain_limit: G+100000!
+3032,modifier_state_landmark_big_ben_jungle_max_level_terrain_limit: G+100000!
+3033,modifier_landmark_big_ben_marsh_max_level_terrain_limit: G+100000!
+3034,modifier_state_landmark_big_ben_marsh_max_level_terrain_limit: G+100000!
+3035,modifier_landmark_big_ben_desert_max_level_terrain_limit: G+100000!
+3036,modifier_state_landmark_big_ben_desert_max_level_terrain_limit: G+100000!
+3037,modifier_landmark_big_ben_water_fjords_max_level_terrain_limit: G+100000!
+3038,modifier_state_landmark_big_ben_water_fjords_max_level_terrain_limit: G+100000!
+3039,modifier_landmark_big_ben_water_shallow_sea_max_level_terrain_limit: G+100000!
+3040,modifier_state_landmark_big_ben_water_shallow_sea_max_level_terrain_limit: G+100000!
+3041,modifier_landmark_big_ben_water_deep_ocean_max_level_terrain_limit: G+100000!
+3042,modifier_state_landmark_big_ben_water_deep_ocean_max_level_terrain_limit: G+100000!
+3043,modifier_production_speed_landmark_colosseum_factor: G+10000000.00%!
+3044,modifier_state_production_speed_landmark_colosseum_factor: G+10000000.00%!
+3045,modifier_repair_speed_landmark_colosseum_factor: G+10000000.00%!
+3046,modifier_state_repair_speed_landmark_colosseum_factor: G+10000000.00%!
+3047,modifier_production_cost_landmark_colosseum_factor: R+10000000.00%!
+3048,modifier_landmark_colosseum_max_level_terrain_limit: G+100000!
+3049,modifier_state_landmark_colosseum_max_level_terrain_limit: G+100000!
+3050,modifier_landmark_colosseum_unknown_max_level_terrain_limit: G+100000!
+3051,modifier_state_landmark_colosseum_unknown_max_level_terrain_limit: G+100000!
+3052,modifier_landmark_colosseum_ocean_max_level_terrain_limit: G+100000!
+3053,modifier_state_landmark_colosseum_ocean_max_level_terrain_limit: G+100000!
+3054,modifier_landmark_colosseum_lakes_max_level_terrain_limit: G+100000!
+3055,modifier_state_landmark_colosseum_lakes_max_level_terrain_limit: G+100000!
+3056,modifier_landmark_colosseum_forest_max_level_terrain_limit: G+100000!
+3057,modifier_state_landmark_colosseum_forest_max_level_terrain_limit: G+100000!
+3058,modifier_landmark_colosseum_hills_max_level_terrain_limit: G+100000!
+3059,modifier_state_landmark_colosseum_hills_max_level_terrain_limit: G+100000!
+3060,modifier_landmark_colosseum_mountain_max_level_terrain_limit: G+100000!
+3061,modifier_state_landmark_colosseum_mountain_max_level_terrain_limit: G+100000!
+3062,modifier_landmark_colosseum_plains_max_level_terrain_limit: G+100000!
+3063,modifier_state_landmark_colosseum_plains_max_level_terrain_limit: G+100000!
+3064,modifier_landmark_colosseum_urban_max_level_terrain_limit: G+100000!
+3065,modifier_state_landmark_colosseum_urban_max_level_terrain_limit: G+100000!
+3066,modifier_landmark_colosseum_jungle_max_level_terrain_limit: G+100000!
+3067,modifier_state_landmark_colosseum_jungle_max_level_terrain_limit: G+100000!
+3068,modifier_landmark_colosseum_marsh_max_level_terrain_limit: G+100000!
+3069,modifier_state_landmark_colosseum_marsh_max_level_terrain_limit: G+100000!
+3070,modifier_landmark_colosseum_desert_max_level_terrain_limit: G+100000!
+3071,modifier_state_landmark_colosseum_desert_max_level_terrain_limit: G+100000!
+3072,modifier_landmark_colosseum_water_fjords_max_level_terrain_limit: G+100000!
+3073,modifier_state_landmark_colosseum_water_fjords_max_level_terrain_limit: G+100000!
+3074,modifier_landmark_colosseum_water_shallow_sea_max_level_terrain_limit: G+100000!
+3075,modifier_state_landmark_colosseum_water_shallow_sea_max_level_terrain_limit: G+100000!
+3076,modifier_landmark_colosseum_water_deep_ocean_max_level_terrain_limit: G+100000!
+3077,modifier_state_landmark_colosseum_water_deep_ocean_max_level_terrain_limit: G+100000!
+3078,modifier_production_speed_landmark_cristo_redentor_factor: G+10000000.00%!
+3079,modifier_state_production_speed_landmark_cristo_redentor_factor: G+10000000.00%!
+3080,modifier_repair_speed_landmark_cristo_redentor_factor: G+10000000.00%!
+3081,modifier_state_repair_speed_landmark_cristo_redentor_factor: G+10000000.00%!
+3082,modifier_production_cost_landmark_cristo_redentor_factor: R+10000000.00%!
+3083,modifier_landmark_cristo_redentor_max_level_terrain_limit: G+100000!
+3084,modifier_state_landmark_cristo_redentor_max_level_terrain_limit: G+100000!
+3085,modifier_landmark_cristo_redentor_unknown_max_level_terrain_limit: G+100000!
+3086,modifier_state_landmark_cristo_redentor_unknown_max_level_terrain_limit: G+100000!
+3087,modifier_landmark_cristo_redentor_ocean_max_level_terrain_limit: G+100000!
+3088,modifier_state_landmark_cristo_redentor_ocean_max_level_terrain_limit: G+100000!
+3089,modifier_landmark_cristo_redentor_lakes_max_level_terrain_limit: G+100000!
+3090,modifier_state_landmark_cristo_redentor_lakes_max_level_terrain_limit: G+100000!
+3091,modifier_landmark_cristo_redentor_forest_max_level_terrain_limit: G+100000!
+3092,modifier_state_landmark_cristo_redentor_forest_max_level_terrain_limit: G+100000!
+3093,modifier_landmark_cristo_redentor_hills_max_level_terrain_limit: G+100000!
+3094,modifier_state_landmark_cristo_redentor_hills_max_level_terrain_limit: G+100000!
+3095,modifier_landmark_cristo_redentor_mountain_max_level_terrain_limit: G+100000!
+3096,modifier_state_landmark_cristo_redentor_mountain_max_level_terrain_limit: G+100000!
+3097,modifier_landmark_cristo_redentor_plains_max_level_terrain_limit: G+100000!
+3098,modifier_state_landmark_cristo_redentor_plains_max_level_terrain_limit: G+100000!
+3099,modifier_landmark_cristo_redentor_urban_max_level_terrain_limit: G+100000!
+3100,modifier_state_landmark_cristo_redentor_urban_max_level_terrain_limit: G+100000!
+3101,modifier_landmark_cristo_redentor_jungle_max_level_terrain_limit: G+100000!
+3102,modifier_state_landmark_cristo_redentor_jungle_max_level_terrain_limit: G+100000!
+3103,modifier_landmark_cristo_redentor_marsh_max_level_terrain_limit: G+100000!
+3104,modifier_state_landmark_cristo_redentor_marsh_max_level_terrain_limit: G+100000!
+3105,modifier_landmark_cristo_redentor_desert_max_level_terrain_limit: G+100000!
+3106,modifier_state_landmark_cristo_redentor_desert_max_level_terrain_limit: G+100000!
+3107,modifier_landmark_cristo_redentor_water_fjords_max_level_terrain_limit: G+100000!
+3108,modifier_state_landmark_cristo_redentor_water_fjords_max_level_terrain_limit: G+100000!
+3109,modifier_landmark_cristo_redentor_water_shallow_sea_max_level_terrain_limit: G+100000!
+3110,modifier_state_landmark_cristo_redentor_water_shallow_sea_max_level_terrain_limit: G+100000!
+3111,modifier_landmark_cristo_redentor_water_deep_ocean_max_level_terrain_limit: G+100000!
+3112,modifier_state_landmark_cristo_redentor_water_deep_ocean_max_level_terrain_limit: G+100000!
+3113,modifier_production_speed_landmark_eiffel_tower_factor: G+10000000.00%!
+3114,modifier_state_production_speed_landmark_eiffel_tower_factor: G+10000000.00%!
+3115,modifier_repair_speed_landmark_eiffel_tower_factor: G+10000000.00%!
+3116,modifier_state_repair_speed_landmark_eiffel_tower_factor: G+10000000.00%!
+3117,modifier_production_cost_landmark_eiffel_tower_factor: R+10000000.00%!
+3118,modifier_landmark_eiffel_tower_max_level_terrain_limit: G+100000!
+3119,modifier_state_landmark_eiffel_tower_max_level_terrain_limit: G+100000!
+3120,modifier_landmark_eiffel_tower_unknown_max_level_terrain_limit: G+100000!
+3121,modifier_state_landmark_eiffel_tower_unknown_max_level_terrain_limit: G+100000!
+3122,modifier_landmark_eiffel_tower_ocean_max_level_terrain_limit: G+100000!
+3123,modifier_state_landmark_eiffel_tower_ocean_max_level_terrain_limit: G+100000!
+3124,modifier_landmark_eiffel_tower_lakes_max_level_terrain_limit: G+100000!
+3125,modifier_state_landmark_eiffel_tower_lakes_max_level_terrain_limit: G+100000!
+3126,modifier_landmark_eiffel_tower_forest_max_level_terrain_limit: G+100000!
+3127,modifier_state_landmark_eiffel_tower_forest_max_level_terrain_limit: G+100000!
+3128,modifier_landmark_eiffel_tower_hills_max_level_terrain_limit: G+100000!
+3129,modifier_state_landmark_eiffel_tower_hills_max_level_terrain_limit: G+100000!
+3130,modifier_landmark_eiffel_tower_mountain_max_level_terrain_limit: G+100000!
+3131,modifier_state_landmark_eiffel_tower_mountain_max_level_terrain_limit: G+100000!
+3132,modifier_landmark_eiffel_tower_plains_max_level_terrain_limit: G+100000!
+3133,modifier_state_landmark_eiffel_tower_plains_max_level_terrain_limit: G+100000!
+3134,modifier_landmark_eiffel_tower_urban_max_level_terrain_limit: G+100000!
+3135,modifier_state_landmark_eiffel_tower_urban_max_level_terrain_limit: G+100000!
+3136,modifier_landmark_eiffel_tower_jungle_max_level_terrain_limit: G+100000!
+3137,modifier_state_landmark_eiffel_tower_jungle_max_level_terrain_limit: G+100000!
+3138,modifier_landmark_eiffel_tower_marsh_max_level_terrain_limit: G+100000!
+3139,modifier_state_landmark_eiffel_tower_marsh_max_level_terrain_limit: G+100000!
+3140,modifier_landmark_eiffel_tower_desert_max_level_terrain_limit: G+100000!
+3141,modifier_state_landmark_eiffel_tower_desert_max_level_terrain_limit: G+100000!
+3142,modifier_landmark_eiffel_tower_water_fjords_max_level_terrain_limit: G+100000!
+3143,modifier_state_landmark_eiffel_tower_water_fjords_max_level_terrain_limit: G+100000!
+3144,modifier_landmark_eiffel_tower_water_shallow_sea_max_level_terrain_limit: G+100000!
+3145,modifier_state_landmark_eiffel_tower_water_shallow_sea_max_level_terrain_limit: G+100000!
+3146,modifier_landmark_eiffel_tower_water_deep_ocean_max_level_terrain_limit: G+100000!
+3147,modifier_state_landmark_eiffel_tower_water_deep_ocean_max_level_terrain_limit: G+100000!
+3148,modifier_production_speed_landmark_statue_of_liberty_factor: G+10000000.00%!
+3149,modifier_state_production_speed_landmark_statue_of_liberty_factor: G+10000000.00%!
+3150,modifier_repair_speed_landmark_statue_of_liberty_factor: G+10000000.00%!
+3151,modifier_state_repair_speed_landmark_statue_of_liberty_factor: G+10000000.00%!
+3152,modifier_production_cost_landmark_statue_of_liberty_factor: R+10000000.00%!
+3153,modifier_landmark_statue_of_liberty_max_level_terrain_limit: G+100000!
+3154,modifier_state_landmark_statue_of_liberty_max_level_terrain_limit: G+100000!
+3155,modifier_landmark_statue_of_liberty_unknown_max_level_terrain_limit: G+100000!
+3156,modifier_state_landmark_statue_of_liberty_unknown_max_level_terrain_limit: G+100000!
+3157,modifier_landmark_statue_of_liberty_ocean_max_level_terrain_limit: G+100000!
+3158,modifier_state_landmark_statue_of_liberty_ocean_max_level_terrain_limit: G+100000!
+3159,modifier_landmark_statue_of_liberty_lakes_max_level_terrain_limit: G+100000!
+3160,modifier_state_landmark_statue_of_liberty_lakes_max_level_terrain_limit: G+100000!
+3161,modifier_landmark_statue_of_liberty_forest_max_level_terrain_limit: G+100000!
+3162,modifier_state_landmark_statue_of_liberty_forest_max_level_terrain_limit: G+100000!
+3163,modifier_landmark_statue_of_liberty_hills_max_level_terrain_limit: G+100000!
+3164,modifier_state_landmark_statue_of_liberty_hills_max_level_terrain_limit: G+100000!
+3165,modifier_landmark_statue_of_liberty_mountain_max_level_terrain_limit: G+100000!
+3166,modifier_state_landmark_statue_of_liberty_mountain_max_level_terrain_limit: G+100000!
+3167,modifier_landmark_statue_of_liberty_plains_max_level_terrain_limit: G+100000!
+3168,modifier_state_landmark_statue_of_liberty_plains_max_level_terrain_limit: G+100000!
+3169,modifier_landmark_statue_of_liberty_urban_max_level_terrain_limit: G+100000!
+3170,modifier_state_landmark_statue_of_liberty_urban_max_level_terrain_limit: G+100000!
+3171,modifier_landmark_statue_of_liberty_jungle_max_level_terrain_limit: G+100000!
+3172,modifier_state_landmark_statue_of_liberty_jungle_max_level_terrain_limit: G+100000!
+3173,modifier_landmark_statue_of_liberty_marsh_max_level_terrain_limit: G+100000!
+3174,modifier_state_landmark_statue_of_liberty_marsh_max_level_terrain_limit: G+100000!
+3175,modifier_landmark_statue_of_liberty_desert_max_level_terrain_limit: G+100000!
+3176,modifier_state_landmark_statue_of_liberty_desert_max_level_terrain_limit: G+100000!
+3177,modifier_landmark_statue_of_liberty_water_fjords_max_level_terrain_limit: G+100000!
+3178,modifier_state_landmark_statue_of_liberty_water_fjords_max_level_terrain_limit: G+100000!
+3179,modifier_landmark_statue_of_liberty_water_shallow_sea_max_level_terrain_limit: G+100000!
+3180,modifier_state_landmark_statue_of_liberty_water_shallow_sea_max_level_terrain_limit: G+100000!
+3181,modifier_landmark_statue_of_liberty_water_deep_ocean_max_level_terrain_limit: G+100000!
+3182,modifier_state_landmark_statue_of_liberty_water_deep_ocean_max_level_terrain_limit: G+100000!
+3183,modifier_production_speed_landmark_kremlin_factor: G+10000000.00%!
+3184,modifier_state_production_speed_landmark_kremlin_factor: G+10000000.00%!
+3185,modifier_repair_speed_landmark_kremlin_factor: G+10000000.00%!
+3186,modifier_state_repair_speed_landmark_kremlin_factor: G+10000000.00%!
+3187,modifier_production_cost_landmark_kremlin_factor: R+10000000.00%!
+3188,modifier_landmark_kremlin_max_level_terrain_limit: G+100000!
+3189,modifier_state_landmark_kremlin_max_level_terrain_limit: G+100000!
+3190,modifier_landmark_kremlin_unknown_max_level_terrain_limit: G+100000!
+3191,modifier_state_landmark_kremlin_unknown_max_level_terrain_limit: G+100000!
+3192,modifier_landmark_kremlin_ocean_max_level_terrain_limit: G+100000!
+3193,modifier_state_landmark_kremlin_ocean_max_level_terrain_limit: G+100000!
+3194,modifier_landmark_kremlin_lakes_max_level_terrain_limit: G+100000!
+3195,modifier_state_landmark_kremlin_lakes_max_level_terrain_limit: G+100000!
+3196,modifier_landmark_kremlin_forest_max_level_terrain_limit: G+100000!
+3197,modifier_state_landmark_kremlin_forest_max_level_terrain_limit: G+100000!
+3198,modifier_landmark_kremlin_hills_max_level_terrain_limit: G+100000!
+3199,modifier_state_landmark_kremlin_hills_max_level_terrain_limit: G+100000!
+3200,modifier_landmark_kremlin_mountain_max_level_terrain_limit: G+100000!
+3201,modifier_state_landmark_kremlin_mountain_max_level_terrain_limit: G+100000!
+3202,modifier_landmark_kremlin_plains_max_level_terrain_limit: G+100000!
+3203,modifier_state_landmark_kremlin_plains_max_level_terrain_limit: G+100000!
+3204,modifier_landmark_kremlin_urban_max_level_terrain_limit: G+100000!
+3205,modifier_state_landmark_kremlin_urban_max_level_terrain_limit: G+100000!
+3206,modifier_landmark_kremlin_jungle_max_level_terrain_limit: G+100000!
+3207,modifier_state_landmark_kremlin_jungle_max_level_terrain_limit: G+100000!
+3208,modifier_landmark_kremlin_marsh_max_level_terrain_limit: G+100000!
+3209,modifier_state_landmark_kremlin_marsh_max_level_terrain_limit: G+100000!
+3210,modifier_landmark_kremlin_desert_max_level_terrain_limit: G+100000!
+3211,modifier_state_landmark_kremlin_desert_max_level_terrain_limit: G+100000!
+3212,modifier_landmark_kremlin_water_fjords_max_level_terrain_limit: G+100000!
+3213,modifier_state_landmark_kremlin_water_fjords_max_level_terrain_limit: G+100000!
+3214,modifier_landmark_kremlin_water_shallow_sea_max_level_terrain_limit: G+100000!
+3215,modifier_state_landmark_kremlin_water_shallow_sea_max_level_terrain_limit: G+100000!
+3216,modifier_landmark_kremlin_water_deep_ocean_max_level_terrain_limit: G+100000!
+3217,modifier_state_landmark_kremlin_water_deep_ocean_max_level_terrain_limit: G+100000!
+3218,modifier_production_speed_landmark_hofburg_palace_factor: G+10000000.00%!
+3219,modifier_state_production_speed_landmark_hofburg_palace_factor: G+10000000.00%!
+3220,modifier_repair_speed_landmark_hofburg_palace_factor: G+10000000.00%!
+3221,modifier_state_repair_speed_landmark_hofburg_palace_factor: G+10000000.00%!
+3222,modifier_production_cost_landmark_hofburg_palace_factor: R+10000000.00%!
+3223,modifier_landmark_hofburg_palace_max_level_terrain_limit: G+100000!
+3224,modifier_state_landmark_hofburg_palace_max_level_terrain_limit: G+100000!
+3225,modifier_landmark_hofburg_palace_unknown_max_level_terrain_limit: G+100000!
+3226,modifier_state_landmark_hofburg_palace_unknown_max_level_terrain_limit: G+100000!
+3227,modifier_landmark_hofburg_palace_ocean_max_level_terrain_limit: G+100000!
+3228,modifier_state_landmark_hofburg_palace_ocean_max_level_terrain_limit: G+100000!
+3229,modifier_landmark_hofburg_palace_lakes_max_level_terrain_limit: G+100000!
+3230,modifier_state_landmark_hofburg_palace_lakes_max_level_terrain_limit: G+100000!
+3231,modifier_landmark_hofburg_palace_forest_max_level_terrain_limit: G+100000!
+3232,modifier_state_landmark_hofburg_palace_forest_max_level_terrain_limit: G+100000!
+3233,modifier_landmark_hofburg_palace_hills_max_level_terrain_limit: G+100000!
+3234,modifier_state_landmark_hofburg_palace_hills_max_level_terrain_limit: G+100000!
+3235,modifier_landmark_hofburg_palace_mountain_max_level_terrain_limit: G+100000!
+3236,modifier_state_landmark_hofburg_palace_mountain_max_level_terrain_limit: G+100000!
+3237,modifier_landmark_hofburg_palace_plains_max_level_terrain_limit: G+100000!
+3238,modifier_state_landmark_hofburg_palace_plains_max_level_terrain_limit: G+100000!
+3239,modifier_landmark_hofburg_palace_urban_max_level_terrain_limit: G+100000!
+3240,modifier_state_landmark_hofburg_palace_urban_max_level_terrain_limit: G+100000!
+3241,modifier_landmark_hofburg_palace_jungle_max_level_terrain_limit: G+100000!
+3242,modifier_state_landmark_hofburg_palace_jungle_max_level_terrain_limit: G+100000!
+3243,modifier_landmark_hofburg_palace_marsh_max_level_terrain_limit: G+100000!
+3244,modifier_state_landmark_hofburg_palace_marsh_max_level_terrain_limit: G+100000!
+3245,modifier_landmark_hofburg_palace_desert_max_level_terrain_limit: G+100000!
+3246,modifier_state_landmark_hofburg_palace_desert_max_level_terrain_limit: G+100000!
+3247,modifier_landmark_hofburg_palace_water_fjords_max_level_terrain_limit: G+100000!
+3248,modifier_state_landmark_hofburg_palace_water_fjords_max_level_terrain_limit: G+100000!
+3249,modifier_landmark_hofburg_palace_water_shallow_sea_max_level_terrain_limit: G+100000!
+3250,modifier_state_landmark_hofburg_palace_water_shallow_sea_max_level_terrain_limit: G+100000!
+3251,modifier_landmark_hofburg_palace_water_deep_ocean_max_level_terrain_limit: G+100000!
+3252,modifier_state_landmark_hofburg_palace_water_deep_ocean_max_level_terrain_limit: G+100000!
+3253,modifier_production_speed_landmark_berlin_reichstag_factor: G+10000000.00%!
+3254,modifier_state_production_speed_landmark_berlin_reichstag_factor: G+10000000.00%!
+3255,modifier_repair_speed_landmark_berlin_reichstag_factor: G+10000000.00%!
+3256,modifier_state_repair_speed_landmark_berlin_reichstag_factor: G+10000000.00%!
+3257,modifier_production_cost_landmark_berlin_reichstag_factor: R+10000000.00%!
+3258,modifier_landmark_berlin_reichstag_max_level_terrain_limit: G+100000!
+3259,modifier_state_landmark_berlin_reichstag_max_level_terrain_limit: G+100000!
+3260,modifier_landmark_berlin_reichstag_unknown_max_level_terrain_limit: G+100000!
+3261,modifier_state_landmark_berlin_reichstag_unknown_max_level_terrain_limit: G+100000!
+3262,modifier_landmark_berlin_reichstag_ocean_max_level_terrain_limit: G+100000!
+3263,modifier_state_landmark_berlin_reichstag_ocean_max_level_terrain_limit: G+100000!
+3264,modifier_landmark_berlin_reichstag_lakes_max_level_terrain_limit: G+100000!
+3265,modifier_state_landmark_berlin_reichstag_lakes_max_level_terrain_limit: G+100000!
+3266,modifier_landmark_berlin_reichstag_forest_max_level_terrain_limit: G+100000!
+3267,modifier_state_landmark_berlin_reichstag_forest_max_level_terrain_limit: G+100000!
+3268,modifier_landmark_berlin_reichstag_hills_max_level_terrain_limit: G+100000!
+3269,modifier_state_landmark_berlin_reichstag_hills_max_level_terrain_limit: G+100000!
+3270,modifier_landmark_berlin_reichstag_mountain_max_level_terrain_limit: G+100000!
+3271,modifier_state_landmark_berlin_reichstag_mountain_max_level_terrain_limit: G+100000!
+3272,modifier_landmark_berlin_reichstag_plains_max_level_terrain_limit: G+100000!
+3273,modifier_state_landmark_berlin_reichstag_plains_max_level_terrain_limit: G+100000!
+3274,modifier_landmark_berlin_reichstag_urban_max_level_terrain_limit: G+100000!
+3275,modifier_state_landmark_berlin_reichstag_urban_max_level_terrain_limit: G+100000!
+3276,modifier_landmark_berlin_reichstag_jungle_max_level_terrain_limit: G+100000!
+3277,modifier_state_landmark_berlin_reichstag_jungle_max_level_terrain_limit: G+100000!
+3278,modifier_landmark_berlin_reichstag_marsh_max_level_terrain_limit: G+100000!
+3279,modifier_state_landmark_berlin_reichstag_marsh_max_level_terrain_limit: G+100000!
+3280,modifier_landmark_berlin_reichstag_desert_max_level_terrain_limit: G+100000!
+3281,modifier_state_landmark_berlin_reichstag_desert_max_level_terrain_limit: G+100000!
+3282,modifier_landmark_berlin_reichstag_water_fjords_max_level_terrain_limit: G+100000!
+3283,modifier_state_landmark_berlin_reichstag_water_fjords_max_level_terrain_limit: G+100000!
+3284,modifier_landmark_berlin_reichstag_water_shallow_sea_max_level_terrain_limit: G+100000!
+3285,modifier_state_landmark_berlin_reichstag_water_shallow_sea_max_level_terrain_limit: G+100000!
+3286,modifier_landmark_berlin_reichstag_water_deep_ocean_max_level_terrain_limit: G+100000!
+3287,modifier_state_landmark_berlin_reichstag_water_deep_ocean_max_level_terrain_limit: G+100000!
+3288,modifier_production_speed_landmark_berlin_volkshalle_factor: G+10000000.00%!
+3289,modifier_state_production_speed_landmark_berlin_volkshalle_factor: G+10000000.00%!
+3290,modifier_repair_speed_landmark_berlin_volkshalle_factor: G+10000000.00%!
+3291,modifier_state_repair_speed_landmark_berlin_volkshalle_factor: G+10000000.00%!
+3292,modifier_production_cost_landmark_berlin_volkshalle_factor: R+10000000.00%!
+3293,modifier_landmark_berlin_volkshalle_max_level_terrain_limit: G+100000!
+3294,modifier_state_landmark_berlin_volkshalle_max_level_terrain_limit: G+100000!
+3295,modifier_landmark_berlin_volkshalle_unknown_max_level_terrain_limit: G+100000!
+3296,modifier_state_landmark_berlin_volkshalle_unknown_max_level_terrain_limit: G+100000!
+3297,modifier_landmark_berlin_volkshalle_ocean_max_level_terrain_limit: G+100000!
+3298,modifier_state_landmark_berlin_volkshalle_ocean_max_level_terrain_limit: G+100000!
+3299,modifier_landmark_berlin_volkshalle_lakes_max_level_terrain_limit: G+100000!
+3300,modifier_state_landmark_berlin_volkshalle_lakes_max_level_terrain_limit: G+100000!
+3301,modifier_landmark_berlin_volkshalle_forest_max_level_terrain_limit: G+100000!
+3302,modifier_state_landmark_berlin_volkshalle_forest_max_level_terrain_limit: G+100000!
+3303,modifier_landmark_berlin_volkshalle_hills_max_level_terrain_limit: G+100000!
+3304,modifier_state_landmark_berlin_volkshalle_hills_max_level_terrain_limit: G+100000!
+3305,modifier_landmark_berlin_volkshalle_mountain_max_level_terrain_limit: G+100000!
+3306,modifier_state_landmark_berlin_volkshalle_mountain_max_level_terrain_limit: G+100000!
+3307,modifier_landmark_berlin_volkshalle_plains_max_level_terrain_limit: G+100000!
+3308,modifier_state_landmark_berlin_volkshalle_plains_max_level_terrain_limit: G+100000!
+3309,modifier_landmark_berlin_volkshalle_urban_max_level_terrain_limit: G+100000!
+3310,modifier_state_landmark_berlin_volkshalle_urban_max_level_terrain_limit: G+100000!
+3311,modifier_landmark_berlin_volkshalle_jungle_max_level_terrain_limit: G+100000!
+3312,modifier_state_landmark_berlin_volkshalle_jungle_max_level_terrain_limit: G+100000!
+3313,modifier_landmark_berlin_volkshalle_marsh_max_level_terrain_limit: G+100000!
+3314,modifier_state_landmark_berlin_volkshalle_marsh_max_level_terrain_limit: G+100000!
+3315,modifier_landmark_berlin_volkshalle_desert_max_level_terrain_limit: G+100000!
+3316,modifier_state_landmark_berlin_volkshalle_desert_max_level_terrain_limit: G+100000!
+3317,modifier_landmark_berlin_volkshalle_water_fjords_max_level_terrain_limit: G+100000!
+3318,modifier_state_landmark_berlin_volkshalle_water_fjords_max_level_terrain_limit: G+100000!
+3319,modifier_landmark_berlin_volkshalle_water_shallow_sea_max_level_terrain_limit: G+100000!
+3320,modifier_state_landmark_berlin_volkshalle_water_shallow_sea_max_level_terrain_limit: G+100000!
+3321,modifier_landmark_berlin_volkshalle_water_deep_ocean_max_level_terrain_limit: G+100000!
+3322,modifier_state_landmark_berlin_volkshalle_water_deep_ocean_max_level_terrain_limit: G+100000!
+3323,modifier_production_speed_landmark_taj_mahal_factor: G+10000000.00%!
+3324,modifier_state_production_speed_landmark_taj_mahal_factor: G+10000000.00%!
+3325,modifier_repair_speed_landmark_taj_mahal_factor: G+10000000.00%!
+3326,modifier_state_repair_speed_landmark_taj_mahal_factor: G+10000000.00%!
+3327,modifier_production_cost_landmark_taj_mahal_factor: R+10000000.00%!
+3328,modifier_landmark_taj_mahal_max_level_terrain_limit: G+100000!
+3329,modifier_state_landmark_taj_mahal_max_level_terrain_limit: G+100000!
+3330,modifier_landmark_taj_mahal_unknown_max_level_terrain_limit: G+100000!
+3331,modifier_state_landmark_taj_mahal_unknown_max_level_terrain_limit: G+100000!
+3332,modifier_landmark_taj_mahal_ocean_max_level_terrain_limit: G+100000!
+3333,modifier_state_landmark_taj_mahal_ocean_max_level_terrain_limit: G+100000!
+3334,modifier_landmark_taj_mahal_lakes_max_level_terrain_limit: G+100000!
+3335,modifier_state_landmark_taj_mahal_lakes_max_level_terrain_limit: G+100000!
+3336,modifier_landmark_taj_mahal_forest_max_level_terrain_limit: G+100000!
+3337,modifier_state_landmark_taj_mahal_forest_max_level_terrain_limit: G+100000!
+3338,modifier_landmark_taj_mahal_hills_max_level_terrain_limit: G+100000!
+3339,modifier_state_landmark_taj_mahal_hills_max_level_terrain_limit: G+100000!
+3340,modifier_landmark_taj_mahal_mountain_max_level_terrain_limit: G+100000!
+3341,modifier_state_landmark_taj_mahal_mountain_max_level_terrain_limit: G+100000!
+3342,modifier_landmark_taj_mahal_plains_max_level_terrain_limit: G+100000!
+3343,modifier_state_landmark_taj_mahal_plains_max_level_terrain_limit: G+100000!
+3344,modifier_landmark_taj_mahal_urban_max_level_terrain_limit: G+100000!
+3345,modifier_state_landmark_taj_mahal_urban_max_level_terrain_limit: G+100000!
+3346,modifier_landmark_taj_mahal_jungle_max_level_terrain_limit: G+100000!
+3347,modifier_state_landmark_taj_mahal_jungle_max_level_terrain_limit: G+100000!
+3348,modifier_landmark_taj_mahal_marsh_max_level_terrain_limit: G+100000!
+3349,modifier_state_landmark_taj_mahal_marsh_max_level_terrain_limit: G+100000!
+3350,modifier_landmark_taj_mahal_desert_max_level_terrain_limit: G+100000!
+3351,modifier_state_landmark_taj_mahal_desert_max_level_terrain_limit: G+100000!
+3352,modifier_landmark_taj_mahal_water_fjords_max_level_terrain_limit: G+100000!
+3353,modifier_state_landmark_taj_mahal_water_fjords_max_level_terrain_limit: G+100000!
+3354,modifier_landmark_taj_mahal_water_shallow_sea_max_level_terrain_limit: G+100000!
+3355,modifier_state_landmark_taj_mahal_water_shallow_sea_max_level_terrain_limit: G+100000!
+3356,modifier_landmark_taj_mahal_water_deep_ocean_max_level_terrain_limit: G+100000!
+3357,modifier_state_landmark_taj_mahal_water_deep_ocean_max_level_terrain_limit: G+100000!
+3358,modifier_production_speed_landmark_sadabad_complex_factor: G+10000000.00%!
+3359,modifier_state_production_speed_landmark_sadabad_complex_factor: G+10000000.00%!
+3360,modifier_repair_speed_landmark_sadabad_complex_factor: G+10000000.00%!
+3361,modifier_state_repair_speed_landmark_sadabad_complex_factor: G+10000000.00%!
+3362,modifier_production_cost_landmark_sadabad_complex_factor: R+10000000.00%!
+3363,modifier_landmark_sadabad_complex_max_level_terrain_limit: G+100000!
+3364,modifier_state_landmark_sadabad_complex_max_level_terrain_limit: G+100000!
+3365,modifier_landmark_sadabad_complex_unknown_max_level_terrain_limit: G+100000!
+3366,modifier_state_landmark_sadabad_complex_unknown_max_level_terrain_limit: G+100000!
+3367,modifier_landmark_sadabad_complex_ocean_max_level_terrain_limit: G+100000!
+3368,modifier_state_landmark_sadabad_complex_ocean_max_level_terrain_limit: G+100000!
+3369,modifier_landmark_sadabad_complex_lakes_max_level_terrain_limit: G+100000!
+3370,modifier_state_landmark_sadabad_complex_lakes_max_level_terrain_limit: G+100000!
+3371,modifier_landmark_sadabad_complex_forest_max_level_terrain_limit: G+100000!
+3372,modifier_state_landmark_sadabad_complex_forest_max_level_terrain_limit: G+100000!
+3373,modifier_landmark_sadabad_complex_hills_max_level_terrain_limit: G+100000!
+3374,modifier_state_landmark_sadabad_complex_hills_max_level_terrain_limit: G+100000!
+3375,modifier_landmark_sadabad_complex_mountain_max_level_terrain_limit: G+100000!
+3376,modifier_state_landmark_sadabad_complex_mountain_max_level_terrain_limit: G+100000!
+3377,modifier_landmark_sadabad_complex_plains_max_level_terrain_limit: G+100000!
+3378,modifier_state_landmark_sadabad_complex_plains_max_level_terrain_limit: G+100000!
+3379,modifier_landmark_sadabad_complex_urban_max_level_terrain_limit: G+100000!
+3380,modifier_state_landmark_sadabad_complex_urban_max_level_terrain_limit: G+100000!
+3381,modifier_landmark_sadabad_complex_jungle_max_level_terrain_limit: G+100000!
+3382,modifier_state_landmark_sadabad_complex_jungle_max_level_terrain_limit: G+100000!
+3383,modifier_landmark_sadabad_complex_marsh_max_level_terrain_limit: G+100000!
+3384,modifier_state_landmark_sadabad_complex_marsh_max_level_terrain_limit: G+100000!
+3385,modifier_landmark_sadabad_complex_desert_max_level_terrain_limit: G+100000!
+3386,modifier_state_landmark_sadabad_complex_desert_max_level_terrain_limit: G+100000!
+3387,modifier_landmark_sadabad_complex_water_fjords_max_level_terrain_limit: G+100000!
+3388,modifier_state_landmark_sadabad_complex_water_fjords_max_level_terrain_limit: G+100000!
+3389,modifier_landmark_sadabad_complex_water_shallow_sea_max_level_terrain_limit: G+100000!
+3390,modifier_state_landmark_sadabad_complex_water_shallow_sea_max_level_terrain_limit: G+100000!
+3391,modifier_landmark_sadabad_complex_water_deep_ocean_max_level_terrain_limit: G+100000!
+3392,modifier_state_landmark_sadabad_complex_water_deep_ocean_max_level_terrain_limit: G+100000!
+3393,modifier_production_speed_landmark_hagia_sophia_factor: G+10000000.00%!
+3394,modifier_state_production_speed_landmark_hagia_sophia_factor: G+10000000.00%!
+3395,modifier_repair_speed_landmark_hagia_sophia_factor: G+10000000.00%!
+3396,modifier_state_repair_speed_landmark_hagia_sophia_factor: G+10000000.00%!
+3397,modifier_production_cost_landmark_hagia_sophia_factor: R+10000000.00%!
+3398,modifier_landmark_hagia_sophia_max_level_terrain_limit: G+100000!
+3399,modifier_state_landmark_hagia_sophia_max_level_terrain_limit: G+100000!
+3400,modifier_landmark_hagia_sophia_unknown_max_level_terrain_limit: G+100000!
+3401,modifier_state_landmark_hagia_sophia_unknown_max_level_terrain_limit: G+100000!
+3402,modifier_landmark_hagia_sophia_ocean_max_level_terrain_limit: G+100000!
+3403,modifier_state_landmark_hagia_sophia_ocean_max_level_terrain_limit: G+100000!
+3404,modifier_landmark_hagia_sophia_lakes_max_level_terrain_limit: G+100000!
+3405,modifier_state_landmark_hagia_sophia_lakes_max_level_terrain_limit: G+100000!
+3406,modifier_landmark_hagia_sophia_forest_max_level_terrain_limit: G+100000!
+3407,modifier_state_landmark_hagia_sophia_forest_max_level_terrain_limit: G+100000!
+3408,modifier_landmark_hagia_sophia_hills_max_level_terrain_limit: G+100000!
+3409,modifier_state_landmark_hagia_sophia_hills_max_level_terrain_limit: G+100000!
+3410,modifier_landmark_hagia_sophia_mountain_max_level_terrain_limit: G+100000!
+3411,modifier_state_landmark_hagia_sophia_mountain_max_level_terrain_limit: G+100000!
+3412,modifier_landmark_hagia_sophia_plains_max_level_terrain_limit: G+100000!
+3413,modifier_state_landmark_hagia_sophia_plains_max_level_terrain_limit: G+100000!
+3414,modifier_landmark_hagia_sophia_urban_max_level_terrain_limit: G+100000!
+3415,modifier_state_landmark_hagia_sophia_urban_max_level_terrain_limit: G+100000!
+3416,modifier_landmark_hagia_sophia_jungle_max_level_terrain_limit: G+100000!
+3417,modifier_state_landmark_hagia_sophia_jungle_max_level_terrain_limit: G+100000!
+3418,modifier_landmark_hagia_sophia_marsh_max_level_terrain_limit: G+100000!
+3419,modifier_state_landmark_hagia_sophia_marsh_max_level_terrain_limit: G+100000!
+3420,modifier_landmark_hagia_sophia_desert_max_level_terrain_limit: G+100000!
+3421,modifier_state_landmark_hagia_sophia_desert_max_level_terrain_limit: G+100000!
+3422,modifier_landmark_hagia_sophia_water_fjords_max_level_terrain_limit: G+100000!
+3423,modifier_state_landmark_hagia_sophia_water_fjords_max_level_terrain_limit: G+100000!
+3424,modifier_landmark_hagia_sophia_water_shallow_sea_max_level_terrain_limit: G+100000!
+3425,modifier_state_landmark_hagia_sophia_water_shallow_sea_max_level_terrain_limit: G+100000!
+3426,modifier_landmark_hagia_sophia_water_deep_ocean_max_level_terrain_limit: G+100000!
+3427,modifier_state_landmark_hagia_sophia_water_deep_ocean_max_level_terrain_limit: G+100000!
+3428,modifier_production_speed_landmark_forbidden_city_factor: G+10000000.00%!
+3429,modifier_state_production_speed_landmark_forbidden_city_factor: G+10000000.00%!
+3430,modifier_repair_speed_landmark_forbidden_city_factor: G+10000000.00%!
+3431,modifier_state_repair_speed_landmark_forbidden_city_factor: G+10000000.00%!
+3432,modifier_production_cost_landmark_forbidden_city_factor: R+10000000.00%!
+3433,modifier_landmark_forbidden_city_max_level_terrain_limit: G+100000!
+3434,modifier_state_landmark_forbidden_city_max_level_terrain_limit: G+100000!
+3435,modifier_landmark_forbidden_city_unknown_max_level_terrain_limit: G+100000!
+3436,modifier_state_landmark_forbidden_city_unknown_max_level_terrain_limit: G+100000!
+3437,modifier_landmark_forbidden_city_ocean_max_level_terrain_limit: G+100000!
+3438,modifier_state_landmark_forbidden_city_ocean_max_level_terrain_limit: G+100000!
+3439,modifier_landmark_forbidden_city_lakes_max_level_terrain_limit: G+100000!
+3440,modifier_state_landmark_forbidden_city_lakes_max_level_terrain_limit: G+100000!
+3441,modifier_landmark_forbidden_city_forest_max_level_terrain_limit: G+100000!
+3442,modifier_state_landmark_forbidden_city_forest_max_level_terrain_limit: G+100000!
+3443,modifier_landmark_forbidden_city_hills_max_level_terrain_limit: G+100000!
+3444,modifier_state_landmark_forbidden_city_hills_max_level_terrain_limit: G+100000!
+3445,modifier_landmark_forbidden_city_mountain_max_level_terrain_limit: G+100000!
+3446,modifier_state_landmark_forbidden_city_mountain_max_level_terrain_limit: G+100000!
+3447,modifier_landmark_forbidden_city_plains_max_level_terrain_limit: G+100000!
+3448,modifier_state_landmark_forbidden_city_plains_max_level_terrain_limit: G+100000!
+3449,modifier_landmark_forbidden_city_urban_max_level_terrain_limit: G+100000!
+3450,modifier_state_landmark_forbidden_city_urban_max_level_terrain_limit: G+100000!
+3451,modifier_landmark_forbidden_city_jungle_max_level_terrain_limit: G+100000!
+3452,modifier_state_landmark_forbidden_city_jungle_max_level_terrain_limit: G+100000!
+3453,modifier_landmark_forbidden_city_marsh_max_level_terrain_limit: G+100000!
+3454,modifier_state_landmark_forbidden_city_marsh_max_level_terrain_limit: G+100000!
+3455,modifier_landmark_forbidden_city_desert_max_level_terrain_limit: G+100000!
+3456,modifier_state_landmark_forbidden_city_desert_max_level_terrain_limit: G+100000!
+3457,modifier_landmark_forbidden_city_water_fjords_max_level_terrain_limit: G+100000!
+3458,modifier_state_landmark_forbidden_city_water_fjords_max_level_terrain_limit: G+100000!
+3459,modifier_landmark_forbidden_city_water_shallow_sea_max_level_terrain_limit: G+100000!
+3460,modifier_state_landmark_forbidden_city_water_shallow_sea_max_level_terrain_limit: G+100000!
+3461,modifier_landmark_forbidden_city_water_deep_ocean_max_level_terrain_limit: G+100000!
+3462,modifier_state_landmark_forbidden_city_water_deep_ocean_max_level_terrain_limit: G+100000!
+3463,modifier_production_speed_landmark_nanjing_presidential_palace_factor: G+10000000.00%!
+3464,modifier_state_production_speed_landmark_nanjing_presidential_palace_factor: G+10000000.00%!
+3465,modifier_repair_speed_landmark_nanjing_presidential_palace_factor: G+10000000.00%!
+3466,modifier_state_repair_speed_landmark_nanjing_presidential_palace_factor: G+10000000.00%!
+3467,modifier_production_cost_landmark_nanjing_presidential_palace_factor: R+10000000.00%!
+3468,modifier_landmark_nanjing_presidential_palace_max_level_terrain_limit: G+100000!
+3469,modifier_state_landmark_nanjing_presidential_palace_max_level_terrain_limit: G+100000!
+3470,modifier_landmark_nanjing_presidential_palace_unknown_max_level_terrain_limit: G+100000!
+3471,modifier_state_landmark_nanjing_presidential_palace_unknown_max_level_terrain_limit: G+100000!
+3472,modifier_landmark_nanjing_presidential_palace_ocean_max_level_terrain_limit: G+100000!
+3473,modifier_state_landmark_nanjing_presidential_palace_ocean_max_level_terrain_limit: G+100000!
+3474,modifier_landmark_nanjing_presidential_palace_lakes_max_level_terrain_limit: G+100000!
+3475,modifier_state_landmark_nanjing_presidential_palace_lakes_max_level_terrain_limit: G+100000!
+3476,modifier_landmark_nanjing_presidential_palace_forest_max_level_terrain_limit: G+100000!
+3477,modifier_state_landmark_nanjing_presidential_palace_forest_max_level_terrain_limit: G+100000!
+3478,modifier_landmark_nanjing_presidential_palace_hills_max_level_terrain_limit: G+100000!
+3479,modifier_state_landmark_nanjing_presidential_palace_hills_max_level_terrain_limit: G+100000!
+3480,modifier_landmark_nanjing_presidential_palace_mountain_max_level_terrain_limit: G+100000!
+3481,modifier_state_landmark_nanjing_presidential_palace_mountain_max_level_terrain_limit: G+100000!
+3482,modifier_landmark_nanjing_presidential_palace_plains_max_level_terrain_limit: G+100000!
+3483,modifier_state_landmark_nanjing_presidential_palace_plains_max_level_terrain_limit: G+100000!
+3484,modifier_landmark_nanjing_presidential_palace_urban_max_level_terrain_limit: G+100000!
+3485,modifier_state_landmark_nanjing_presidential_palace_urban_max_level_terrain_limit: G+100000!
+3486,modifier_landmark_nanjing_presidential_palace_jungle_max_level_terrain_limit: G+100000!
+3487,modifier_state_landmark_nanjing_presidential_palace_jungle_max_level_terrain_limit: G+100000!
+3488,modifier_landmark_nanjing_presidential_palace_marsh_max_level_terrain_limit: G+100000!
+3489,modifier_state_landmark_nanjing_presidential_palace_marsh_max_level_terrain_limit: G+100000!
+3490,modifier_landmark_nanjing_presidential_palace_desert_max_level_terrain_limit: G+100000!
+3491,modifier_state_landmark_nanjing_presidential_palace_desert_max_level_terrain_limit: G+100000!
+3492,modifier_landmark_nanjing_presidential_palace_water_fjords_max_level_terrain_limit: G+100000!
+3493,modifier_state_landmark_nanjing_presidential_palace_water_fjords_max_level_terrain_limit: G+100000!
+3494,modifier_landmark_nanjing_presidential_palace_water_shallow_sea_max_level_terrain_limit: G+100000!
+3495,modifier_state_landmark_nanjing_presidential_palace_water_shallow_sea_max_level_terrain_limit: G+100000!
+3496,modifier_landmark_nanjing_presidential_palace_water_deep_ocean_max_level_terrain_limit: G+100000!
+3497,modifier_state_landmark_nanjing_presidential_palace_water_deep_ocean_max_level_terrain_limit: G+100000!
+3498,modifier_production_speed_landmark_nanjing_presidential_palace_prc_factor: G+10000000.00%!
+3499,modifier_state_production_speed_landmark_nanjing_presidential_palace_prc_factor: G+10000000.00%!
+3500,modifier_repair_speed_landmark_nanjing_presidential_palace_prc_factor: G+10000000.00%!
+3501,modifier_state_repair_speed_landmark_nanjing_presidential_palace_prc_factor: G+10000000.00%!
+3502,modifier_production_cost_landmark_nanjing_presidential_palace_prc_factor: R+10000000.00%!
+3503,modifier_landmark_nanjing_presidential_palace_prc_max_level_terrain_limit: G+100000!
+3504,modifier_state_landmark_nanjing_presidential_palace_prc_max_level_terrain_limit: G+100000!
+3505,modifier_landmark_nanjing_presidential_palace_prc_unknown_max_level_terrain_limit: G+100000!
+3506,modifier_state_landmark_nanjing_presidential_palace_prc_unknown_max_level_terrain_limit: G+100000!
+3507,modifier_landmark_nanjing_presidential_palace_prc_ocean_max_level_terrain_limit: G+100000!
+3508,modifier_state_landmark_nanjing_presidential_palace_prc_ocean_max_level_terrain_limit: G+100000!
+3509,modifier_landmark_nanjing_presidential_palace_prc_lakes_max_level_terrain_limit: G+100000!
+3510,modifier_state_landmark_nanjing_presidential_palace_prc_lakes_max_level_terrain_limit: G+100000!
+3511,modifier_landmark_nanjing_presidential_palace_prc_forest_max_level_terrain_limit: G+100000!
+3512,modifier_state_landmark_nanjing_presidential_palace_prc_forest_max_level_terrain_limit: G+100000!
+3513,modifier_landmark_nanjing_presidential_palace_prc_hills_max_level_terrain_limit: G+100000!
+3514,modifier_state_landmark_nanjing_presidential_palace_prc_hills_max_level_terrain_limit: G+100000!
+3515,modifier_landmark_nanjing_presidential_palace_prc_mountain_max_level_terrain_limit: G+100000!
+3516,modifier_state_landmark_nanjing_presidential_palace_prc_mountain_max_level_terrain_limit: G+100000!
+3517,modifier_landmark_nanjing_presidential_palace_prc_plains_max_level_terrain_limit: G+100000!
+3518,modifier_state_landmark_nanjing_presidential_palace_prc_plains_max_level_terrain_limit: G+100000!
+3519,modifier_landmark_nanjing_presidential_palace_prc_urban_max_level_terrain_limit: G+100000!
+3520,modifier_state_landmark_nanjing_presidential_palace_prc_urban_max_level_terrain_limit: G+100000!
+3521,modifier_landmark_nanjing_presidential_palace_prc_jungle_max_level_terrain_limit: G+100000!
+3522,modifier_state_landmark_nanjing_presidential_palace_prc_jungle_max_level_terrain_limit: G+100000!
+3523,modifier_landmark_nanjing_presidential_palace_prc_marsh_max_level_terrain_limit: G+100000!
+3524,modifier_state_landmark_nanjing_presidential_palace_prc_marsh_max_level_terrain_limit: G+100000!
+3525,modifier_landmark_nanjing_presidential_palace_prc_desert_max_level_terrain_limit: G+100000!
+3526,modifier_state_landmark_nanjing_presidential_palace_prc_desert_max_level_terrain_limit: G+100000!
+3527,modifier_landmark_nanjing_presidential_palace_prc_water_fjords_max_level_terrain_limit: G+100000!
+3528,modifier_state_landmark_nanjing_presidential_palace_prc_water_fjords_max_level_terrain_limit: G+100000!
+3529,modifier_landmark_nanjing_presidential_palace_prc_water_shallow_sea_max_level_terrain_limit: G+100000!
+3530,modifier_state_landmark_nanjing_presidential_palace_prc_water_shallow_sea_max_level_terrain_limit: G+100000!
+3531,modifier_landmark_nanjing_presidential_palace_prc_water_deep_ocean_max_level_terrain_limit: G+100000!
+3532,modifier_state_landmark_nanjing_presidential_palace_prc_water_deep_ocean_max_level_terrain_limit: G+100000!
+3533,modifier_production_speed_landmark_nanjing_presidential_palace_gen_factor: G+10000000.00%!
+3534,modifier_state_production_speed_landmark_nanjing_presidential_palace_gen_factor: G+10000000.00%!
+3535,modifier_repair_speed_landmark_nanjing_presidential_palace_gen_factor: G+10000000.00%!
+3536,modifier_state_repair_speed_landmark_nanjing_presidential_palace_gen_factor: G+10000000.00%!
+3537,modifier_production_cost_landmark_nanjing_presidential_palace_gen_factor: R+10000000.00%!
+3538,modifier_landmark_nanjing_presidential_palace_gen_max_level_terrain_limit: G+100000!
+3539,modifier_state_landmark_nanjing_presidential_palace_gen_max_level_terrain_limit: G+100000!
+3540,modifier_landmark_nanjing_presidential_palace_gen_unknown_max_level_terrain_limit: G+100000!
+3541,modifier_state_landmark_nanjing_presidential_palace_gen_unknown_max_level_terrain_limit: G+100000!
+3542,modifier_landmark_nanjing_presidential_palace_gen_ocean_max_level_terrain_limit: G+100000!
+3543,modifier_state_landmark_nanjing_presidential_palace_gen_ocean_max_level_terrain_limit: G+100000!
+3544,modifier_landmark_nanjing_presidential_palace_gen_lakes_max_level_terrain_limit: G+100000!
+3545,modifier_state_landmark_nanjing_presidential_palace_gen_lakes_max_level_terrain_limit: G+100000!
+3546,modifier_landmark_nanjing_presidential_palace_gen_forest_max_level_terrain_limit: G+100000!
+3547,modifier_state_landmark_nanjing_presidential_palace_gen_forest_max_level_terrain_limit: G+100000!
+3548,modifier_landmark_nanjing_presidential_palace_gen_hills_max_level_terrain_limit: G+100000!
+3549,modifier_state_landmark_nanjing_presidential_palace_gen_hills_max_level_terrain_limit: G+100000!
+3550,modifier_landmark_nanjing_presidential_palace_gen_mountain_max_level_terrain_limit: G+100000!
+3551,modifier_state_landmark_nanjing_presidential_palace_gen_mountain_max_level_terrain_limit: G+100000!
+3552,modifier_landmark_nanjing_presidential_palace_gen_plains_max_level_terrain_limit: G+100000!
+3553,modifier_state_landmark_nanjing_presidential_palace_gen_plains_max_level_terrain_limit: G+100000!
+3554,modifier_landmark_nanjing_presidential_palace_gen_urban_max_level_terrain_limit: G+100000!
+3555,modifier_state_landmark_nanjing_presidential_palace_gen_urban_max_level_terrain_limit: G+100000!
+3556,modifier_landmark_nanjing_presidential_palace_gen_jungle_max_level_terrain_limit: G+100000!
+3557,modifier_state_landmark_nanjing_presidential_palace_gen_jungle_max_level_terrain_limit: G+100000!
+3558,modifier_landmark_nanjing_presidential_palace_gen_marsh_max_level_terrain_limit: G+100000!
+3559,modifier_state_landmark_nanjing_presidential_palace_gen_marsh_max_level_terrain_limit: G+100000!
+3560,modifier_landmark_nanjing_presidential_palace_gen_desert_max_level_terrain_limit: G+100000!
+3561,modifier_state_landmark_nanjing_presidential_palace_gen_desert_max_level_terrain_limit: G+100000!
+3562,modifier_landmark_nanjing_presidential_palace_gen_water_fjords_max_level_terrain_limit: G+100000!
+3563,modifier_state_landmark_nanjing_presidential_palace_gen_water_fjords_max_level_terrain_limit: G+100000!
+3564,modifier_landmark_nanjing_presidential_palace_gen_water_shallow_sea_max_level_terrain_limit: G+100000!
+3565,modifier_state_landmark_nanjing_presidential_palace_gen_water_shallow_sea_max_level_terrain_limit: G+100000!
+3566,modifier_landmark_nanjing_presidential_palace_gen_water_deep_ocean_max_level_terrain_limit: G+100000!
+3567,modifier_state_landmark_nanjing_presidential_palace_gen_water_deep_ocean_max_level_terrain_limit: G+100000!
+3568,modifier_production_speed_landmark_great_wall_section_factor: G+10000000.00%!
+3569,modifier_state_production_speed_landmark_great_wall_section_factor: G+10000000.00%!
+3570,modifier_repair_speed_landmark_great_wall_section_factor: G+10000000.00%!
+3571,modifier_state_repair_speed_landmark_great_wall_section_factor: G+10000000.00%!
+3572,modifier_production_cost_landmark_great_wall_section_factor: R+10000000.00%!
+3573,modifier_landmark_great_wall_section_max_level_terrain_limit: G+100000!
+3574,modifier_state_landmark_great_wall_section_max_level_terrain_limit: G+100000!
+3575,modifier_landmark_great_wall_section_unknown_max_level_terrain_limit: G+100000!
+3576,modifier_state_landmark_great_wall_section_unknown_max_level_terrain_limit: G+100000!
+3577,modifier_landmark_great_wall_section_ocean_max_level_terrain_limit: G+100000!
+3578,modifier_state_landmark_great_wall_section_ocean_max_level_terrain_limit: G+100000!
+3579,modifier_landmark_great_wall_section_lakes_max_level_terrain_limit: G+100000!
+3580,modifier_state_landmark_great_wall_section_lakes_max_level_terrain_limit: G+100000!
+3581,modifier_landmark_great_wall_section_forest_max_level_terrain_limit: G+100000!
+3582,modifier_state_landmark_great_wall_section_forest_max_level_terrain_limit: G+100000!
+3583,modifier_landmark_great_wall_section_hills_max_level_terrain_limit: G+100000!
+3584,modifier_state_landmark_great_wall_section_hills_max_level_terrain_limit: G+100000!
+3585,modifier_landmark_great_wall_section_mountain_max_level_terrain_limit: G+100000!
+3586,modifier_state_landmark_great_wall_section_mountain_max_level_terrain_limit: G+100000!
+3587,modifier_landmark_great_wall_section_plains_max_level_terrain_limit: G+100000!
+3588,modifier_state_landmark_great_wall_section_plains_max_level_terrain_limit: G+100000!
+3589,modifier_landmark_great_wall_section_urban_max_level_terrain_limit: G+100000!
+3590,modifier_state_landmark_great_wall_section_urban_max_level_terrain_limit: G+100000!
+3591,modifier_landmark_great_wall_section_jungle_max_level_terrain_limit: G+100000!
+3592,modifier_state_landmark_great_wall_section_jungle_max_level_terrain_limit: G+100000!
+3593,modifier_landmark_great_wall_section_marsh_max_level_terrain_limit: G+100000!
+3594,modifier_state_landmark_great_wall_section_marsh_max_level_terrain_limit: G+100000!
+3595,modifier_landmark_great_wall_section_desert_max_level_terrain_limit: G+100000!
+3596,modifier_state_landmark_great_wall_section_desert_max_level_terrain_limit: G+100000!
+3597,modifier_landmark_great_wall_section_water_fjords_max_level_terrain_limit: G+100000!
+3598,modifier_state_landmark_great_wall_section_water_fjords_max_level_terrain_limit: G+100000!
+3599,modifier_landmark_great_wall_section_water_shallow_sea_max_level_terrain_limit: G+100000!
+3600,modifier_state_landmark_great_wall_section_water_shallow_sea_max_level_terrain_limit: G+100000!
+3601,modifier_landmark_great_wall_section_water_deep_ocean_max_level_terrain_limit: G+100000!
+3602,modifier_state_landmark_great_wall_section_water_deep_ocean_max_level_terrain_limit: G+100000!
+3603,modifier_production_speed_landmark_tokyo_imperial_palace_factor: G+10000000.00%!
+3604,modifier_state_production_speed_landmark_tokyo_imperial_palace_factor: G+10000000.00%!
+3605,modifier_repair_speed_landmark_tokyo_imperial_palace_factor: G+10000000.00%!
+3606,modifier_state_repair_speed_landmark_tokyo_imperial_palace_factor: G+10000000.00%!
+3607,modifier_production_cost_landmark_tokyo_imperial_palace_factor: R+10000000.00%!
+3608,modifier_landmark_tokyo_imperial_palace_max_level_terrain_limit: G+100000!
+3609,modifier_state_landmark_tokyo_imperial_palace_max_level_terrain_limit: G+100000!
+3610,modifier_landmark_tokyo_imperial_palace_unknown_max_level_terrain_limit: G+100000!
+3611,modifier_state_landmark_tokyo_imperial_palace_unknown_max_level_terrain_limit: G+100000!
+3612,modifier_landmark_tokyo_imperial_palace_ocean_max_level_terrain_limit: G+100000!
+3613,modifier_state_landmark_tokyo_imperial_palace_ocean_max_level_terrain_limit: G+100000!
+3614,modifier_landmark_tokyo_imperial_palace_lakes_max_level_terrain_limit: G+100000!
+3615,modifier_state_landmark_tokyo_imperial_palace_lakes_max_level_terrain_limit: G+100000!
+3616,modifier_landmark_tokyo_imperial_palace_forest_max_level_terrain_limit: G+100000!
+3617,modifier_state_landmark_tokyo_imperial_palace_forest_max_level_terrain_limit: G+100000!
+3618,modifier_landmark_tokyo_imperial_palace_hills_max_level_terrain_limit: G+100000!
+3619,modifier_state_landmark_tokyo_imperial_palace_hills_max_level_terrain_limit: G+100000!
+3620,modifier_landmark_tokyo_imperial_palace_mountain_max_level_terrain_limit: G+100000!
+3621,modifier_state_landmark_tokyo_imperial_palace_mountain_max_level_terrain_limit: G+100000!
+3622,modifier_landmark_tokyo_imperial_palace_plains_max_level_terrain_limit: G+100000!
+3623,modifier_state_landmark_tokyo_imperial_palace_plains_max_level_terrain_limit: G+100000!
+3624,modifier_landmark_tokyo_imperial_palace_urban_max_level_terrain_limit: G+100000!
+3625,modifier_state_landmark_tokyo_imperial_palace_urban_max_level_terrain_limit: G+100000!
+3626,modifier_landmark_tokyo_imperial_palace_jungle_max_level_terrain_limit: G+100000!
+3627,modifier_state_landmark_tokyo_imperial_palace_jungle_max_level_terrain_limit: G+100000!
+3628,modifier_landmark_tokyo_imperial_palace_marsh_max_level_terrain_limit: G+100000!
+3629,modifier_state_landmark_tokyo_imperial_palace_marsh_max_level_terrain_limit: G+100000!
+3630,modifier_landmark_tokyo_imperial_palace_desert_max_level_terrain_limit: G+100000!
+3631,modifier_state_landmark_tokyo_imperial_palace_desert_max_level_terrain_limit: G+100000!
+3632,modifier_landmark_tokyo_imperial_palace_water_fjords_max_level_terrain_limit: G+100000!
+3633,modifier_state_landmark_tokyo_imperial_palace_water_fjords_max_level_terrain_limit: G+100000!
+3634,modifier_landmark_tokyo_imperial_palace_water_shallow_sea_max_level_terrain_limit: G+100000!
+3635,modifier_state_landmark_tokyo_imperial_palace_water_shallow_sea_max_level_terrain_limit: G+100000!
+3636,modifier_landmark_tokyo_imperial_palace_water_deep_ocean_max_level_terrain_limit: G+100000!
+3637,modifier_state_landmark_tokyo_imperial_palace_water_deep_ocean_max_level_terrain_limit: G+100000!
+3638,modifier_production_speed_landmark_national_diet_factor: G+10000000.00%!
+3639,modifier_state_production_speed_landmark_national_diet_factor: G+10000000.00%!
+3640,modifier_repair_speed_landmark_national_diet_factor: G+10000000.00%!
+3641,modifier_state_repair_speed_landmark_national_diet_factor: G+10000000.00%!
+3642,modifier_production_cost_landmark_national_diet_factor: R+10000000.00%!
+3643,modifier_landmark_national_diet_max_level_terrain_limit: G+100000!
+3644,modifier_state_landmark_national_diet_max_level_terrain_limit: G+100000!
+3645,modifier_landmark_national_diet_unknown_max_level_terrain_limit: G+100000!
+3646,modifier_state_landmark_national_diet_unknown_max_level_terrain_limit: G+100000!
+3647,modifier_landmark_national_diet_ocean_max_level_terrain_limit: G+100000!
+3648,modifier_state_landmark_national_diet_ocean_max_level_terrain_limit: G+100000!
+3649,modifier_landmark_national_diet_lakes_max_level_terrain_limit: G+100000!
+3650,modifier_state_landmark_national_diet_lakes_max_level_terrain_limit: G+100000!
+3651,modifier_landmark_national_diet_forest_max_level_terrain_limit: G+100000!
