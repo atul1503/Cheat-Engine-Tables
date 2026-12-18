@@ -1,6 +1,86 @@
 <?xml version="1.0" encoding="utf-8"?>
 <CheatTable CheatEngineTableVersion="52">
-  <CheatEntries/>
+  <CheatEntries>
+    <CheatEntry>
+      <ID>4</ID>
+      <Description>"SCRIPTS"</Description>
+      <Options moAllowManualCollapseAndExpand="1"/>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>2</ID>
+          <Description>"Instant coring/army/navy training"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>{ Game   : eu4.exe
+  Version: 
+  Date   : 2026-12-16
+  Author : atult
+  Description : 
+
+  &lt;Optional info&gt;
+}
+
+[ENABLE]
+
+aobscanmodule(instant_full_army_train,eu4.exe,8B 41 30 89 02 48 8B C2) // should be unique
+alloc(newmem,$100,instant_full_army_train)
+
+label(code)
+label(return)
+
+newmem:
+
+code:
+  mov [rcx+30-8],#0
+  mov eax,[rcx+30]
+  mov [rdx],eax
+  jmp return
+
+instant_full_army_train:
+  jmp newmem
+return:
+registersymbol(instant_full_army_train)
+
+[DISABLE]
+
+instant_full_army_train:
+  db 8B 41 30 89 02
+
+unregistersymbol(instant_full_army_train)
+dealloc(newmem)
+
+{
+// ORIGINAL CODE - INJECTION POINT: eu4.exe+24FFF0
+
+eu4.exe+24FFE6: CC        - int 3 
+eu4.exe+24FFE7: CC        - int 3 
+eu4.exe+24FFE8: CC        - int 3 
+eu4.exe+24FFE9: CC        - int 3 
+eu4.exe+24FFEA: CC        - int 3 
+eu4.exe+24FFEB: CC        - int 3 
+eu4.exe+24FFEC: CC        - int 3 
+eu4.exe+24FFED: CC        - int 3 
+eu4.exe+24FFEE: CC        - int 3 
+eu4.exe+24FFEF: CC        - int 3 
+// ---------- INJECTING HERE ----------
+eu4.exe+24FFF0: 8B 41 30  - mov eax,[rcx+30]
+// ---------- DONE INJECTING  ----------
+eu4.exe+24FFF3: 89 02     - mov [rdx],eax
+eu4.exe+24FFF5: 48 8B C2  - mov rax,rdx
+eu4.exe+24FFF8: C3        - ret 
+eu4.exe+24FFF9: CC        - int 3 
+eu4.exe+24FFFA: CC        - int 3 
+eu4.exe+24FFFB: CC        - int 3 
+eu4.exe+24FFFC: CC        - int 3 
+eu4.exe+24FFFD: CC        - int 3 
+eu4.exe+24FFFE: CC        - int 3 
+eu4.exe+24FFFF: CC        - int 3 
+}
+</AssemblerScript>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+  </CheatEntries>
   <CheatCodes>
     <CodeEntry>
       <Description>Power stats :imul edx,[rax],000003E8</Description>
@@ -537,7 +617,7 @@
       </After>
     </CodeEntry>
     <CodeEntry>
-      <Description>Coring progress % :mov eax,[rcx+30]</Description>
+      <Description>All progress % :mov eax,[rcx+30]</Description>
       <AddressString>eu4.exe+24FFF0</AddressString>
       <Before>
         <Byte>CC</Byte>
@@ -689,7 +769,7 @@
       </After>
     </CodeEntry>
     <CodeEntry>
-      <Description>Modifiers generic :mov eax,[rax+04]</Description>
+      <Description>Modifiers 1: works for province trade development :mov eax,[rax+04]</Description>
       <AddressString>eu4.exe+8E8115</AddressString>
       <Before>
         <Byte>0F</Byte>
@@ -711,6 +791,77 @@
         <Byte>FF</Byte>
       </After>
     </CodeEntry>
+    <CodeEntry>
+      <Description>Modifiers 2 : also shows country modifers :mov eax,[rax+04]</Description>
+      <AddressString>eu4.exe+8E8E14</AddressString>
+      <Before>
+        <Byte>F2</Byte>
+        <Byte>A6</Byte>
+        <Byte>01</Byte>
+        <Byte>EB</Byte>
+        <Byte>0B</Byte>
+      </Before>
+      <Actual>
+        <Byte>8B</Byte>
+        <Byte>40</Byte>
+        <Byte>04</Byte>
+      </Actual>
+      <After>
+        <Byte>EB</Byte>
+        <Byte>BA</Byte>
+        <Byte>89</Byte>
+        <Byte>85</Byte>
+        <Byte>08</Byte>
+      </After>
+    </CodeEntry>
+    <CodeEntry>
+      <Description>Modifier type currenlty being accessed :mov edx,[rcx+r8+54]</Description>
+      <AddressString>eu4.exe+8E8E55</AddressString>
+      <Before>
+        <Byte>40</Byte>
+        <Byte>48</Byte>
+        <Byte>C1</Byte>
+        <Byte>E1</Byte>
+        <Byte>05</Byte>
+      </Before>
+      <Actual>
+        <Byte>42</Byte>
+        <Byte>8B</Byte>
+        <Byte>54</Byte>
+        <Byte>01</Byte>
+        <Byte>54</Byte>
+      </Actual>
+      <After>
+        <Byte>4A</Byte>
+        <Byte>8B</Byte>
+        <Byte>4C</Byte>
+        <Byte>01</Byte>
+        <Byte>40</Byte>
+      </After>
+    </CodeEntry>
+    <CodeEntry>
+      <Description>Improve relations :imul [rcx+20]</Description>
+      <AddressString>eu4.exe+12BE06D</AddressString>
+      <Before>
+        <Byte>B8</Byte>
+        <Byte>D3</Byte>
+        <Byte>4D</Byte>
+        <Byte>62</Byte>
+        <Byte>10</Byte>
+      </Before>
+      <Actual>
+        <Byte>F7</Byte>
+        <Byte>69</Byte>
+        <Byte>20</Byte>
+      </Actual>
+      <After>
+        <Byte>C1</Byte>
+        <Byte>FA</Byte>
+        <Byte>06</Byte>
+        <Byte>8B</Byte>
+        <Byte>C2</Byte>
+      </After>
+    </CodeEntry>
   </CheatCodes>
   <UserdefinedSymbols/>
   <Comments>Sometimes pecentages: 10x,1000x,100x
@@ -720,15 +871,23 @@ Modifier ID, Modifier value: in memory
 
 
 Modifier ID:
+9: local construction time
+18: production efficiency
+47: national manpower modifier
+58: land maintainance modifier
 64: Cavalry cost
 70: Infantry combat ability
 71: cavalry combat ability
 76: Cog/Transport combat ability
 86: yearly army tradition
+104: local shipbuilding time
+105: local recruitment time
 106: ship building time; +1e5 means 1 day recruitment.
 107: recruitment time; +1e8 for 1 day recruitment
 109: prestige decay
+112: trade value modifier
 119: discipline
+127: fort defence
 150: all power costs
 151: core creation cost
 157/158: recover army/navy morale speed
@@ -736,9 +895,12 @@ Modifier ID:
 167: income from vassals
 182: seige ability
 184: good produced modifier
+189: aggressive expansion impact
 190: province war score cost
 200: ship durability
+202: liberty desire in subjects
 251: movement speed
+257: local recruitment time
 273: Admin efficiency
 286,287,288: Monarch administrative/diplomatic/military skill
 292,293,294: Monthly administrative/diplomatic/military power
